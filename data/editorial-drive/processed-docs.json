@@ -705,7 +705,7 @@
       }
     }
   },
-  "updatedAt": "2026-11-27T18:28:29.957741+00:00",
+  "updatedAt": "2026-11-28T17:12:27.172553Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -856,6 +856,11 @@
       "usedAt": "2026-11-26T18:39:31.901347Z",
       "trigger": "api_rate_limited",
       "reserveFile": "47-callback-request-tracking.json"
+    },
+    "lhub-reserve-clinic-referral-information-minimum-202611": {
+      "usedAt": "2026-11-28T17:12:27.172510Z",
+      "trigger": "api_rate_limited",
+      "reserveFile": "48-referral-information-minimum.json"
     }
   }
 }
