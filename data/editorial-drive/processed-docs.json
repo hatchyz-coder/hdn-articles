@@ -705,7 +705,7 @@
       }
     }
   },
-  "updatedAt": "2026-11-28T17:12:27.172553Z",
+  "updatedAt": "2026-11-29T17:11:41.010665Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -861,6 +861,11 @@
       "usedAt": "2026-11-28T17:12:27.172510Z",
       "trigger": "api_rate_limited",
       "reserveFile": "48-referral-information-minimum.json"
+    },
+    "lhub-reserve-clinic-repeated-question-patterns-202611": {
+      "usedAt": "2026-11-29T17:11:41.010626Z",
+      "trigger": "api_payload_too_large",
+      "reserveFile": "49-repeated-question-patterns.json"
     }
   }
 }
