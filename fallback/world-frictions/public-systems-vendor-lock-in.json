@@ -1,0 +1,50 @@
+{
+  "slug": "public-systems-vendor-lock-in",
+  "title": "【便利な公共システムほど、乗り換えられなくなるのか】ベンダーロックインの違和感",
+  "social_title": "公共システムの「出口」は契約時に決まっているか",
+  "description": "公共システムは長く使う前提で導入されます。しかしデータ形式や運用が特定事業者への依存を深めると、更新のたびに選択肢が狭まります。導入時点の出口設計を考えます。",
+  "summary": "公共システムの依存は、導入時には見えにくく、更新時に表面化します。データと運用の「出口」を先に決める意味を考えます。",
+  "tags": [
+    "世界の違和感",
+    "公共調達",
+    "ベンダーロックイン",
+    "相互運用性"
+  ],
+  "title_en": "Does a Convenient Public System Become One You Can Never Leave?",
+  "social_title_en": "For public systems, the exit is decided at signing",
+  "description_en": "Public systems are introduced for long-term use, but dependence on one vendor's data formats and operations narrows the choices at every renewal.",
+  "summary_en": "Vendor dependence in public systems is hard to see at introduction and obvious at renewal. This piece examines why the exit must be designed in advance.",
+  "tags_en": [
+    "World Frictions",
+    "Public Procurement",
+    "Vendor Lock-in",
+    "Interoperability"
+  ],
+  "topic": "公共システムとベンダーロックイン",
+  "tension": "導入時の効率や実績を優先するほど、データ形式、運用手順、知識が特定事業者に集まり、将来の乗り換え費用が膨らむことがある",
+  "question": "そのシステムは、契約終了時にデータと運用を次の受け手へ渡せる形で設計されているでしょうか",
+  "practice": "契約時に、データの持ち出し形式、移行の検証方法、運用ドキュメントの引き継ぎ範囲を、価格や機能と同じ表で確認します",
+  "lens": "調達の成否は導入価格だけでなく、将来の選択肢をどれだけ残したかでも評価する必要があります",
+  "topic_en": "public systems and vendor lock-in",
+  "tension_en": "prioritising a smooth introduction can concentrate data formats, procedures, and knowledge with one vendor, raising the cost of every future switch",
+  "question_en": "If the contract ended, could the data and the operation actually be handed over to a successor in a usable form?",
+  "practice_en": "At signing, review data export formats, migration testing, and documentation handover in the same table as price and features.",
+  "lens_en": "Procurement should be evaluated not only by the introduction price, but by how much future choice it preserves.",
+  "sources": [
+    {
+      "title": "Regulation (EU) 2024/903, Interoperable Europe Act (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/903/oj/eng",
+      "kind": "primary"
+    },
+    {
+      "title": "UK Government, The Technology Code of Practice",
+      "url": "https://www.gov.uk/guidance/the-technology-code-of-practice",
+      "kind": "primary"
+    },
+    {
+      "title": "OECD, Recommendation of the Council on Public Procurement",
+      "url": "https://legalinstruments.oecd.org/public/doc/320/body-text.en.html",
+      "kind": "primary"
+    }
+  ]
+}

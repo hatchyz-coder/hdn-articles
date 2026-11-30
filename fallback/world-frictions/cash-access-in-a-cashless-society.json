@@ -1,0 +1,50 @@
+{
+  "slug": "cash-access-in-a-cashless-society",
+  "title": "【現金が使えない社会で、現金しか使えない人はどうなるのか】キャッシュレス化と現金アクセスの違和感",
+  "social_title": "便利な決済の陰で、現金の出口は残っているか",
+  "description": "キャッシュレス決済は速くて便利です。しかし店舗が現金を受け付けなくなり、ATMや銀行窓口が減れば、現金に頼る人の支払い手段そのものが細ります。現金アクセスを考えます。",
+  "summary": "決済の効率化と、現金しか使えない人の居場所は別の問題です。キャッシュレス化の裏側で細る「現金の出口」を考えます。",
+  "tags": [
+    "世界の違和感",
+    "キャッシュレス",
+    "現金アクセス",
+    "金融包摂"
+  ],
+  "title_en": "What Happens to People Who Can Only Use Cash in a Society That No Longer Accepts It?",
+  "social_title_en": "Cashless convenience still needs a cash exit",
+  "description_en": "Cashless payments are fast and convenient, but as shops stop accepting cash and ATMs and branches disappear, people who rely on cash lose the means to pay at all.",
+  "summary_en": "Payment efficiency and the position of people who can only use cash are separate questions. This piece examines the shrinking cash exit behind cashless convenience.",
+  "tags_en": [
+    "World Frictions",
+    "Cashless Payments",
+    "Access to Cash",
+    "Financial Inclusion"
+  ],
+  "topic": "キャッシュレス化と現金アクセス",
+  "tension": "決済の効率化が進むほど、現金を受け付ける場所と現金を引き出す場所が減り、現金に頼る人の選択肢が細ることがある",
+  "question": "決済が便利になった社会で、現金で払いたい人・払うしかない人が最後まで支払える状態は保たれているでしょうか",
+  "practice": "店舗の現金受付、ATMや窓口までの距離、障害や停電のときに支払える代替手段があるかを、効率指標とは別に確認します",
+  "lens": "決済の評価は平均的な利用者の速さだけでなく、最も条件の厳しい利用者が排除されていないかで見る必要があります",
+  "topic_en": "cashless payments and continued access to cash",
+  "tension_en": "as payments become more efficient, fewer places accept or supply cash, which can quietly narrow the options of people who still depend on it",
+  "question_en": "In a society where digital payment is the default, can people who want or need to pay in cash still complete an ordinary payment?",
+  "practice_en": "Check cash acceptance, distance to ATMs and branches, and fallback payment options during outages separately from efficiency metrics.",
+  "lens_en": "Payment systems should be judged not only by speed for the average user, but by whether the most constrained users are still able to participate.",
+  "sources": [
+    {
+      "title": "Sveriges Riksbank, Payment Habits in Sweden (Payments Report)",
+      "url": "https://www.riksbank.se/en-gb/payments--cash/payments-in-sweden/payments-report-2026/developments-in-the-payments-market/payment-habits-in-sweden/",
+      "kind": "primary"
+    },
+    {
+      "title": "UK Financial Conduct Authority, Access to Cash",
+      "url": "https://www.fca.org.uk/firms/access-to-cash",
+      "kind": "primary"
+    },
+    {
+      "title": "Bank of England Welcomes Access to Cash Review",
+      "url": "https://www.bankofengland.co.uk/news/2019/march/boe-welcomes-access-to-cash-review",
+      "kind": "primary"
+    }
+  ]
+}
