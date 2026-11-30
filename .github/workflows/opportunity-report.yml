@@ -1,10 +1,16 @@
 name: HDN Opportunity Report
 
+
 on:
   workflow_dispatch:
+  schedule:
+    # 06:30 JST Monday-Friday. Score the candidate queue after Discover (05:30 JST) refreshes it and before editorial selection (12:30 JST).
+    - cron: '30 21 * * 0-4'
+
 
 permissions:
   contents: write
+
 
 jobs:
   report:
@@ -12,24 +18,20 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
       - name: Install dependencies
         run: pip install -r requirements.txt
-
       - name: Build opportunity scores and report
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5-mini' }}
         run: python scripts/build_opportunity_report.py
-
       - name: Commit report
         run: |
-          if git diff --quiet -- data/opportunities reports/daily; then
+          if [ -z "$(git status --porcelain -- data/opportunities reports/daily)" ]; then
             echo "No report changes."
             exit 0
           fi
