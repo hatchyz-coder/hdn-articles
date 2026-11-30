@@ -703,9 +703,23 @@
         "sourceTextCharacters": 3392,
         "inputCharacters": 3392
       }
+    },
+    "46b04fa2df3969cf56e64bbcbc83b4132a1443a7e8f1e8ad14b181346c424613": {
+      "modifiedTime": "2026-11-03T00:57:59.689Z",
+      "status": "generated",
+      "startedAt": "2026-11-30T21:39:59.213583+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-11-30T21:40:24.022256+00:00",
+      "slug": "patent-attorney-information-management",
+      "score": 86,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3680,
+        "inputCharacters": 3680
+      }
     }
   },
-  "updatedAt": "2026-11-29T17:11:41.010665Z",
+  "updatedAt": "2026-11-30T21:40:24.022263+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
