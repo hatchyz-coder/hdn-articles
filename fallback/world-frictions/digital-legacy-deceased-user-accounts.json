@@ -1,0 +1,50 @@
+{
+  "slug": "digital-legacy-deceased-user-accounts",
+  "title": "【亡くなった人のアカウントは、誰のものになるのか】デジタル遺品の違和感",
+  "social_title": "アカウントの「その後」は、生前に決められるか",
+  "description": "写真、メッセージ、契約、資産につながるアカウントは、持ち主の死後も残ります。家族、事業者、本人の意思のどれを優先するかが決まらないまま、削除も保存も進みます。デジタル遺品を考えます。",
+  "summary": "アカウントは持ち主より長く残ります。本人の意思、家族の必要、事業者の規約がぶつかる場所で何が起きるかを考えます。",
+  "tags": [
+    "世界の違和感",
+    "デジタル遺品",
+    "アカウント",
+    "相続"
+  ],
+  "title_en": "Who Owns a Deceased Person's Accounts?",
+  "social_title_en": "Accounts outlive their owners; the rules should not",
+  "description_en": "Accounts holding photos, messages, and contracts outlive their owners. Without a settled order of wishes, family needs, and platform terms, both deletion and preservation stall.",
+  "summary_en": "Accounts now outlive their owners. This piece examines what happens where personal wishes, family needs, and platform terms collide.",
+  "tags_en": [
+    "World Frictions",
+    "Digital Legacy",
+    "Accounts",
+    "Inheritance"
+  ],
+  "topic": "亡くなった人のアカウントとデジタル遺品",
+  "tension": "本人のプライバシーを守る仕組みが、死後には家族の必要な手続きや記録へのアクセスまで遮ってしまうことがある",
+  "question": "アカウントの持ち主は、自分が不在になった後にデータへ何が起きるかを、生前に選べる状態にあるでしょうか",
+  "practice": "重要なアカウントについて、死後の連絡先、データの扱い、解約の手順を、財産の目録と同じ場所に書き残します",
+  "lens": "デジタル遺品は技術の問題ではなく、本人の意思、残された人の必要、事業者の責任の優先順位を決める問題として見る必要があります",
+  "topic_en": "deceased users' accounts and digital legacy",
+  "tension_en": "mechanisms that protect a person's privacy during life can, after death, also block the family's access to records and procedures they legitimately need",
+  "question_en": "While they are alive, can account holders actually choose what happens to their data when they are gone?",
+  "practice_en": "Record posthumous contacts, data handling wishes, and closure steps for important accounts alongside the inventory of assets.",
+  "lens_en": "Digital legacy is not mainly a technical problem; it is a question of ordering the person's wishes, the survivors' needs, and the platform's responsibilities.",
+  "sources": [
+    {
+      "title": "Revised Uniform Fiduciary Access to Digital Assets Act (Washington State Enactment, ESSB 5029)",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2015-16/Htm/Bills/Session%20Laws/Senate/5029-S.SL.htm",
+      "kind": "primary"
+    },
+    {
+      "title": "Öhman and Floridi, The Political Economy of Death in the Age of Information (Minds and Machines, 2017)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3172052",
+      "kind": "research"
+    },
+    {
+      "title": "Öhman and Watson, Are the Dead Taking Over Facebook? A Big Data Approach to the Future of Death Online (Big Data & Society, 2019)",
+      "url": "https://arxiv.org/pdf/1811.03416",
+      "kind": "research"
+    }
+  ]
+}

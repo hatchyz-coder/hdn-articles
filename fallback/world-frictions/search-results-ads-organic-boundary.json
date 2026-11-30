@@ -1,0 +1,50 @@
+{
+  "slug": "search-results-ads-organic-boundary",
+  "title": "【検索結果の一番上は、広告なのか順位なのか】検索広告と自然検索の境界の違和感",
+  "social_title": "検索結果の順番は、評価か広告か",
+  "description": "検索結果の上位には広告と自然な順位が並びます。表示が似るほど、利用者は「評価されて上にある」のか「お金で上にある」のかを区別しにくくなります。境界の見せ方を考えます。",
+  "summary": "検索結果の順位が、評価によるものか広告によるものか。その区別が弱くなると、利用者の判断材料が変わります。",
+  "tags": [
+    "世界の違和感",
+    "検索広告",
+    "広告表示",
+    "消費者保護"
+  ],
+  "title_en": "Is the Top Search Result an Advertisement or a Ranking?",
+  "social_title_en": "Search order should not blur ranking and advertising",
+  "description_en": "Ads and organic results appear side by side at the top of search pages. The more alike they look, the harder it becomes to tell whether a result earned its place or paid for it.",
+  "summary_en": "A search ranking can reflect evaluation or payment. When that distinction fades, the information users rely on to decide changes with it.",
+  "tags_en": [
+    "World Frictions",
+    "Search Advertising",
+    "Ad Disclosure",
+    "Consumer Protection"
+  ],
+  "topic": "検索結果における広告と自然順位の境界",
+  "tension": "広告の表示が自然な検索結果に似るほどクリックは集めやすい一方、利用者は順位の理由を誤解しやすくなる",
+  "question": "利用者は、目の前の結果が評価による順位なのか、支払いによる掲載なのかを、開く前に区別できるでしょうか",
+  "practice": "広告ラベルの位置、大きさ、言葉が、結果を開く前の時点で理由を伝えられているかを、実際の検索画面で確認します",
+  "lens": "順位への信頼は、並び順そのものではなく、並び順の理由が見えるかどうかで成り立つと見る必要があります",
+  "topic_en": "the boundary between advertising and organic ranking in search results",
+  "tension_en": "the more an ad resembles an organic result, the more clicks it may attract, while users lose sight of why it is shown first",
+  "question_en": "Before opening a result, can the user tell whether it is ranked by evaluation or placed by payment?",
+  "practice_en": "Check whether the placement, size, and wording of ad labels communicate the reason for the position before the user clicks.",
+  "lens_en": "Trust in rankings depends less on the order itself than on whether the reason for the order is visible.",
+  "sources": [
+    {
+      "title": "FTC, Native Advertising: A Guide for Businesses",
+      "url": "https://www.ftc.gov/tips-advice/business-center/guidance/native-advertising-guide-businesses",
+      "kind": "primary"
+    },
+    {
+      "title": "European Commission, Guidance on the Interpretation and Application of the Unfair Commercial Practices Directive (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021XC1229(05)",
+      "kind": "primary"
+    },
+    {
+      "title": "European Commission, Unfair Commercial Practices Directive",
+      "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/unfair-commercial-practices-and-price-indication/unfair-commercial-practices-directive_en",
+      "kind": "primary"
+    }
+  ]
+}

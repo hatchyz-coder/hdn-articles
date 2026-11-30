@@ -1,0 +1,50 @@
+{
+  "slug": "knowing-you-are-talking-to-ai",
+  "title": "【相手がAIだと、最初に知らされるべきか】AIとの対話と開示の違和感",
+  "social_title": "AIとの会話だと分かることは、信頼の前提か",
+  "description": "人のように話すAIが増えるほど、相手がAIかどうかは判断材料になります。開示が後回しになると、利用者は前提の違うまま会話を進めます。AI開示の設計を考えます。",
+  "summary": "相手がAIかどうかは、会話の前提です。開示のタイミングと分かりやすさから、AIとの対話の信頼を考えます。",
+  "tags": [
+    "世界の違和感",
+    "AI開示",
+    "透明性",
+    "チャットボット"
+  ],
+  "title_en": "Should You Be Told at the Start That You Are Talking to an AI?",
+  "social_title_en": "Knowing it is AI is part of trusting the conversation",
+  "description_en": "As AI systems converse more like people, whether the other side is a machine becomes material information. Unclear disclosure changes the basis of the interaction.",
+  "summary_en": "Whether the other side is an AI is a premise of the conversation, not a footnote. This piece examines disclosure timing and clarity in human-AI interaction.",
+  "tags_en": [
+    "World Frictions",
+    "AI Disclosure",
+    "Transparency",
+    "Chatbots"
+  ],
+  "topic": "AIとの対話と事前開示",
+  "tension": "AIの応答が自然になるほど利便性は上がる一方、相手がAIだと分からないまま相談や判断を進めてしまうことがある",
+  "question": "利用者は、会話の最初の時点で、相手がAIであることと、その限界を理解できる状態にあるでしょうか",
+  "practice": "AIであることの表示を会話の開始時点に置き、人の担当者へ切り替える方法も同じ画面で確認できるようにします",
+  "lens": "開示は注意書きの追加ではなく、利用者が相手の性質を前提に判断できるかという情報の対等性の問題として見る必要があります",
+  "topic_en": "AI interaction and upfront disclosure",
+  "tension_en": "the more natural AI responses become, the easier it is for people to consult, disclose, or decide without realising they are dealing with a machine",
+  "question_en": "At the first moment of an interaction, can the user tell that the other side is an AI and understand what that means for the conversation?",
+  "practice_en": "Place the AI disclosure at the start of the interaction and make the route to a human agent visible in the same place.",
+  "lens_en": "Disclosure should be treated as a question of informational symmetry, not as a disclaimer added to protect the provider.",
+  "sources": [
+    {
+      "title": "EU AI Act Article 50: Transparency Obligations for Providers and Deployers of Certain AI Systems (AI Act Service Desk)",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "kind": "primary"
+    },
+    {
+      "title": "European Commission, AI Act (Shaping Europe's Digital Future)",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "kind": "primary"
+    },
+    {
+      "title": "Regulation (EU) 2024/1689, Artificial Intelligence Act (EUR-Lex)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+      "kind": "primary"
+    }
+  ]
+}
