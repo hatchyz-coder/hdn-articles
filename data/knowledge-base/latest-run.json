@@ -1,7 +1,7 @@
 {
   "selected": false,
   "runLog": [],
-  "createdAt": "2026-11-30T02:21:06.884205+00:00",
+  "createdAt": "2026-12-01T09:40:21.819007+00:00",
   "selectionMode": "changes",
   "metrics": {
     "selectedDocumentId": "",
@@ -13,11 +13,11 @@
     "apiCalls": 0,
     "inputCharacters": 0,
     "openaiSeconds": 0.0,
-    "driveSeconds": 0.73,
+    "driveSeconds": 0.83,
     "docsFetchSeconds": 0.0,
     "stateSaveSeconds": 0.0,
     "fileIoSeconds": 0.0,
-    "executionSeconds": 0.74,
+    "executionSeconds": 0.83,
     "exitReason": "no_candidate"
   }
 }
