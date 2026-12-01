@@ -717,9 +717,23 @@
         "sourceTextCharacters": 3680,
         "inputCharacters": 3680
       }
+    },
+    "b5378d41f009b3290bc073aa789779e9c89ffdc22d2cddf2c4a21cbb21232713": {
+      "modifiedTime": "2026-11-03T00:58:04.787Z",
+      "status": "generated",
+      "startedAt": "2026-12-01T16:13:23.876612+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-01T16:13:37.817733+00:00",
+      "slug": "judicial-scrivener-client-relationship-lhub",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3603,
+        "inputCharacters": 3603
+      }
     }
   },
-  "updatedAt": "2026-11-30T21:40:24.022263+00:00",
+  "updatedAt": "2026-12-01T16:13:37.817740+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
