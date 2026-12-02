@@ -731,9 +731,23 @@
         "sourceTextCharacters": 3603,
         "inputCharacters": 3603
       }
+    },
+    "736f748ad509439be8ca5c3462c37bc7cdbfb52aedcb751e1fb752cc01dbd3fd": {
+      "modifiedTime": "2026-11-03T00:58:04.571Z",
+      "status": "generated",
+      "startedAt": "2026-12-02T16:47:28.798934+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-02T16:47:46.124095+00:00",
+      "slug": "administrative-scrivener-operations-using-lhub",
+      "score": 92,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3222,
+        "inputCharacters": 3222
+      }
     }
   },
-  "updatedAt": "2026-12-01T16:13:37.817740+00:00",
+  "updatedAt": "2026-12-02T16:47:46.124102+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
