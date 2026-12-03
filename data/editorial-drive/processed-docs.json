@@ -745,9 +745,23 @@
         "sourceTextCharacters": 3222,
         "inputCharacters": 3222
       }
+    },
+    "63ddfed929425ef7aae1f6a5517d5bb7e2acfec2e7408f1d5e1df812f9c9669f": {
+      "modifiedTime": "2026-11-03T00:58:04.236Z",
+      "status": "generated",
+      "startedAt": "2026-12-03T20:59:15.177441+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-03T20:59:33.277757+00:00",
+      "slug": "social-insurance-lawyers-ldaily-lhub",
+      "score": 90,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3310,
+        "inputCharacters": 3310
+      }
     }
   },
-  "updatedAt": "2026-12-02T16:47:46.124102+00:00",
+  "updatedAt": "2026-12-03T20:59:33.277764+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
