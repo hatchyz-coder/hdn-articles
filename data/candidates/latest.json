@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03T05:37:06.020820+00:00",
+  "generated_at": "2026-12-04T06:21:59.462556+00:00",
   "candidates": [
     {
-      "title": "ガイドラインが見たい(公益通報、食品表示等)",
-      "url": "https://www.caa.go.jp/business/guidelines/",
-      "source": "消費者庁",
+      "title": "2026年12月3日 採用 New 事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について",
+      "url": "https://www.pmda.go.jp/recruit/0881.html",
+      "source": "PMDA",
       "source_priority": 5,
-      "keyword_score": 2,
-      "discovered_at": "2026-12-03T05:36:51.011002+00:00",
-      "id": "ebe50c603855f068",
-      "ai_score": 72,
-      "reason": "消費者庁のガイドラインは景表法や広告表示の解釈・運用に直結するため、クリニックの自由診療マーケティングや医療広告チェックで必須の参照先。薬機法や再生医療法など医療系規制とは別組織だが、景表法違反（優良誤認・有利誤認）は医療広告でも頻出するリスクが高く、薬機法との同時チェックが必要。患者導線・LINEや予約・決済・CRMとの直接的関連性は低いが、広告表現の適正化は問い合わせ獲得や広告停止リスク回避に直結するため、コンプライアンス相談や広告表現チェックへの誘導効果は高い。総じて情報の重要度は高いが、クリニック固有の医療系規制（薬機法・再生医療等）に関する補足が必要。",
-      "suggested_category": "広告規制・景表法ガイドライン",
+      "keyword_score": 4,
+      "discovered_at": "2026-12-04T06:21:46.936548+00:00",
+      "id": "a3a6a75da2c4da1a",
+      "ai_score": 15,
+      "reason": "PMDAの採用告知はクリニック経営者や医療事業者が自院の自由診療や医療広告、薬機法・景表法対応、再生医療、医療DX、患者導線、LINE・予約・決済・CRM最適化などの実務的課題を解決するためのコンテンツとしての関連性が低い。法規制（薬機法）や安全性情報の扱いという観点では間接的な参考にはなるものの、検索意図（施策導入・集客・問い合わせ獲得）に結びつきにくく、問い合わせへの動線を作るのも困難。情報の重要性は限定的で、採用情報を求める潜在応募者以外の読者価値は低い。万一規制対応や安全性体制の構築を相談したい事業者には“consultation”が適切。",
+      "suggested_category": "regulatory-compliance",
       "suggested_cta": "consultation",
-      "suggested_slug": "caa-guidelines-advertising-claims-medical"
+      "suggested_slug": "pmda-safety-recruitment-2026"
     }
   ]
 }
