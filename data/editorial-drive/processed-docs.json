@@ -761,7 +761,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-03T20:59:33.277764+00:00",
+  "updatedAt": "2026-12-04T17:25:00.239565Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -922,6 +922,11 @@
       "usedAt": "2026-11-29T17:11:41.010626Z",
       "trigger": "api_payload_too_large",
       "reserveFile": "49-repeated-question-patterns.json"
+    },
+    "lhub-reserve-clinic-staff-shift-handoff-202611": {
+      "usedAt": "2026-12-04T17:25:00.239531Z",
+      "trigger": "api_payload_too_large",
+      "reserveFile": "50-staff-shift-handoff.json"
     }
   }
 }
