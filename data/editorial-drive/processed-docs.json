@@ -761,7 +761,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-04T17:25:00.239565Z",
+  "updatedAt": "2026-12-05T17:30:44.164830Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -927,6 +927,11 @@
       "usedAt": "2026-12-04T17:25:00.239531Z",
       "trigger": "api_payload_too_large",
       "reserveFile": "50-staff-shift-handoff.json"
+    },
+    "lhub-reserve-clinic-remote-form-error-recovery-202611": {
+      "usedAt": "2026-12-05T17:30:44.164790Z",
+      "trigger": "api_rate_limited",
+      "reserveFile": "51-remote-form-error-recovery.json"
     }
   }
 }
