@@ -759,9 +759,23 @@
         "sourceTextCharacters": 3310,
         "inputCharacters": 3310
       }
+    },
+    "c35ebd0ddb0482c26a5e8cc170a576bc4f2e7d0423e75fe5be0b99304c38588a": {
+      "modifiedTime": "2026-11-03T00:58:22.982Z",
+      "status": "generated",
+      "startedAt": "2026-12-07T22:07:33.815917+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-07T22:08:13.841459+00:00",
+      "slug": "beauty-surgery-aftercare-sales-line-lhub",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3754,
+        "inputCharacters": 3754
+      }
     }
   },
-  "updatedAt": "2026-12-06T17:27:29.139649Z",
+  "updatedAt": "2026-12-07T22:08:13.841469+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
