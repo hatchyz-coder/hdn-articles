@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:53:24.028137+00:00",
+  "generated_at": "2026-12-07T02:57:58.984088+00:00",
   "dry_run": false,
   "source_id": "",
   "metrics": {
@@ -14,7 +14,7 @@
     "new_candidates": 0,
     "duplicate_candidates": 50,
     "http_requests": 8,
-    "execution_seconds": 3.813,
+    "execution_seconds": 6.178,
     "source_results": [
       {
         "source_id": "mhlw",
