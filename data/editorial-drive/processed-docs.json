@@ -773,9 +773,23 @@
         "sourceTextCharacters": 3754,
         "inputCharacters": 3754
       }
+    },
+    "8e5c1cdba0ea81f3513d6f0b40cdb9f9dc61182cd168841f8b63818eab985894": {
+      "modifiedTime": "2026-11-03T00:58:23.526Z",
+      "status": "generated",
+      "startedAt": "2026-12-09T17:18:28.258259+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-09T17:18:43.176283+00:00",
+      "slug": "clinic-care-homecare-lhub",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3602,
+        "inputCharacters": 3602
+      }
     }
   },
-  "updatedAt": "2026-12-09T05:40:49.896852Z",
+  "updatedAt": "2026-12-09T17:18:43.176292+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
