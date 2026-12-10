@@ -789,7 +789,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-09T17:18:43.176292+00:00",
+  "updatedAt": "2026-12-10T18:52:52.289096Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -970,6 +970,11 @@
       "usedAt": "2026-12-09T05:40:49.896817Z",
       "trigger": "api_rate_limited",
       "reserveFile": "53-followup-message-optout.json"
+    },
+    "lhub-reserve-clinic-temporary-closure-announcement-202611": {
+      "usedAt": "2026-12-10T18:52:52.289062Z",
+      "trigger": "api_rate_limited",
+      "reserveFile": "54-temporary-closure-announcement.json"
     }
   }
 }
