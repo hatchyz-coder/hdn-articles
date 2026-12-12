@@ -789,7 +789,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-11T15:18:58.541863Z",
+  "updatedAt": "2026-12-12T15:08:54.785344Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -980,6 +980,11 @@
       "usedAt": "2026-12-11T15:18:58.541828Z",
       "trigger": "api_payload_too_large",
       "reserveFile": "55-message-audience-review.json"
+    },
+    "lhub-reserve-clinic-attachment-submission-status-202611": {
+      "usedAt": "2026-12-12T15:08:54.785304Z",
+      "trigger": "api_payload_too_large",
+      "reserveFile": "56-attachment-submission-status.json"
     }
   }
 }
