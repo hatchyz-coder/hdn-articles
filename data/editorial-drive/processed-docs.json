@@ -789,7 +789,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-12T15:08:54.785344Z",
+  "updatedAt": "2026-12-13T18:24:37.564944Z",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
@@ -985,6 +985,11 @@
       "usedAt": "2026-12-12T15:08:54.785304Z",
       "trigger": "api_payload_too_large",
       "reserveFile": "56-attachment-submission-status.json"
+    },
+    "lhub-reserve-clinic-fee-change-notification-202611": {
+      "usedAt": "2026-12-13T18:24:37.564900Z",
+      "trigger": "api_rate_limited",
+      "reserveFile": "57-fee-change-notification.json"
     }
   }
 }
