@@ -22,13 +22,15 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-"Stricter identity proofing means better security" is only half true. Strengthening how evidence is checked does raise resistance to impersonation. But strictness that merely adds steps can raise user burden without raising security at all. NIST's digital identity guidelines, SP 800-63 Revision 4, reframe the question. What matters is not how strict a process feels, but which attacks it is designed to withstand — and what happens to the legitimate user who fails it.
+"Stricter identity proofing means better security" is only half true. Strengthening how evidence is checked does raise resistance to impersonation. But strictness that merely adds steps can raise user burden without raising security at all. NIST's digital identity guidelines, SP 800-63 Revision 4, reframe the question. What matters is not how strict a process feels, but which attacks it is designed to withstand — and what happens to the legitimate user who fails it. When friction increases, who does it actually land on? Before it stops an impersonator, it may already be weighing most heavily on the legitimate user. That destination of the burden is the thread this piece follows.
 
 ## Identity Proofing Is Three Checks, Not a Pile of Documents
 
 SP 800-63A-4 defines identity proofing as the process of establishing a relationship between a subject accessing online services and a real-life person, to some degree of assurance. The process has three steps: identity resolution, determining that the claimed identity corresponds to a single, unique, real individual; evidence and attribute validation, confirming that the supplied evidence is genuine, authentic, and accurate; and identity verification, confirming that the applicant is the genuine owner of the presented evidence. Fraud mitigation — detecting and preventing access with a fraudulent identity — is an expected outcome alongside them.
 
 This structure carries an uncomfortable implication for security theater. The strength of identity proofing is decided by how well resolution, validation, and verification are each performed, not by how many documents were collected. A step that strengthens none of the three adds friction, not security. Adding gates and calling the result safety is the most expensive misunderstanding in authentication design: it spends user patience and buys nothing.
+
+It is not unusual for someone who has just moved, and does not yet have proof of the new address in order, to work through identity proofing on a phone between other tasks and be rejected again and again at the document-photo step. They are exactly who they claim to be; they simply cannot satisfy the document conditions and the photography conditions at the same time. An impersonator arriving with stolen evidence, by contrast, can prepare the angle and the lighting in advance. Friction designed to stop fraud can therefore stop the legitimate user with complicated circumstances first.
 
 ## IAL1 to IAL3: Every Level Names the Attacks It Is Built to Stop
 
@@ -53,6 +55,8 @@ User burden also begins before the proofing session starts. The usability guidan
 Revision 4, released in July 2025 after an almost four-year process and nearly 6,000 public comments, is the first major revision since 2017. Its changes include expanded fraud requirements for identity proofing, controls for injection attacks and forged media such as deep fakes, integration of syncable authenticators like synced passkeys, and recommended continuous evaluation metrics. Read closely, the direction of travel is not simply "more steps." New attack techniques get new countermeasures, while the guidelines simultaneously emphasize considerations for improved customer experience.
 
 SP 800-63A-4 also expects identity proofing services to incorporate privacy-enhancing principles such as data minimization and good usability practices that minimize applicant burden while still accomplishing the expected outcomes. Collecting ever more personal information in the name of security enlarges both the breach impact and the user burden. Stricter identity proofing improves security only when validation and verification genuinely strengthen against a defined threat. Tracking retries, abandonment, support contacts, and recovery options alongside authentication success is how security and user experience end up on the same design table — which is where NIST insists they belong.
+
+The answer to the title's question turns on where the burden lands. If the friction meant to prevent fraud weighs more heavily on legitimate users than on impersonators, the tightening has not raised security; it has simply sent security's bill to the wrong people. Whether stricter proofing is safer should be measured not by the number of steps, but by who is stopped and who gets through.
 
 ## Sources: The NIST SP 800-63 Revision 4 Suite
 

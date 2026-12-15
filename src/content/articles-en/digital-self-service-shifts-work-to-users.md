@@ -22,7 +22,9 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-Where does the work go when services become self-service? The queue at the counter disappears, throughput climbs, and the report looks beautiful. But the work has not vanished. It has moved house — to the user's desk at home. Self-service is not the abolition of work; it is the relocation of work. GOV.UK's Service Standard and the OECD's digital government framework help follow the tasks that land on users.
+Where does the work go when services become self-service? The queue at the counter disappears, throughput climbs, and the report looks beautiful. But the work has not vanished. It has moved house — to the user's desk at home. Self-service is not the abolition of work; it is the relocation of work. The destination is the user's time. GOV.UK's Service Standard and the OECD's digital government framework help follow the tasks that land on users.
+
+Late at night, someone sits at a kitchen table re-photographing a document for an online procedure. The house is quiet. The session has timed out, and the form is back at the start. Work a counter clerk would once have fixed on the spot now happens after dinner. The minutes spent retyping the same fields appear in no self-service success report. Such evenings are not rare; they are where the relocated work now lives.
 
 ## The queue leaves the counter and reassembles in front of a screen
 
@@ -70,7 +72,7 @@ Point 10 of the Service Standard is "Define what success looks like and publish 
 
 The practical routine is simple. Pick one procedure. Write out the user's tasks from start to finish. Lay them beside the tasks counter staff used to perform. Sort what vanished, what moved, and what is newly created. Then fix the step where support requests concentrate and the screen where explanations repeat. Self-service improvement begins wherever user work becomes visible.
 
-So where does the work go when services become self-service? Onto the user's desk, into the family's goodwill, and down the exception phone line. The work never left; it only became invisible. Reducing counter work is not the problem. Declaring it reduced without counting the user's share is. Provider efficiency and user burden belong on the same service map. Only then does self-service earn the name "convenient."
+So where does the work go when services become self-service? Onto the user's desk, into the family's goodwill, and down the exception phone line. The kitchen-table retyping late at night is one of those destinations. The work never left; it only became invisible. Reducing counter work is not the problem. Declaring it reduced without counting the user's share is. Provider efficiency and user burden belong on the same service map. Only then does self-service earn the name "convenient."
 
 ## Sources: GOV.UK Service Standard and the OECD digital government framework
 

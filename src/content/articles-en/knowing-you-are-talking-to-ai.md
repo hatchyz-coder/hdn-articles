@@ -22,11 +22,13 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-The short answer is yes: you should be told at the start that the other side is an AI. Not as a matter of politeness, but because the premise of the conversation changes what a reasonable person would say, share, and rely on. Disclosure that arrives late does not restore the choices made before it arrived. This piece uses Article 50 of the EU AI Act to examine what "at the start" should mean, where its exceptions open gaps, and why disclosure alone is not enough.
+The short answer is yes: you should be told at the start that the other side is an AI. Not as a matter of politeness, but because the premise of the conversation changes what a reasonable person would say, share, and rely on. Disclosure that arrives late does not restore the choices made before it arrived. The question, then, is not only whether disclosure happens, but when. The later it comes, the more it stops working as an explanation to the user and starts working as an excuse for the provider. This piece uses Article 50 of the EU AI Act to examine what "at the start" should mean, where its exceptions open gaps, and why disclosure alone is not enough.
 
 ## Why a disclosure in the middle of the chat comes too late
 
 In a conversation with an AI, knowing the nature of the other side shapes behaviour: how much to confide, what personal details to volunteer, how sceptically to read an answer. Each of those choices is only available to someone who knows they are dealing with a machine. If that fact surfaces halfway through, everything said earlier was said on the assumption of a human counterpart, and it cannot be unsaid. The value of disclosure therefore lies less in speed than in sequence. Words spoken before you know cannot be protected after you learn.
+
+It is not unusual for someone, awake late at night, to open a support chat and explain a situation they would hesitate to raise even with family, only to notice a small label in the corner of the screen after they have already said it. What lingers in that moment is less anger at being deceived than a quiet unease at never having had the chance to choose how to speak. Told at the outset, they might have held something back, or kept it shorter. Late disclosure does not change whether the answer was accurate. It quietly removes the premise on which the conversation was entered.
 
 There is a quiet absurdity in how this is often designed. The AI is polished to sound human — a friendly name, a warm tone, a conversational rhythm — and then a small label in the corner of the screen whispers "AI assistant". The same team works hard to make the machine feel human and, in the same breath, to have disclosed that it is not. When disclosure becomes a disclaimer rather than a premise, the fact that the other side is an AI turns into an after-the-fact excuse instead of the starting condition of the interaction.
 
@@ -59,6 +61,8 @@ The practical test is whether the AI disclosure and the route to a human appear 
 So, should you be told at the start that you are talking to an AI? In principle, yes. Article 50's formula — clear and distinguishable, by the first interaction at the latest — treats disclosure not as a provider's compliance chore but as the condition under which users can decide what to say and how far to rely. Its exceptions are confined to genuinely obvious cases and lawful crime-fighting uses, and its separate duties for synthetic content and editorial responsibility show a legislator distinguishing kinds of transparency rather than settling for a single label.
 
 Disclosure is not a footnote added to protect the provider. Knowing what the other side is marks the entrance to every other decision in the conversation. A design that tells you first does not push AI away; it makes it possible to use AI with your eyes open. The smoothness of a conversation that never tells you is not convenience. It is a missing premise.
+
+Timing is what decides the answer to the title's question. Disclosure placed before the conversation is an explanation that lets the user choose how to speak. Disclosure discovered afterwards can only excuse the fact that no such choice was offered. The later you learn the other side is an AI, the more disclosure turns from explanation into excuse. That is why telling you first is not a formality. It is the condition that keeps the conversation on equal terms.
 
 ## Sources: Article 50 of the EU AI Act and the Commission's transparency rules
 

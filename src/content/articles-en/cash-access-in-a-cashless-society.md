@@ -24,6 +24,8 @@ contentType: "opinion"
 
 What happens to people who can only use cash in a society that no longer accepts it? The answer is brutally simple. They do not merely find shopping harder; they are quietly retired from the act of paying itself. Cashless payments make transactions faster. But when cash access — being able to withdraw cash and being able to spend it — thins out, the entrance to everyday economic life narrows for everyone who cannot use the fast lane. Evidence from Sweden's central bank and UK regulators shows how that thinning works.
 
+Picture an evening supermarket checkout where someone reaches for cash in their wallet, notices a small sign saying cash is not accepted, and quietly puts the items back on the shelf. No argument follows. The queue does not stop, and nothing is recorded. What was lost was not a bit of convenience but the ability to take part in paying at all. That quiet turning-back is what shrinking cash access looks like when it retires people from payment.
+
 ## The checkout is where cash access lives or dies
 
 Debates about cashless payments usually begin with speed. For someone who can only use cash, speed is irrelevant. What matters is whether the checkout accepts cash at all. The register is the final gate of cash access. Close it, and the notes in a wallet are demoted to souvenirs — legal tender that has lost the places where it can be tendered. It is a strange career for money.
@@ -58,7 +60,7 @@ A payment system must work not only on a good day but during outages, blackouts 
 
 ## Keeping the cash exit is not a retreat from cashless payments
 
-So what happens to people who can only use cash when cash stops being accepted? It depends on how much of the cash access circuit survives: merchant acceptance, distance to ATMs and branches, and fallback options when systems fail. As those thin out, such a person is excluded from the places where paying happens. That is a circuit design failure, not a personal shortcoming.
+So what happens to people who can only use cash when cash stops being accepted? It depends on how much of the cash access circuit survives: merchant acceptance, distance to ATMs and branches, and fallback options when systems fail. As those thin out, such a person is excluded from the places where paying happens. That is a circuit design failure, not a personal shortcoming. The exit makes no noise. Putting items back on the shelf leaves no trace in averages, which is exactly why it has to be counted by design.
 
 The practical discipline is to audit the cash access circuit separately from cashless progress. Do local shops still accept cash? Is a free withdrawal point within walking distance? On the day digital payments stop, are there still shops that take cash and machines that dispense it? And is the FCA's sequencing respected — assess before closing, keep the old service until the new one works? Auditing cash access is not a brake on cashless payments. It is quality control that keeps cashless convenience from becoming convenience purchased with someone else's exclusion.
 
