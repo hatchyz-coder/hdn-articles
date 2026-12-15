@@ -68,6 +68,21 @@ jobs:
             npx astro check
           fi
 
+      - name: Content originality gate
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_REF"
+          files=$(git diff --name-only "origin/$BASE_REF...HEAD" -- 'src/content/articles/*.md' || true)
+          if [ -z "$files" ]; then
+            echo "No JA article changes in this PR; originality gate skipped."
+            exit 0
+          fi
+          echo "Checking originality of changed articles:"
+          echo "$files"
+          python scripts/check_content_originality.py $files
+
       - name: Tests
         run: |
           if npm run | grep -q " test"; then
