@@ -14,6 +14,103 @@ import generate_world_frictions as core
 import check_content_originality as originality
 
 
+
+# ---------------------------------------------------------------------------
+# Synthetic template fixtures. These tests must not read a published
+# article as the "template" example: rewrites legitimately turn template
+# articles into original ones (batch 1: health-it-administrative-burden,
+# batch 2: accessibility-convenience-for-whom), which would break the
+# fixture at the next rewrite merge. The template bodies below are built
+# in-test from the gate's blocklisted generic headings and shared generic
+# sentences, so they fail the gate in every corpus state.
+# ---------------------------------------------------------------------------
+
+_TEMPLATE_SENTENCES = [
+    "一次資料が示すのは、単純な賛否ではなく、設計の前提をどこに置くかという問いです。",
+    "平均的な利用者を前提にした設計は、条件の悪い日に最も困る人を置き去りにします。",
+    "KPIの改善だけを見ていると、現場で増えた手作業や待ち時間が見えなくなります。",
+    "導入前と導入後を同じ物差しで見ることで、負担がどこへ移ったのかが分かります。",
+    "例外の出口を用意しておくことは、通常時の設計と同じくらい重要です。",
+    "構造として見る視点がなければ、個別の改善は場当たり的な対応に終わります。",
+]
+
+
+def _template_body(unique_sentence: str) -> str:
+    s = _TEMPLATE_SENTENCES
+    return (
+        "## 一次資料が示すのは、単純な賛否ではない\n\n"
+        + s[0] + s[1]
+        + "\n\n## 「平均的な利用者」だけで設計しない\n\n"
+        + s[2] + s[3]
+        + "\n\n## KPIだけでは見えないものを拾う\n\n"
+        + s[4] + s[5]
+        + "\n\n## 最後に\n\n"
+        + unique_sentence
+    )
+
+
+def _synthetic_entry(slug: str, title: str, tags: list[str], body: str) -> dict:
+    norm = originality.normalize(body)
+    entry = {
+        "slug": slug,
+        "title": title,
+        "tags": tags,
+        "body": body,
+        "norm": norm,
+        "grams5": originality.char_ngrams(norm, 5),
+        "shingles8": originality.char_ngrams(norm, 8),
+    }
+    if hasattr(originality, "sentences_of"):
+        entry["sentences"] = originality.sentences_of(body)
+    if hasattr(originality, "topic_tokens"):
+        entry["topic_tokens"] = originality.topic_tokens(title, tags)
+    return entry
+
+
+def _synthetic_template_corpus() -> list[dict]:
+    return [
+        _synthetic_entry(
+            "synthetic-template-a",
+            "【窓口の待ち時間は誰の負担になるのか】窓口業務と待ち時間の違和感",
+            ["窓口業務", "待ち時間"],
+            _template_body("窓口の待ち時間を減らす設計は、平均的な利用者だけでなく困っている人の順番も守ります。"),
+        ),
+        _synthetic_entry(
+            "synthetic-template-b",
+            "【申請書類の記入欄はなぜ増え続けるのか】申請手続きと記入負担の違和感",
+            ["申請手続き", "記入負担"],
+            _template_body("申請書類の記入欄を減らす設計は、平均的な利用者の手間だけでなく例外の扱いも軽くします。"),
+        ),
+        _synthetic_entry(
+            "synthetic-template-c",
+            "【電話がつながらない窓口で何が起きているのか】電話対応と窓口設計の違和感",
+            ["電話対応", "窓口設計"],
+            _template_body("電話対応の設計は、平均的な利用者の待ち時間だけでなく、つながらない人の不安も減らします。"),
+        ),
+    ]
+
+
+def _synthetic_template_draft() -> str:
+    # A full-length template-style draft (>= 2200 chars) of the kind the
+    # reserve LLM path must never publish: generic blocklisted headings
+    # and stock sentences throughout.
+    sections = [
+        ("一次資料が示すのは、単純な賛否ではない", 0),
+        ("「平均的な利用者」だけで設計しない", 2),
+        ("KPIだけでは見えないものを拾う", 4),
+        ("最後に", 1),
+    ]
+    parts = []
+    for heading, start in sections:
+        body = "".join(
+            _TEMPLATE_SENTENCES[(start + i) % len(_TEMPLATE_SENTENCES)]
+            + f"この観点は、{heading}という見出しのもとで繰り返し確認されるべき論点です。"
+            for i in range(7)
+        )
+        parts.append(f"## {heading}\n\n{body}")
+    return "\n\n".join(parts)
+
+
 class WorldFrictionsReserveTests(unittest.TestCase):
     def test_provider_independent_reserve_inventory_is_replenished(self):
         paths = sorted((ROOT / "fallback" / "world-frictions").glob("*.json"))
@@ -58,17 +155,15 @@ class WorldFrictionsReserveTests(unittest.TestCase):
         self.assertEqual(before, after)
 
     def test_template_body_is_rejected_by_originality_gate(self):
-        # The published reserve article body (fixed 10-section template) must
-        # fail the gate even when its own slug is excluded from the corpus.
-        path = core.ARTICLE_DIR / "health-it-administrative-burden.md"
-        text = path.read_text(encoding="utf-8")
-        fm = originality.parse_frontmatter(text)
+        # A template body (blocklisted generic headings + stock sentences
+        # shared with other template articles) must fail the gate. The
+        # fixture is synthetic so rewrite merges cannot break it.
         result = originality.evaluate(
-            title=fm["title"],
-            body=originality.split_body(text),
-            tags=fm["tags"],
-            corpus=originality.load_corpus(core.ARTICLE_DIR),
-            slug=path.stem,
+            title="【平均的な利用者の設計は誰を置き去りにするのか】平均的な利用者と設計の違和感",
+            body=_template_body("平均的な利用者の設計を見直すことは、困っている人の順番を守る設計でもあります。"),
+            tags=["平均的な利用者", "設計"],
+            corpus=_synthetic_template_corpus(),
+            slug="synthetic-template-candidate",
         )
         self.assertFalse(result["passed"])
         self.assertGreaterEqual(result["metrics"]["max_jaccard5"], 0.30)
@@ -82,8 +177,7 @@ class WorldFrictionsReserveTests(unittest.TestCase):
             .read_text(encoding="utf-8")
         )
         spec.pop("held", None)
-        template_text = (core.ARTICLE_DIR / "health-it-administrative-burden.md").read_text(encoding="utf-8")
-        template_body = originality.split_body(template_text)
+        template_body = _synthetic_template_draft()
 
         def fake_call_openai(*, model, instructions, input_text, max_output_tokens, web_search):
             payload = json.loads(input_text)
