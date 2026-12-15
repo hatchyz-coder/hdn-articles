@@ -787,9 +787,23 @@
         "sourceTextCharacters": 3602,
         "inputCharacters": 3602
       }
+    },
+    "fc6bdab39ed3436698cedefad581ace88202b6b1442e80df33dad8b821748672": {
+      "modifiedTime": "2026-11-03T00:58:22.898Z",
+      "status": "generated",
+      "startedAt": "2026-12-15T15:24:58.907106+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-15T15:25:19.730149+00:00",
+      "slug": "esthetic-salon-sales-without-disrupting-atmosphere",
+      "score": 86,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3643,
+        "inputCharacters": 3643
+      }
     }
   },
-  "updatedAt": "2026-12-14T19:59:34.621451Z",
+  "updatedAt": "2026-12-15T15:25:19.730159+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
