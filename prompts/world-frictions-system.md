@@ -77,6 +77,8 @@ Do not force every article to use the same number of headings.
 A mechanical originality gate compares every draft against all published articles and blocks publication when the body is too similar to existing work, when too much of the text is shared boilerplate, or when the title's theme is not developed through the whole body. Write so the gate never has a reason to fire:
 
 - Every section heading must come from this topic's specific points. Never reuse a generic section structure from another article.
+- Never reuse a sentence from a published article. The gate blocks publication when even one sentence of 20 or more characters matches a published article verbatim, in Japanese or English. Quotations from primary sources must be visibly marked as quotations with their source; unmarked reuse fails.
+- Before drafting, compare the topic and angle against the existing article titles supplied with the brief. If the central question overlaps an existing article, choose a clearly different question or abandon the topic. A new article whose title/theme tokens are too similar to a published one is blocked; state the differentiation in the brief.
 - Do not include generic sections that would fit any topic — average-user design, KPI dashboards, exception exits, before/after measurement, burden allocation in the abstract. If such a point matters, prove it with this topic's concrete facts and sources, under a heading that names this topic.
 - The title's question must be developed through the whole body, not only the opening. The latter half must still be about this topic's specifics.
 - Write the English version as an independent adaptation with its own headings and phrasing. Never reuse sentence patterns from other articles.
