@@ -1,6 +1,6 @@
 ---
 title: "Reviewing LINE Broadcast Audiences before Sending | Practical Clinic Operations"
-description: "Practical guidance on clinic communications, ownership, privacy and human oversight, without claiming unverified automation capabilities."
+description: "Most LINE broadcast mistakes happen in the audience list, not the wording. Fresh segments, a pre-send read-back, count checks, and a stop-first response."
 publishedAt: 2026-12-12
 updatedAt: 2026-12-12
 category: "LHub Operations"
@@ -20,36 +20,54 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-A clinic workflow guide to reviewing line broadcast audiences before sending, with practical safeguards for confirmed information, communication and staff responsibilities.
+The scariest failure in a LINE broadcast is not a typo in the message. It is the message reaching people it was never meant for. Sending to everyone is easy. Sending only to the people who should receive it is the unglamorous work of maintaining audience conditions. Choosing LINE broadcast audiences well — and preventing misdelivery — is decided almost entirely before the send button is pressed.
 
-## What is the operational problem?
+Picture a notice arriving on the phone of someone who finished treatment long ago and was never meant to receive it. In the moment that person wonders "why me?", trust in the clinic quietly thins. The reverse error is just as real: someone who should have received the notice can only say at the reception desk that nothing arrived. Neither error is visible at the moment the send button is pressed.
 
-Reviewing LINE Broadcast Audiences before Sending should be approached as a communication and accountability task, not simply a chance to automate a message. People need to know which requests have been received, which conditions still require verification and who will contact them next.
+## Most Misdeliveries Happen in the Audience, Not the Wording
 
-## Understand the patient's experience
+Targeted LINE broadcasts sometimes land with people of the wrong profile: participants in a campaign that has ended, patients of a different department, people who no longer visit the clinic. From the recipient's side, the question is simple — "why did this come to me?" An irrelevant notice is merely annoying, but a message that touches on personal circumstances reaching the wrong person becomes a trust problem.
 
-Messages can be received without being fully reviewed. Distinguish acknowledgement, staff review, a decision and actual completion. Avoid claiming that a request has been approved when it has merely entered a queue.
+Wording can be proofread by eye. Audiences go wrong silently, on the far side of the screen. That is why audience selection sits at the center of misdelivery prevention for clinics. Before sending, what needs checking is not the elegance of the text but the correctness of who receives it.
 
-## Keep the necessary information limited
+## Tags and Audience Conditions Start Aging the Day They Are Set
 
-Ask only for details justified by the specific purpose. Set clear access rights and avoid sharing personal or clinical information across recipients without verifying authority. Record confirmed facts and unresolved questions separately.
+The classic misdelivery is an old tag left in place while a new message goes out to everyone. Audience conditions may be correct when created, but they rot with time: patients who finished treatment, cancelled appointments, or registered in a different period. If nobody reviews the freshness of the conditions, the audience becomes a patchwork of past correctness.
 
-## Clarify ownership
+Tags outlive the memory of whoever applied them. Staff change; tags stay, without complaint. That is why every broadcast should reopen the question: is this audience condition still true today? Recording when a condition was created and why gives the next person a chance to notice when it has gone stale.
 
-Assign one responsible person for each stage: reception, professional decision-making where necessary, and communication. When that person is unavailable, use an explicit handoff instead of assuming someone else will respond.
+## Read Back the Audience and the Exclusions Before Sending
 
-## Align the channels
+Misdelivery prevention comes down to a pre-send read-back. The items to confirm are the target audience, the exclusion conditions, the purpose of the broadcast, who is responsible for the check, and the contact point for corrections if something goes wrong. Reading these aloud before every send dissolves most assumptions.
 
-A clinic may communicate through phone calls, messaging, a website and in-person notices. Before updating an instruction, identify all affected channels and make sure outdated versions do not remain in circulation. Correct known errors and document what changed.
+The count check is especially effective. Estimate in advance roughly how many recipients the audience should contain, and stop the send if the actual count is far off. A count discrepancy is the most honest signal that a condition is wrong. Separating roles helps too: the person who writes the message should not be the only person who verifies the audience and sends it. A one-person write-and-send workflow is fast, but it offers exactly one chance to catch a mistake.
 
-## Provide a human escalation path
+One easily missed factor is the gap between preparing a broadcast and sending it. A message prepared on Friday evening for Monday morning will not reflect weekend appointment changes or new registrations. The audience at preparation time and the audience at send time are two different things. Even with scheduled sending, building in a final recheck of the count and conditions just before transmission prevents this time-lag misdelivery.
 
-Automation can support routine information but should not replace clinical judgment. Verify the actual capabilities of connected systems before designing automated action. Make exceptions and contacts with qualified professionals available when the case goes beyond routine administration.
+## "Everyone" Also Needs Checking
 
-## Verify rather than assume success
+Audience selection is not only about narrowing. Even a broadcast decided as "send to everyone" requires a look at who "everyone" includes: test accounts, staff members' personal accounts, people who asked to stop receiving messages. Unintended recipients inside "everyone" are misdelivery too.
 
-Measure repeated questions, corrections, delayed replies and user understanding alongside the number of messages processed. The aim is a reliable explanation and a completed task, not a high message count alone.
+The reverse error exists as well. An audience narrowed with good intentions can miss people who should have received the message because a condition has a gap. Audience review has to ask both questions — who will receive this, and who will not. Missed recipients are invisible, which is exactly why the way conditions are built needs periodic review.
 
-## Review before use
+The clue to missed recipients is a skewed response after sending: no appointments or inquiries at all from a group that should have been included, or a run of "I never received the notice" comments at the reception desk. Those signals point to a gap in the audience conditions. Misdelivery prevention is complete only when it covers both directions — stopping oversend and confirming that the right people were reached. This is the easily missed face of misdelivery. Errors of sending too much come back as voices; errors of not reaching someone remain as silence. The absence of complaints is not proof that the right people were reached.
 
-Check the responsible team, intended audience, effective date and contact details. Do not promise clinical outcomes or system functions that have not been confirmed.
+## Personal Messages Deserve a Heavier Audience Check
+
+Appointment changes, test-related notices, and individual follow-ups touch personal circumstances and should not simply ride on broadcast mechanics. The more personal the content, the greater the damage when it reaches the wrong person. Where recipients are individually identifiable, confirm each address before sending and handle the exchange through channels where identity is verified.
+
+Wording needs the same care. In line with medical advertising considerations, avoid asserting treatment effects or efficacy, and write only what can be stated as fact. A correct audience with overreaching wording is still a problem. Audience selection and careful wording are two wheels of the same cart.
+
+## When a Misdelivery Happens, Stop Before You Correct
+
+Even so, misdeliveries can occur. The first move is not sending a correction — it is stopping any further sends. Next, establish the scope: who received what. A correction sent while the scope is still fuzzy becomes a second misdelivery.
+
+Whether a sent message can be recalled, and how far a recall reaches, depends on the specifications of the service in use. Do not assume "we can just unsend it" without confirming those specifications. If a message containing personal information went to the wrong people, report it through the clinic's established procedure and consider contacting those affected. Keep a minimal record — send time, audience conditions, scope, and response — and feed it into the next round of audience selection.
+
+In the correction itself, people who were never the intended audience should receive an apology for the mistaken message and a request to delete it, while intended recipients should receive the correct notice afresh. The correction must not itself contain personal information. A message sent to fix an error must not become the doorway to the next one.
+
+## Measure Corrections and "Why Me?" Inquiries, Not Send Volume
+
+Whether audience selection is working cannot be read from broadcast counts. Watch the number of audience corrections, the inquiries asking why a message arrived, and changes in opt-outs and blocks.
+
+The accuracy of misdelivery prevention is measured by the quiet after sending. Keep audience conditions fresh, read back targets and exclusions with a count check before every send, and treat personal messages individually. The quiet after sending is not always evidence of success. The silence of people who were never reached wears the same face. Choosing a LINE broadcast audience is, in the end, the work of turning respect for the recipient into procedure.
