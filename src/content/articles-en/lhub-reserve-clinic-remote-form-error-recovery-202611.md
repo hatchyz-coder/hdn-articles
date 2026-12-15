@@ -1,6 +1,6 @@
 ---
 title: "Helping Patients Recover from Online Form Errors: A Practical Clinic Workflow"
-description: "A form error erases more than text. This guide treats recovery as preserving input, resume points, alternative contact routes, and duplicate safeguards so patient effort is not wiped out."
+description: "A form error erases more than text. This guide treats recovery as preserving input, resume points, alternative contact routes, and duplicate safeguards so effort is not wiped out."
 publishedAt: 2026-12-06
 updatedAt: 2026-12-06
 category: "LHub Operations"

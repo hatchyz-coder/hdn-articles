@@ -1,6 +1,6 @@
 ---
 title: "Minimum Necessary Information for Referrals: A Practical Clinic Workflow"
-description: "When a patient retells their story from the start at the receiving clinic, the problem is rarely volume. It is whether the first decision materials sit at the front, in decision order."
+description: "When a patient retells their story from the start at the receiving clinic, the problem is rarely volume. It is whether the first decision materials sit at the front, in order."
 publishedAt: 2026-11-29
 updatedAt: 2026-11-29
 category: "LHub Operations"

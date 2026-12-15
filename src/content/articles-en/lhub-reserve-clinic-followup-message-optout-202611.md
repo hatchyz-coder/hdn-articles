@@ -1,6 +1,6 @@
 ---
 title: "Respecting Follow-Up Message Opt-Out Requests: A Practical Clinic Workflow"
-description: "When the way to stop follow-up messages is invisible, a mild wish to opt out grows into blocking. Treat opt-out handling, from receipt to prompt reflection and easy restart, as part of delivery quality."
+description: "When the way to stop follow-up messages is invisible, a mild wish to opt out grows into blocking. Treat opt-out handling, through to easy restart, as delivery quality."
 publishedAt: 2026-12-09
 updatedAt: 2026-12-09
 category: "LHub Operations"

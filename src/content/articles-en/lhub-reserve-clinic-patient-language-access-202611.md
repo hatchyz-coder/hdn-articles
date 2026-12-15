@@ -1,6 +1,6 @@
 ---
 title: "Making Clinic Instructions Understandable across Languages: A Practical Clinic Workflow"
-description: "Nodding is not proof of understanding. This guide designs language access around confirmation loops—paraphrase, repeat-back, and next-step checks—rather than translation polish alone."
+description: "Nodding is not proof of understanding. This guide designs language access around confirmation loops—paraphrase, repeat-back, and next-step checks—not translation polish."
 publishedAt: 2026-12-07
 updatedAt: 2026-12-07
 category: "LHub Operations"

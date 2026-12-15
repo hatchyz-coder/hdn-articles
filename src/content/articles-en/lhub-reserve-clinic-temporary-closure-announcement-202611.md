@@ -1,6 +1,6 @@
 ---
 title: "Communicating Unexpected Clinic Hours Changes | Practical Clinic Operations"
-description: "The hard part of announcing a temporary closure or hours change is not issuing the new notice but retrieving the old ones. Direct contact with booked patients and a systematic sweep of outdated notices come first."
+description: "Announcing a temporary closure or hours change is hard not because of the new notice, but because old ones linger. Contact booked patients and sweep outdated notices first."
 publishedAt: 2026-12-11
 updatedAt: 2026-12-11
 category: "LHub Operations"

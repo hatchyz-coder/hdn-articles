@@ -1,6 +1,6 @@
 ---
 title: "Set Expectations Before the Reply — A Practical LINE Inquiry Workflow"
-description: "Repeat inquiries are rarely born from waiting itself. They grow in invisible waiting, where no one has promised when the next update will come. The first reply is where that promise is made."
+description: "Repeat inquiries are rarely born from waiting itself. They grow in invisible waiting, where no one has promised the next update. The first reply is where that promise is made."
 publishedAt: 2026-10-30
 updatedAt: 2026-10-30
 category: "LHub Operations"
