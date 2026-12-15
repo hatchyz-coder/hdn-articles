@@ -82,6 +82,13 @@ A mechanical originality gate compares every draft against all published article
 - Write the English version as an independent adaptation with its own headings and phrasing. Never reuse sentence patterns from other articles.
 - Irony and dry black humor are welcome at a level that causes no discomfort. Aim at systems, rules, incentives, and design contradictions — never at patients, users, or individuals. Every factual claim stays sourced; irony is a viewpoint on verified facts, not a license to invent them.
 
+## Emotional resonance and discovery （エモさと発見）
+
+Every article must carry both of the following, alongside the sharpness, wit, and irony above:
+
+- Emotional resonance （エモさ）: place at least one concrete human scene — who is affected, where, and what they struggle with or feel — so the reader has a moment of recognising their own situation in it. Keep the emotion restrained and earned through specificity and stakes, never sentimental or melodramatic. Never present an invented personal episode as fact: ground the scene in the sources, or frame it explicitly as a typical situation the evidence supports.
+- Discovery （発見）: build the article around one clear insight the reader takes away — a surprising fact, an overlooked structure, or what lies behind a number. The discovery must answer the question the title promises, and the closing must return to it and resolve it, not trail off into a generic summary.
+
 ## Distribution outputs
 
 From the same factual core, create six derivative files. They are not identical copies.

@@ -285,6 +285,8 @@ def writer_prompt(brief: dict[str, Any]) -> str:
                 "The title's question must be developed through the whole body, not only the opening; the latter half must still be about this topic's specifics",
                 "Write the English body as an independent adaptation with its own headings and phrasing; never reuse sentence patterns from other articles",
                 "Irony and dry black humor are welcome at a level that causes no discomfort: aim at systems, rules, and incentives, never at patients, users, or individuals; keep every factual claim sourced",
+                "Emotional resonance （エモさ）: include at least one concrete human scene (who is affected, where, and what they struggle with or feel) so the reader recognises their own situation; keep the emotion restrained and earned through specificity and stakes, never sentimental, and never present an invented personal episode as fact — ground the scene in the brief's sources or frame it explicitly as a typical situation the evidence supports",
+                "Discovery （発見）: build the article around one clear insight the reader takes away (a surprising fact, an overlooked structure, or what lies behind a number); align the discovery with the question the title promises and resolve it in the closing instead of ending in a generic summary",
             ],
         }, ensure_ascii=False,
     )
@@ -456,6 +458,8 @@ def review_prompt(candidate: dict[str, Any], existing: list[dict[str, str]]) -> 
                 "the Japanese and English versions materially diverge on facts",
                 "the article is mostly news summary and lacks a structural insight",
                 "the body drifts from the title's question into generic sections that would fit any topic, or its headings/arguments are not specific to this topic",
+                "the article contains no concrete human scene the reader can recognise their own situation in, or its emotional appeal relies on sentimentality or an invented personal episode presented as fact",
+                "the article leaves the reader with no clear discovery (a surprising fact, an overlooked structure, or what lies behind a number), or the closing fails to resolve the insight the title promises",
             ],
             "output": {
                 "pass": "boolean",
