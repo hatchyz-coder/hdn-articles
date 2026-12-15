@@ -1,19 +1,35 @@
 #!/usr/bin/env python3
 """Content originality gate for HDN Articles.
 
-Blocks publication of template-generated near-duplicate articles. The method
+Blocks publication of template-generated near-duplicate articles and of any
+reuse of existing text or topics (user directive 2026-12-15: reusing the
+same sentences or the same topic/angle is strictly forbidden). The method
 mirrors the 2026-12-15 corpus audit (see the audit report for calibration):
 
 - character 5-gram Jaccard similarity against every published article
 - boilerplate ratio: share of character 8-grams shared with >=2 other articles
+- sentence-level reuse: one verbatim sentence of >=20 characters shared with
+  a published article blocks publication (sentences visibly marked as
+  quotations only warn; site-standard notices such as legal disclaimers and
+  source-attribution lines are excluded)
+- topic duplication: token similarity of title + theme terms against every
+  published article; >=0.50 blocks a new article whose angle is not
+  differentiated
 - theme coverage: share of ~400-char body blocks that mention a theme term
   derived from the title/tags (overall and latter half)
 - generic-heading blocklist (template headings identified by the audit)
-- English mirror: Jaccard against the EN corpus + EN heading blocklist
+- English mirror: Jaccard + sentence reuse against the EN corpus + EN
+  heading blocklist
 
 Thresholds are calibrated on the audited corpus, whose distribution is
-bimodal: legitimate articles stay at Jaccard <= 0.09 / boilerplate <= 0.19,
-while template articles sit at Jaccard >= 0.64 / boilerplate >= 0.74.
+bimodal: legitimate articles stay at Jaccard <= 0.09 / boilerplate <= 0.19 /
+topic similarity <= 0.30, while template articles sit at Jaccard >= 0.64 /
+boilerplate >= 0.74 / topic similarity up to 0.67. Sentence-level sharing
+among legitimate articles is limited to standard notices and one stock
+sentence reused by seven LHub articles; pre-existing sharing in an
+unchanged published article warns instead of failing, so the strict rules
+bind new and rewritten text without retroactively blocking untouched
+articles.
 
 Usage:
   # Gate one candidate file (exit 1 when it fails)
@@ -39,17 +55,27 @@ DEFAULT_ARTICLE_DIR = ROOT / "src" / "content" / "articles"
 DEFAULT_EN_DIR = ROOT / "src" / "content" / "articles-en"
 
 # Fail thresholds (publication blocked). Warn bands surface quality targets
-# without blocking: boilerplate < 0.25, theme coverage >= 0.75.
-JACCARD_FAIL = 0.30
-JACCARD_WARN = 0.20
-BOILERPLATE_FAIL = 0.30
-BOILERPLATE_WARN = 0.25
+# without blocking: boilerplate < 0.25, theme coverage >= 0.75. Tightened
+# 2026-12-15 (Jaccard/boilerplate fail 0.30 -> 0.20) per the user's
+# no-reuse directive; legitimate corpus maxima are 0.09 / 0.19.
+JACCARD_FAIL = 0.20
+JACCARD_WARN = 0.12
+BOILERPLATE_FAIL = 0.20
+BOILERPLATE_WARN = 0.15
 THEME_COVERAGE_FAIL = 0.50
 THEME_COVERAGE_WARN = 0.75
 LATTER_COVERAGE_FAIL = 0.25
 LATTER_COVERAGE_WARN = 0.50
-EN_JACCARD_FAIL = 0.30
-EN_JACCARD_WARN = 0.20
+EN_JACCARD_FAIL = 0.20
+EN_JACCARD_WARN = 0.12
+# Sentence-level reuse: a single shared sentence of >=20 normalized
+# characters blocks publication (quotations marked as such only warn).
+SENTENCE_MIN_CHARS = 20
+SENTENCE_MIN_WORD_CHARS = 10
+# Topic duplication: title+theme token Jaccard. Legitimate corpus maximum
+# is 0.294; template reserve articles reach 0.667.
+TOPIC_SIMILARITY_FAIL = 0.50
+TOPIC_SIMILARITY_WARN = 0.35
 # Template articles carry 4-13 blocklisted headings; a single coincidental
 # generic heading (e.g. a closing heading) only warns.
 BLOCKLIST_FAIL_HITS = 2
@@ -222,6 +248,105 @@ def theme_terms(title: str, tags: list[str]) -> list[str]:
     return out
 
 
+def topic_tokens(title: str, tags: list[str]) -> set[str]:
+    return {normalize(t) for t in theme_terms(title, tags)}
+
+
+# Site-standard notices (legal disclaimers, source-attribution lines) are
+# repeated verbatim by design; they are not article prose reuse and are
+# excluded from the sentence-level check (counted separately in audits).
+STANDARD_NOTICE_PATTERNS = [
+    re.compile(r"個別の(診療|医療|法務|広告)判断は"),
+    re.compile(r"この記事は.*公開情報をもとに.*整理したものです"),
+    re.compile(r"専門家に(ご)?相談ください"),
+    re.compile(r"This article is an HDN practical interpretation"),
+    re.compile(r"does not constitute (medical|legal|financial) advice", re.I),
+    re.compile(r"for informational purposes only", re.I),
+]
+
+_QUOTE_BRACKETS = "「」『』“”"
+
+
+def _strip_markdown(text: str) -> str:
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"https?://\S+", "", text)
+    return re.sub(r"[*_`~]", "", text)
+
+
+def _sentence_norm(text: str) -> str:
+    norm = normalize(_strip_markdown(text))
+    return norm.translate({ord(c): None for c in _QUOTE_BRACKETS})
+
+
+def _is_notice(norm: str) -> bool:
+    return any(pattern.search(norm) for pattern in STANDARD_NOTICE_PATTERNS)
+
+
+def sentences_of(body: str) -> list[dict[str, Any]]:
+    """Extract comparable sentences with quotation/notice flags.
+
+    A sentence counts when it has >=20 normalized characters, >=10 word
+    characters, and either ends with sentence punctuation or is >=40
+    characters (headings, link fragments and citation-list entries are
+    excluded). Sentences inside 「」『』“” spans or blockquote lines are
+    flagged as quotations. Source/reference sections are excluded: citing
+    the same source in the same format is not prose reuse.
+    """
+    out: list[dict[str, Any]] = []
+    # Split into heading-delimited blocks so source sections can be skipped.
+    blocks: list[tuple[str, str]] = []
+    heading = ""
+    buf: list[str] = []
+    for line in body.splitlines():
+        if line.startswith("## ") or line.startswith("### "):
+            blocks.append((heading, "\n".join(buf)))
+            heading = line.lstrip("#").strip()
+            buf = []
+        else:
+            buf.append(line)
+    blocks.append((heading, "\n".join(buf)))
+
+    for heading, block in blocks:
+        if re.search(r"(出典|参考|一次資料|Sources?|References)", heading):
+            continue
+        for para in re.split(r"\n\s*\n", block):
+            spans = [
+                _sentence_norm(m.group(0))
+                for m in re.finditer(r"「[^」]*」|『[^』]*』|“[^”]*”|\"[^\"]*\"", para)
+            ]
+            para_has_citation = "（出典" in para or "(出典" in para
+            for raw_line in para.splitlines():
+                line = raw_line.strip()
+                if not line or line.startswith("#"):
+                    continue
+                quote_line = line.startswith(">")
+                if quote_line:
+                    line = line.lstrip(">").strip()
+                if re.match(r"^(出典|参考情報?|Sources?|References)\s*[:：]", line):
+                    continue
+                if re.match(r"^[-*+]\s", line) and "http" in line:
+                    continue  # source-list entry, not prose
+                text = _strip_markdown(line)
+                for part in re.split(r"(?<=[。！？])|(?<=[.!?])\s+", text):
+                    norm = _sentence_norm(part)
+                    if len(norm) < SENTENCE_MIN_CHARS:
+                        continue
+                    if sum(1 for ch in norm if ch.isalnum()) < SENTENCE_MIN_WORD_CHARS:
+                        continue
+                    ends_sentence = norm.endswith(("。", "！", "？", ".", "!", "?"))
+                    if not ends_sentence and len(norm) < 40:
+                        continue
+                    quoted = quote_line or any(
+                        span and (norm in span or span in norm) for span in spans
+                    ) or (para_has_citation and bool(spans))
+                    out.append({
+                        "norm": norm,
+                        "quoted": bool(quoted),
+                        "notice": _is_notice(norm),
+                    })
+    return out
+
+
 def load_corpus(article_dir: Path) -> list[dict[str, Any]]:
     corpus: list[dict[str, Any]] = []
     if not article_dir.exists():
@@ -241,6 +366,8 @@ def load_corpus(article_dir: Path) -> list[dict[str, Any]]:
             "norm": norm,
             "grams5": char_ngrams(norm, 5),
             "shingles8": char_ngrams(norm, 8),
+            "sentences": sentences_of(body),
+            "topic_tokens": topic_tokens(fm["title"], fm["tags"]),
         })
     return corpus
 
@@ -333,6 +460,81 @@ def evaluate(
     elif blocked_hits:
         warnings.append(f"blocklisted generic heading: {blocked_hits[0]}")
 
+    # Pre-existing state: an unchanged published article (same slug, same
+    # body) introduces no new duplication, so sentence/topic findings warn
+    # instead of failing. New articles and rewrites (changed body) get the
+    # full strict rules. Topic findings also warn when the title is
+    # unchanged, because rewrites keep titles by policy.
+    existing_entry = (
+        next((c for c in corpus if c["slug"] == slug), None) if slug else None
+    )
+    unchanged = bool(existing_entry and existing_entry["norm"] == norm)
+    title_unchanged = bool(existing_entry and existing_entry["title"] == title)
+
+    # Sentence-level reuse: one shared sentence of >=20 chars blocks.
+    sentence_partners: dict[str, set[str]] = {}
+    for other in others:
+        for sent in other.get("sentences", []):
+            if not sent["notice"]:
+                sentence_partners.setdefault(sent["norm"], set()).add(other["slug"])
+    shared_sentences: list[tuple[str, list[str]]] = []
+    quoted_shared: list[tuple[str, list[str]]] = []
+    notice_count = 0
+    for sent in sentences_of(body):
+        if sent["notice"]:
+            notice_count += 1
+            continue
+        partners = sentence_partners.get(sent["norm"])
+        if not partners:
+            continue
+        target = quoted_shared if sent["quoted"] else shared_sentences
+        target.append((sent["norm"], sorted(partners)))
+    if shared_sentences:
+        examples = "; ".join(
+            f"\"{text[:40]}...\" ({', '.join(partners[:3])})"
+            for text, partners in shared_sentences[:3]
+        )
+        message = (
+            f"{len(shared_sentences)} sentence(s) reused verbatim from "
+            f"published articles: {examples}"
+        )
+        if unchanged:
+            warnings.append(
+                "pre-existing " + message
+                + " — rephrase when this article is next revised"
+            )
+        else:
+            failures.append(message)
+    if quoted_shared:
+        warnings.append(
+            f"{len(quoted_shared)} quoted sentence(s) also appear in "
+            "published articles (marked as quotation)"
+        )
+
+    # Topic duplication: title + theme tokens vs published articles.
+    candidate_tokens = topic_tokens(title, tags)
+    topic_max = 0.0
+    topic_partner = ""
+    for other in others:
+        sim = jaccard(candidate_tokens, other.get("topic_tokens", set()))
+        if sim > topic_max:
+            topic_max = sim
+            topic_partner = other["slug"]
+    if topic_max >= TOPIC_SIMILARITY_FAIL:
+        message = (
+            f"topic similarity {topic_max:.3f} >= {TOPIC_SIMILARITY_FAIL} "
+            f"(closest: {topic_partner}); differentiate the angle or drop the topic"
+        )
+        if title_unchanged or unchanged:
+            warnings.append("pre-existing " + message)
+        else:
+            failures.append(message)
+    elif topic_max >= TOPIC_SIMILARITY_WARN:
+        warnings.append(
+            f"topic similarity {topic_max:.3f} >= {TOPIC_SIMILARITY_WARN} "
+            f"(closest: {topic_partner})"
+        )
+
     metrics: dict[str, Any] = {
         "max_jaccard5": round(max_sim, 4),
         "max_sim_partner": max_partner,
@@ -340,6 +542,14 @@ def evaluate(
         "theme_coverage": round(coverage, 3),
         "latter_coverage": round(latter_coverage, 3),
         "blocked_headings": blocked_hits,
+        "shared_sentence_count": len(shared_sentences),
+        "shared_sentence_partners": sorted(
+            {p for _text, partners in shared_sentences for p in partners}
+        )[:10],
+        "quoted_shared_sentence_count": len(quoted_shared),
+        "standard_notice_count": notice_count,
+        "topic_max_similarity": round(topic_max, 3),
+        "topic_max_partner": topic_partner,
     }
 
     if en_body is not None and en_corpus is not None:
@@ -373,6 +583,56 @@ def evaluate(
             )
         elif en_blocked:
             warnings.append(f"blocklisted EN generic heading: {en_blocked[0]}")
+
+        # EN sentence-level reuse, same rules as JA.
+        en_norm = normalize(en_body)
+        en_existing = (
+            next((c for c in en_corpus if c["slug"] == slug), None) if slug else None
+        )
+        en_unchanged = bool(en_existing and en_existing["norm"] == en_norm)
+        en_sentence_partners: dict[str, set[str]] = {}
+        for other in en_others:
+            for sent in other.get("sentences", []):
+                if not sent["notice"]:
+                    en_sentence_partners.setdefault(sent["norm"], set()).add(other["slug"])
+        en_shared: list[tuple[str, list[str]]] = []
+        en_quoted_shared = 0
+        for sent in sentences_of(en_body):
+            if sent["notice"]:
+                continue
+            partners = en_sentence_partners.get(sent["norm"])
+            if not partners:
+                continue
+            if sent["quoted"]:
+                en_quoted_shared += 1
+            else:
+                en_shared.append((sent["norm"], sorted(partners)))
+        metrics["en_shared_sentence_count"] = len(en_shared)
+        metrics["en_shared_sentence_partners"] = sorted(
+            {p for _text, partners in en_shared for p in partners}
+        )[:10]
+        metrics["en_quoted_shared_sentence_count"] = en_quoted_shared
+        if en_shared:
+            examples = "; ".join(
+                f"\"{text[:40]}...\" ({', '.join(partners[:3])})"
+                for text, partners in en_shared[:3]
+            )
+            message = (
+                f"{len(en_shared)} EN sentence(s) reused verbatim from "
+                f"published articles: {examples}"
+            )
+            if en_unchanged:
+                warnings.append(
+                    "pre-existing " + message
+                    + " — rephrase when this article is next revised"
+                )
+            else:
+                failures.append(message)
+        if en_quoted_shared:
+            warnings.append(
+                f"{en_quoted_shared} quoted EN sentence(s) also appear in "
+                "published articles (marked as quotation)"
+            )
 
     return {
         "passed": not failures,
@@ -426,13 +686,46 @@ def corpus_audit(
             ),
             "gate_passed": result["passed"],
             "failures": result["failures"],
+            "warnings": result["warnings"],
             **m,
         })
     counts = Counter(r["verdict"] for r in rows)
+
+    # Pair-level duplication statistics for the weekly audit: how many
+    # article pairs share at least one verbatim sentence, and which pairs
+    # duplicate a topic at fail-level similarity.
+    sentence_map: dict[str, set[str]] = {}
+    for article in corpus:
+        for sent in article["sentences"]:
+            if not sent["notice"]:
+                sentence_map.setdefault(sent["norm"], set()).add(article["slug"])
+    sentence_pairs: set[tuple[str, str]] = set()
+    for slugs in sentence_map.values():
+        ordered = sorted(slugs)
+        for i in range(len(ordered)):
+            for j in range(i + 1, len(ordered)):
+                sentence_pairs.add((ordered[i], ordered[j]))
+    topic_pairs: list[dict[str, Any]] = []
+    for i, first in enumerate(corpus):
+        for second in corpus[i + 1:]:
+            sim = jaccard(first["topic_tokens"], second["topic_tokens"])
+            if sim >= TOPIC_SIMILARITY_FAIL:
+                topic_pairs.append({
+                    "a": first["slug"],
+                    "b": second["slug"],
+                    "similarity": round(sim, 3),
+                })
+    topic_pairs.sort(key=lambda pair: -pair["similarity"])
+
     return {
         "articles": len(rows),
         "verdicts": dict(counts),
         "gate_failures": sum(1 for r in rows if not r["gate_passed"]),
+        "sentence_duplication_pairs": len(sentence_pairs),
+        "articles_with_shared_sentences": sum(
+            1 for r in rows if r.get("shared_sentence_count", 0) > 0
+        ),
+        "topic_duplication_pairs": topic_pairs,
         "rows": rows,
     }
 
@@ -488,11 +781,19 @@ def main() -> int:
     if args.corpus_audit:
         report = corpus_audit(args.article_dir, args.en_dir)
         summary = {k: report[k] for k in ("articles", "verdicts", "gate_failures")}
+        summary["sentence_duplication_pairs"] = report["sentence_duplication_pairs"]
+        summary["articles_with_shared_sentences"] = report["articles_with_shared_sentences"]
+        summary["topic_duplication_pairs"] = len(report["topic_duplication_pairs"])
         print(json.dumps(summary, ensure_ascii=False, indent=2))
         severe = [r["slug"] for r in report["rows"] if r["verdict"] == "severe"]
         if severe:
             print(f"severe ({len(severe)}): " + ", ".join(severe[:20])
                   + (" ..." if len(severe) > 20 else ""))
+        for pair in report["topic_duplication_pairs"][:10]:
+            print(
+                f"topic duplication {pair['similarity']:.3f}: "
+                f"{pair['a']} x {pair['b']}"
+            )
         if args.report:
             args.report.parent.mkdir(parents=True, exist_ok=True)
             args.report.write_text(
@@ -523,7 +824,9 @@ def main() -> int:
             print(
                 f"[{status}] {result['slug']}: jaccard={m['max_jaccard5']:.3f} "
                 f"({m['max_sim_partner']}) boilerplate={m['boilerplate_ratio']:.3f} "
-                f"theme={m['theme_coverage']:.3f} latter={m['latter_coverage']:.3f}"
+                f"theme={m['theme_coverage']:.3f} latter={m['latter_coverage']:.3f} "
+                f"shared_sentences={m['shared_sentence_count']} "
+                f"topic={m['topic_max_similarity']:.3f} ({m['topic_max_partner']})"
             )
             for failure in result["failures"]:
                 print(f"  FAIL: {failure}")

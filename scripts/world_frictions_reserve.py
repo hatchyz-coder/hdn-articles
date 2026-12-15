@@ -89,6 +89,15 @@ def build_brief(spec: dict[str, Any], sources: list[dict[str, str]]) -> dict[str
         },
         "verified_facts": [],
         "sources": sources,
+        "originality_constraints": (
+            "Never reuse any sentence (20+ characters) from a published "
+            "article, in Japanese or English; mark primary-source "
+            "quotations as quotations with their source. Compare the topic "
+            "and angle against existing_article_titles before writing; if "
+            "the central question overlaps an existing article, reframe to "
+            "a clearly different question."
+        ),
+        "existing_article_titles": [],
     }
 
 
@@ -107,10 +116,16 @@ def validate_spec(
         if not str(spec[field]).strip():
             raise ValueError(f"reserve brief field is empty: {field}")
     sources, _ = core.validate_sources(_sources(spec), set())
+    existing: list[dict[str, Any]] = []
     if check_duplicate:
         probe = {"slug": spec["slug"], "canonical": {"title": spec["title"]}}
-        core.check_duplicate(probe, core.existing_world_frictions(), sources)
-    return build_brief(spec, sources), sources
+        existing = core.existing_world_frictions()
+        core.check_duplicate(probe, existing, sources)
+    brief = build_brief(spec, sources)
+    brief["existing_article_titles"] = [
+        str(entry.get("title") or entry.get("slug") or "") for entry in existing
+    ]
+    return brief, sources
 
 
 def _instructions() -> str:

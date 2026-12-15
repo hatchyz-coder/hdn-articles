@@ -220,6 +220,12 @@ class ContentOriginalityGateTests(unittest.TestCase):
             "深夜のコンビニで休憩を守ることは、店員の健康と店舗の運営の両方を守ることです。"
         )
 
+    def _fresh_body_with(self, extra_sentence: str) -> str:
+        marker = "## 休憩が消える仕組み"
+        return self._fresh_body().replace(
+            marker, extra_sentence + "\n\n" + marker, 1
+        )
+
     def test_template_article_fails_gate(self):
         result = originality.evaluate(
             title="【平均的な利用者の設計は誰を置き去りにするのか】平均的な利用者と設計の違和感",
@@ -302,6 +308,110 @@ class ContentOriginalityGateTests(unittest.TestCase):
         self.assertTrue(result["passed"], result["failures"])
         self.assertTrue(any("blocklisted" in w for w in result["warnings"]))
 
+    def test_sentence_reuse_fails_gate(self):
+        result = originality.evaluate(
+            title="【深夜のコンビニ店員の休憩は守られているか】24時間営業と労働時間の違和感",
+            body=self._fresh_body_with(_SHARED_LIBRARY_SENTENCE),
+            tags=["コンビニ", "労働時間"],
+            corpus=self.corpus,
+            slug="synthetic-sentence-reuse-candidate",
+        )
+        self.assertFalse(result["passed"])
+        self.assertTrue(
+            any("reused verbatim" in f for f in result["failures"]),
+            result["failures"],
+        )
+        self.assertGreaterEqual(result["metrics"]["shared_sentence_count"], 1)
+
+    def test_quoted_sentence_only_warns(self):
+        result = originality.evaluate(
+            title="【深夜のコンビニ店員の休憩は守られているか】24時間営業と労働時間の違和感",
+            body=self._fresh_body_with(f"「{_SHARED_LIBRARY_SENTENCE}」"),
+            tags=["コンビニ", "労働時間"],
+            corpus=self.corpus,
+            slug="synthetic-quoted-sentence-candidate",
+        )
+        self.assertTrue(result["passed"], result["failures"])
+        self.assertTrue(
+            any("quoted sentence" in w for w in result["warnings"]),
+            result["warnings"],
+        )
+
+    def test_topic_duplication_fails_for_new_article(self):
+        topic_a = next(
+            c for c in self.corpus if c["slug"] == "synthetic-topic-a"
+        )
+        topic_b = next(
+            c for c in self.corpus if c["slug"] == "synthetic-topic-b"
+        )
+        result = originality.evaluate(
+            title=topic_a["title"],
+            body=topic_b["body"],
+            tags=topic_a["tags"],
+            corpus=self.corpus,
+            slug="synthetic-topic-duplicate-candidate",
+        )
+        self.assertFalse(result["passed"])
+        self.assertTrue(
+            any("topic similarity" in f for f in result["failures"]),
+            result["failures"],
+        )
+
+    def test_topic_duplication_warns_for_rewrite(self):
+        # synthetic-topic-b's title is fail-level similar to
+        # synthetic-topic-a's. A rewrite keeps the title, so the topic
+        # finding must warn, not fail.
+        topic_b = next(
+            c for c in self.corpus if c["slug"] == "synthetic-topic-b"
+        )
+        revised = (
+            topic_b["body"]
+            + "\n\n現金アクセスの点検は、店舗の受付と引き出しの両方を同じ表で見ることから始まります。\n"
+        )
+        result = originality.evaluate(
+            title=topic_b["title"],
+            body=revised,
+            tags=topic_b["tags"],
+            corpus=self.corpus,
+            slug="synthetic-topic-b",
+        )
+        self.assertTrue(result["passed"], result["failures"])
+        self.assertFalse(
+            any("topic similarity" in f for f in result["failures"]),
+            result["failures"],
+        )
+        self.assertTrue(
+            any(
+                "pre-existing" in w and "topic similarity" in w
+                for w in result["warnings"]
+            ),
+            result["warnings"],
+        )
+
+    def test_preexisting_shared_sentence_warns(self):
+        # synthetic-normal-a shares one sentence with synthetic-normal-b.
+        # Evaluating it unchanged must warn, not fail: pre-existing
+        # sharing is fixed when the article is next revised.
+        normal_a = next(
+            c for c in self.corpus if c["slug"] == "synthetic-normal-a"
+        )
+        result = originality.evaluate(
+            title=normal_a["title"],
+            body=normal_a["body"],
+            tags=normal_a["tags"],
+            corpus=self.corpus,
+            slug="synthetic-normal-a",
+        )
+        self.assertTrue(result["passed"], result["failures"])
+        self.assertGreaterEqual(result["metrics"]["shared_sentence_count"], 1)
+        self.assertTrue(
+            any(
+                "pre-existing" in w and "reused verbatim" in w
+                for w in result["warnings"]
+            ),
+            result["warnings"],
+        )
+
     def test_corpus_audit_invariants(self):
         # Structural invariants over the real corpus. These hold regardless
         # of which articles have been rewritten, so rewrite merges never
@@ -354,6 +464,12 @@ class ContentOriginalityGateTests(unittest.TestCase):
         self.assertTrue(
             any(r["verdict"] == "ok" and r["gate_passed"] for r in report["rows"])
         )
+        # The strict audit also reports sentence-level and topic-level
+        # duplication across the corpus. Counts shrink as rewrites land,
+        # so only their presence and shape are invariant.
+        self.assertIsInstance(report["sentence_duplication_pairs"], int)
+        self.assertGreaterEqual(report["sentence_duplication_pairs"], 0)
+        self.assertIsInstance(report["topic_duplication_pairs"], list)
 
 
 if __name__ == "__main__":
