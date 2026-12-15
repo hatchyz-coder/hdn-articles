@@ -123,17 +123,30 @@ def main()->int:
         original_write(**values)
 
     core.write_github_output=capture_outputs
+    def finalize_reserve(trigger_reason):
+        # The reserve path now publishes only through the LLM brief path with
+        # the originality gate; when it cannot publish (specs held, providers
+        # down, gates rejecting), the run skips cleanly with publish=false.
+        outcome=reserve.materialize_reserve(trigger_reason)
+        if not outcome.get("publish"):
+            original_write(
+                publish="false",
+                reason=str(outcome.get("reason") or "world_frictions_reserve_unavailable"),
+                reserve_remaining=outcome.get("reserve_remaining", ""),
+                reserve_health=outcome.get("reserve_health", ""),
+            )
+        return outcome
     try:
         result=core.main()
         if captured.get("publish") in {False, "false"}:
             reason=str(captured.get("reason") or "fresh_path_not_publishable")
             print(f"FRESH_PATH_UNAVAILABLE_USING_RESERVE: {reason}")
-            reserve.materialize_reserve(reason)
+            finalize_reserve(reason)
         return result
     except RuntimeError as exc:
         if str(exc).startswith("All configured World Frictions providers failed:"):
             print(f"PROVIDER_UNAVAILABLE_USING_RESERVE: {exc}")
-            reserve.materialize_reserve(str(exc))
+            finalize_reserve(str(exc))
             return 0
         raise
 if __name__=="__main__": raise SystemExit(main())

@@ -46,5 +46,7 @@
       "url": "https://legalinstruments.oecd.org/public/doc/320/body-text.en.html",
       "kind": "primary"
     }
-  ]
+  ],
+  "held": true,
+  "held_reason": "Frozen 2026-12-15 after the corpus audit: deterministic template materialization was abolished. This spec stays as an LLM brief candidate only; unholding requires human editorial review."
 }

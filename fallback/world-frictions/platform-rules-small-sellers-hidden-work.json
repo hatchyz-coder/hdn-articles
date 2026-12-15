@@ -46,5 +46,7 @@
       "url": "https://digital-strategy.ec.europa.eu/en/policies/platform-business-trading-practices",
       "kind": "primary"
     }
-  ]
+  ],
+  "held": true,
+  "held_reason": "Frozen 2026-12-15 after the corpus audit: deterministic template materialization was abolished. This spec stays as an LLM brief candidate only; unholding requires human editorial review."
 }

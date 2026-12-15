@@ -62,7 +62,9 @@ class LHubDailyGuaranteeTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             reserve_dir = Path(tmp) / "reserve"
             reserve_dir.mkdir()
-            source = json.loads(next((ROOT / "fallback" / "lhub").glob("*.json")).read_text(encoding="utf-8"))
+            # Use the one reserve spec whose body passes the originality gate
+            # (2026-12-15 audit: the other 57 are template-generated).
+            source = json.loads((ROOT / "fallback" / "lhub" / "30-response-expectation.json").read_text(encoding="utf-8"))
             first = dict(source)
             first["slug"] = "used-reserve"
             second = dict(source)
@@ -78,6 +80,20 @@ class LHubDailyGuaranteeTests(unittest.TestCase):
                 )
             self.assertIsNotNone(chosen)
             self.assertEqual(chosen[1]["slug"], "fresh-reserve")
+
+    def test_template_reserve_is_skipped_by_originality_gate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            reserve_dir = Path(tmp) / "reserve"
+            reserve_dir.mkdir()
+            # 01-post-purchase-followup is a generation-1 template spec: its
+            # body must never be selected for publication again.
+            source = json.loads((ROOT / "fallback" / "lhub" / "01-post-purchase-followup.json").read_text(encoding="utf-8"))
+            source["slug"] = "template-reserve"
+            (reserve_dir / "01.json").write_text(json.dumps(source, ensure_ascii=False), encoding="utf-8")
+            with mock.patch.object(guarantee, "ARTICLE_DIR", Path(tmp) / "articles"), \
+                 mock.patch.object(guarantee, "ENGLISH_DIR", Path(tmp) / "articles-en"):
+                chosen = guarantee.choose_reserve(reserve_dir, {}, "2026-09-27")
+            self.assertIsNone(chosen)
 
     def test_unused_reserve_count_excludes_used_and_existing_slugs(self):
         with tempfile.TemporaryDirectory() as tmp:
