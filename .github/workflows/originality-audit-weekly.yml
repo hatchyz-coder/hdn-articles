@@ -1,0 +1,45 @@
+name: Content Originality Weekly Audit
+
+on:
+  schedule:
+    # Monday 10:23 JST: re-audit the whole corpus for template drift.
+    - cron: '23 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run corpus originality audit
+        id: audit
+        run: |
+          python scripts/check_content_originality.py --corpus-audit \
+            --report reports/originality-audit.json | tee /tmp/audit-summary.txt
+          {
+            echo '## Content originality weekly audit'
+            echo
+            echo '```'
+            cat /tmp/audit-summary.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if grep -q '"severe": [1-9]' /tmp/audit-summary.txt; then
+            echo "::warning title=Originality drift::Template-severe articles remain in the corpus. See the audit report artifact."
+          fi
+
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: originality-audit-${{ github.run_id }}
+          path: reports/originality-audit.json
+          retention-days: 90

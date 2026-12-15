@@ -24,6 +24,7 @@ on:
       - 'scripts/generate_world_frictions.py'
       - 'scripts/generate_world_frictions_multillm.py'
       - 'scripts/world_frictions_reserve.py'
+      - 'scripts/check_content_originality.py'
       - 'fallback/world-frictions/**'
       - 'tests/test_world_frictions_reserve.py'
       - 'tests/test_world_frictions_auto_publish.py'
