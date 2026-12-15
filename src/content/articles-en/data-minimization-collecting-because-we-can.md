@@ -1,7 +1,7 @@
 ---
 title: "Just Because Data Can Be Collected Does Not Mean It Should Be"
 socialTitle: "The hidden cost of collecting data just in case"
-description: "More data can expand analytical options, but it also expands explanation, governance, and breach impact. Data minimization is an operational design principle."
+description: "Data collected just in case brings duties to explain, protect, and delete it. GDPR Articles 5 and 25 show why minimization is a governance decision, not a storage setting."
 publishedAt: 2026-10-30
 category: "World Frictions"
 tags:
@@ -22,65 +22,53 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-Data collected 'just in case' becomes a permanent governance obligation. Capability to collect is not the same as necessity to collect.
+Count the required fields on an application form sometime: name, address, phone number, date of birth, occupation, household composition. How many of them does the service actually need in order to work? Data collected because it might be useful later becomes a management obligation the moment it is collected. So should everything collectable be collected? Article 5(1)(c) of the GDPR, the EU General Data Protection Regulation, states the data-minimization principle in one sentence: personal data shall be adequate, relevant, and limited to what is necessary in relation to the purposes for which they are processed. Read as a privacy virtue, the principle sounds polite. Read as a governance ledger, it has teeth.
 
-## Friction often sits on the other side of convenience
+Picture someone on a small phone screen, paused at a required field asking about household composition. Nothing on the screen says what the answer will be used for. The effort of typing takes a moment; the obligation to manage what was collected starts that same day. Every additional field adds one more thing to explain, to protect, and eventually to delete.
 
-Debates about data minimization are easy to reduce to speed, convenience, safety, or efficiency. The structural tension here is that collecting information for possible future use creates immediate and continuing governance obligations. A system does not need malicious intent to create a lopsided burden. If one group absorbs the extra checking, correction, explanation, or exception handling, the cost has merely moved.
+## "Just in Case" Is Not the Name of a Purpose
 
-## The real question is where the work goes
+Data minimization cannot be judged on its own, because necessity only means something against a purpose. Article 5(1)(b) of the GDPR, the purpose-limitation principle, requires personal data to be collected for specified, explicit, and legitimate purposes and not further processed in a manner incompatible with those purposes. Article 5(1)(c) then applies three tests. Data must be adequate, sufficient to achieve the purpose; relevant, rationally connected to it; and limited to what is necessary, no more than the purpose requires. Too little data fails the purpose. Unrelated data has no reason to exist. Related data beyond the necessary amount still fails minimization.
 
-New functions and automated steps are visible. Small compensating tasks are not. Re-entry, verification, escalation, explanation, monitoring, and manual correction often disappear from headline metrics.
+The OECD Privacy Guidelines follow the same order. The Collection Limitation Principle states that there should be limits to the collection of personal data, obtained by lawful and fair means and, where appropriate, with the knowledge or consent of the data subject. The Purpose Specification Principle requires purposes to be specified not later than the time of collection, with subsequent use limited to those purposes or compatible ones specified on each change of purpose. "Just in case" specifies no purpose at all. The only use guaranteed for just-in-case data is just-in-case storage. The first answer to whether everything collectable should be collected is therefore simple: data whose purpose cannot be named has no reason to be taken.
 
-If the purpose can be achieved without a data field, is collecting it actually necessary? That question separates technical capability from operational experience. A system can be valid in principle and still create avoidable friction in practice.
+## Every Dataset Held Creates Work to Explain, Protect, and Delete
 
-## Primary sources are better used as design constraints
+Treating data minimization as privacy etiquette hides the operational bill. The more data an organization holds, the more governance work it owes. Article 5(1)(e), storage limitation, requires personal data to be kept in a form permitting identification for no longer than is necessary for the purposes of processing. Article 5(2), accountability, makes the controller responsible for the principles in Article 5(1) and able to demonstrate compliance with them. In practice, every data field needs a defensible account of its purpose, retention period, who can access it, and the conditions under which it is deleted.
 
-This reserve is deliberately evergreen. It relies on primary or research material that can remain useful beyond a single news cycle. The sources address risk, user experience, transparency, accessibility, oversight, or accountability from different angles.
+Run that test field by field: can each one be explained in a single line covering purpose, retention, access, and deletion? A field that cannot be explained is not being governed; it is being warehoused. Storage looks cheap, but the accountability invoice is not, and it tends to arrive all at once, on the day of a breach notification or an access request. The wider the data held, the wider the impact of an incident and the wider the explanation owed to the people concerned. Data minimization is therefore not primarily a principle that shrinks analytical possibilities. It is a principle that reduces future governance burden in advance. What should be collected in full is not the data. It is the reason for each field.
 
-They should not be read as a binary instruction to adopt or reject a technology. A more useful interpretation is to treat them as design constraints: where should human judgment remain, what needs to be explained, who may be excluded, and what happens when the standard path fails?
+## The Default Setting Is Doing the Collecting
 
-## Do not design only for the average case
+Collecting everything collectable is usually not a technical necessity. It is a default. Article 25 of the GDPR addresses exactly this. Paragraph 1, data protection by design, requires the controller, both when determining the means of processing and during the processing itself, to implement appropriate technical and organisational measures, such as pseudonymisation, designed to implement data-protection principles such as data minimization in an effective manner. Paragraph 2, data protection by default, requires measures ensuring that by default only personal data necessary for each specific purpose are processed. The obligation applies to the amount of data collected, the extent of processing, the period of storage, and accessibility, including that data are not made accessible to an indefinite number of persons without the individual's intervention.
 
-Most systems look smooth when the user has the expected device, documentation, ability, language, timing, and context. Friction becomes visible at the edges: interrupted processes, accessibility needs, unusual circumstances, missing credentials, or cases that require explanation.
+Required form fields, analytics tools collecting at their factory settings, logs retained without expiry: each is a default chosen by someone, or inherited by no one in particular. The privacy notice may run to pages of careful prose while the form silently asks for everything. That gap is the friction at the center of data minimization and just-in-case collection. Governance shows up not in the thickness of the policy document but in the design of the defaults. What is easy to overlook is that much of the collection volume is not anyone's decision at all — it is inherited default settings. Form fields and analytics tools at their factory settings persist long after whoever set them has moved on. Data minimization is, before anything else, the work of auditing those defaults. Setting the default to "collect only what is necessary" is a management decision that reduces accountability exposure before it is a courtesy to users.
 
-If edge cases are dismissed as rare, they often reappear as concentrated support work. The system may look efficient while people outside the system perform the hidden reconciliation.
+## Collecting Less Also Makes the Data More Accurate
 
-## Automation changes work more often than it removes work
+Data minimization is not only about volume. The OECD Data Quality Principle states that personal data should be relevant to the purposes for which they are to be used and, to the extent necessary for those purposes, accurate, complete, and kept up to date. Data nobody uses does not get updated. It ages in place, turns into analytical noise, and eventually supplies both correction work and material for wrong decisions. Collecting less is a governance practice for data quality as much as for privacy.
 
-Automation can reduce repetitive tasks, but it can also relocate them. Verification, exception handling, monitoring, appeals, corrections, and reassurance may still require people.
+The NIST Privacy Framework, version 1.0 released in 2020, describes this as organizational work across five functions. Identify-P develops the understanding needed to manage privacy risk, including inventory and mapping of data processing. Govern-P builds the governance structure for risk-management priorities. Control-P enables organizations and individuals to manage data with sufficient granularity, including data management such as retention and disposal and disassociated processing such as de-identification. Communicate-P supports a reliable understanding and dialogue about how data are processed and the associated privacy risks. Protect-P implements safeguards. Data that has not been inventoried cannot be minimized or deleted. The starting point of data minimization is not the courage to refuse collection. It is the ability to say what you hold. Data that cannot be accounted for has lost its justification on privacy grounds and on quality grounds alike.
 
-That is why an implementation plan should define not only what will be automated, but also who owns the failure path. Without that decision, responsibility can return to a person after the relevant context has been hidden inside the system.
+## Three Questions Decide Whether to Collect
 
-## Four practical checks
+In practice, data minimization comes down to three questions per field. Is this data necessary for a purpose that can be named? Can the purpose be achieved without it? When, and under what conditions, will it be deleted? The GDPR's principles are commonly read to mean that personal data should be processed only where the processing cannot reasonably be carried out in another manner, and that anonymous data are preferable where possible. Analysis that works on aggregates does not justify holding person-level records.
 
-First, can the user understand the next action? Second, is there an escape route for exceptions? Third, can a consequential decision be explained at the right level? Fourth, can a person correct the system when it is wrong?
+Periodic review closes the loop. Data whose purpose has ended, and data that has gone stale, become deletion candidates under storage limitation and accountability. The one-line test applies throughout: purpose, retention period, access, deletion conditions. A field that cannot pass it should either stop being collected or have its purpose decided properly. Should everything collectable be collected? What should be collected in full is the explanation for each field. Collection without that explanation is just pre-purchasing governance burden at tomorrow's prices.
 
-For each field, document purpose, retention, access, and deletion conditions in one clear line. Small, observable changes are easier to evaluate than a broad transformation whose hidden costs appear only after launch.
+## Decide How It Will Be Deleted Before Collecting It
 
-## Measure the work that metrics miss
+Data are an asset and, at the same time, a continuing management obligation. More data can expand what analysis is possible, and it expands in equal measure the duties to explain, protect, and delete. Data minimization puts both sides on the same drawing: name the purpose, limit collection to what is necessary, set defaults to collect only that, and decide the deletion path before the first record arrives. Protecting privacy and lightening governance are not in conflict. Data that is not held cannot leak, cannot go stale, and never needs explaining. Only data never collected is exempt from future accountability from the very start.
 
-Throughput, time, and cost matter, but they do not fully capture repeated questions, manual reconciliation, abandoned steps, or handoff failures. Those signals are operational evidence too.
+Just because data can be collected does not mean it should be. The organizations that compete on data will be the ones that can draw the line field by field, competing not on the volume of what they hold but on the discipline of what they use.
 
-A process can improve on a dashboard while creating more invisible work elsewhere. Good evaluation therefore combines quantitative performance with observations of where people stop, return, escalate, or compensate.
+## Sources: GDPR Articles 5 and 25 and the NIST and OECD Privacy Principles
 
-## Look at the structure, not only the tool
+The discussion of data minimization, privacy, and data governance above is based on the following primary sources.
 
-Data volume should be evaluated not only as an asset but also as a continuing governance obligation. Designers, operators, users, and frontline staff can each experience a different version of the same system.
-
-The point of identifying friction is not to blame a particular actor. It is to compare the stated purpose of a system with the burden it actually distributes. If the purpose is sound but the burden is misplaced, the design can still be improved.
-
-## Closing question
-
-Convenience is not just speed or feature count. It also includes understandability, reversibility, access to a human path, and the ability to understand or contest important outcomes.
-
-When a system becomes more convenient, whose work disappeared and whose work increased? Who now carries the exceptions? Asking those questions turns a vague discomfort into a practical design problem.
-
-## Sources and references
-
-- EU General Data Protection Regulation
+- EU General Data Protection Regulation, Regulation (EU) 2016/679 (Articles 5 and 25)
   https://eur-lex.europa.eu/eli/reg/2016/679/oj
-- NIST Privacy Framework
+- NIST Privacy Framework, version 1.0 (Identify-P, Govern-P, Control-P, Communicate-P, Protect-P)
   https://www.nist.gov/privacy-framework
-- OECD Privacy and Data Protection
+- OECD Privacy and Data Protection (Collection Limitation, Data Quality, and Purpose Specification Principles)
   https://www.oecd.org/en/topics/sub-issues/privacy-and-data-protection.html
