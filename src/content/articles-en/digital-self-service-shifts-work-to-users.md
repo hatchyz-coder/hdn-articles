@@ -1,7 +1,7 @@
 ---
 title: "Where Does the Work Go When Services Become Self-Service?"
 socialTitle: "The hidden labor shifted to users by self-service"
-description: "Self-service can reduce back-office handling while shifting form filling, verification, recovery, and exception work to users."
+description: "Self-service shrinks the counter's workload, but the work itself often moves to the user's desk. GOV.UK's Service Standard and the OECD framework help trace where it went."
 publishedAt: 2026-11-02
 category: "World Frictions"
 tags:
@@ -22,61 +22,57 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-Removing a staffed step does not necessarily remove the work. This piece examines the tasks that digital self-service can shift to users.
+Where does the work go when services become self-service? The queue at the counter disappears, throughput climbs, and the report looks beautiful. But the work has not vanished. It has moved house — to the user's desk at home. Self-service is not the abolition of work; it is the relocation of work. GOV.UK's Service Standard and the OECD's digital government framework help follow the tasks that land on users.
 
-## Friction often sits on the other side of convenience
+## The queue leaves the counter and reassembles in front of a screen
 
-Debates about digital self-service and user burden are easy to reduce to speed, convenience, safety, or efficiency. The structural tension here is that reducing staffed processing can shift data entry, verification, recovery, and exception handling to users. A system does not need malicious intent to create a lopsided burden. If one group absorbs the extra checking, correction, explanation, or exception handling, the cost has merely moved.
+Self-service success is usually measured by waiting time at the counter. Remove the counter and waiting time becomes zero. Splendid. Except that the user who once stood in line now sits down to work: creating an account, photographing identity documents, typing, checking, submitting. Tasks a counter clerk once performed have become the user's own job description.
 
-## The real question is where the work goes
+This transfer is hard to see because user work appears in nobody's ledger. Counter staffing shows up in a budget; the twenty minutes a user spends at home does not. Self-service efficiency calculations count only the provider's costs and treat user tasks as free cooperation. Eliminating the queue, gifting users three rounds of retries at home, and calling it "zero waiting time" is accounting of a fairly heroic kind.
 
-New functions and automated steps are visible. Small compensating tasks are not. Re-entry, verification, escalation, explanation, monitoring, and manual correction often disappear from headline metrics.
+Self-service can genuinely reduce total work: travel disappears and typed data flows straight into processing. The question is whether the eliminated work returns as user checking, re-entry and support calls. Self-service should be judged by whether the whole job — user tasks included — became lighter, not by whether the counter is empty.
 
-When staff work decreases, are the new tasks imposed on users being measured as part of the service cost? That question separates technical capability from operational experience. A system can be valid in principle and still create avoidable friction in practice.
+## Typing is a job title: taking inventory of what the counter used to do
 
-## Primary sources are better used as design constraints
+A counter clerk was never just a person who received forms. Clerks spotted missing entries, translated institutional language into the user's language, listened to exceptional circumstances, and explained what to do next. The counter was where a messy situation got shaped into something processable. Self-service moves that shaping work to the user, who must translate their own circumstances into the shapes a screen offers.
 
-This reserve is deliberately evergreen. It relies on primary or research material that can remain useful beyond a single news cycle. The sources address risk, user experience, transparency, accessibility, oversight, or accountability from different angles.
+An honest inventory of user tasks is long: checking documents, interpreting fields, digging up old information, entering data, proofreading, diagnosing errors, resubmitting, verifying outcomes, contacting support. The checking and guidance a clerk once supplied becomes the user's "personal responsibility." The work has been renamed from procedure to operation. It is otherwise in excellent health.
 
-They should not be read as a binary instruction to adopt or reject a technology. A more useful interpretation is to treat them as design constraints: where should human judgment remain, what needs to be explained, who may be excluded, and what happens when the standard path fails?
+The OECD Digital Government Policy Framework includes "user-driven" among its dimensions of digital maturity. User-driven does not mean dumping tasks on users; it means starting design from user needs. Which of the counter's old tasks truly disappeared, which moved to users, and which can the system take back? A rollout that never does this sorting has not digitised the counter's work. It has outsourced it to the user.
 
-## Do not design only for the average case
+## The error screen is the user's appointment letter to the exception desk
 
-Most systems look smooth when the user has the expected device, documentation, ability, language, timing, and context. Friction becomes visible at the edges: interrupted processes, accessibility needs, unusual circumstances, missing credentials, or cases that require explanation.
+User work is heaviest when things go wrong: invalid input, failed authentication, missing documents, an expiring session. At a counter, a clerk could point and say "this part is wrong." In self-service, the user is dismissed with a short note called an error message and must find the cause, fix the entry and start again. Exception handling is labelled "unexpected," but an unexpected event that occurs every day is a specification — and the user has been appointed to run it.
 
-If edge cases are dismissed as rare, they often reappear as concentrated support work. The system may look efficient while people outside the system perform the hidden reconciliation.
+The counter's real value was absorbing exceptions: people whose circumstances do not fit the options, whose documents are incomplete, whose situation changed halfway. Thin out the counter and exceptions concentrate in contact forms and phone queues. The user must diagnose their own exception, write it up as an explanation, and only then reach a human substitute. The heaviest work lands on the person already having the hardest time.
 
-## Automation changes work more often than it removes work
+GOV.UK's Service Standard requires teams to "solve a whole problem for users," "provide a joined up experience across all channels," and "make sure everyone can use the service." If exception users must repeat the same explanation across phone, counter and online channels, the whole problem has not been solved. Deciding where exception work goes before closing the counter separates self-service that works from self-service that merely relocates.
 
-Automation can reduce repetitive tasks, but it can also relocate them. Verification, exception handling, monitoring, appeals, corrections, and reassurance may still require people.
+## "Solve a whole problem" includes the work outside the screen
 
-That is why an implementation plan should define not only what will be automated, but also who owns the failure path. Without that decision, responsibility can return to a person after the relevant context has been hidden inside the system.
+Point 2 of the Service Standard is "Solve a whole problem for users." Putting one form online is not solving the user's problem. The problem is not "press the submit button"; it is "get this procedure completed and know the result." Gathering documents, interpreting requirements and retrying after failures are part of that whole problem. Leave off-screen work outside the design, and self-service becomes a system with an impressive digitisation rate and an unimpressed public.
 
-## Four practical checks
+The GOV.UK Service Manual is built around user research, design, accessibility and assisted digital, and measuring success. User research means watching where users hesitate and where tasks are forced on them. Transferred work is invisible until someone looks for it; measuring only provider processing time treats user tasks as non-existent.
 
-First, can the user understand the next action? Second, is there an escape route for exceptions? Third, can a consequential decision be explained at the right level? Fourth, can a person correct the system when it is wrong?
+The OECD framework points the same way with "digital by design" and "proactiveness": the system prepares known information and anticipates needs before asking the user to work. The goal is not users doing nothing. It is user effort reserved for judgement and confirmation, while transcription and document-hunting return to the system. Whether a service can design the destination of work decides its quality.
 
-Map one digital service from start to finish and list every user task involving entry, verification, retry, and support. Small, observable changes are easier to evaluate than a broad transformation whose hidden costs appear only after launch.
+## "Everyone can use it" is not the same as "someone else does it for them"
 
-## Measure the work that metrics miss
+Self-service hides one more transfer. When a user cannot do the tasks themselves, the work moves to family and bystanders: an adult child completing a parent's procedure, a colleague helping with input. Support work the counter once provided is transferred to private goodwill. Goodwill appears in no budget, so self-service results look excellent for exactly as long as the goodwill holds out.
 
-Throughput, time, and cost matter, but they do not fully capture repeated questions, manual reconciliation, abandoned steps, or handoff failures. Those signals are operational evidence too.
+That is why the Service Manual treats "Accessibility and assisted digital" as a pillar. A service everyone can use is one where help is built into the provision, not borrowed from relatives. Assisted digital means the provider, not the family, owns the support work. A procedure completed by a user's daughter is not a digital success story; it is counter work privatised.
 
-A process can improve on a dashboard while creating more invisible work elsewhere. Good evaluation therefore combines quantitative performance with observations of where people stop, return, escalate, or compensate.
+The inventory method exposes this too. Map one procedure from start to finish and list every user task. Wherever proxies and helpers appear, counter support work has been transferred. Including "who actually did this?" in evaluation changes the picture immediately.
 
-## Look at the structure, not only the tool
+## Put the user's time inside the definition of success
 
-Provider efficiency and user burden should be evaluated on the same service map. Designers, operators, users, and frontline staff can each experience a different version of the same system.
+Point 10 of the Service Standard is "Define what success looks like and publish performance data." If success means fewer counter transactions and a higher online rate, user work sits outside success by definition. Add the user's time to completion, the number of retries, the reasons for support contacts, and the frequency of proxy completion — and design decisions change. If the counter's numbers improve while user work grows, the honest word is not efficiency. It is transfer.
 
-The point of identifying friction is not to blame a particular actor. It is to compare the stated purpose of a system with the burden it actually distributes. If the purpose is sound but the burden is misplaced, the design can still be improved.
+The practical routine is simple. Pick one procedure. Write out the user's tasks from start to finish. Lay them beside the tasks counter staff used to perform. Sort what vanished, what moved, and what is newly created. Then fix the step where support requests concentrate and the screen where explanations repeat. Self-service improvement begins wherever user work becomes visible.
 
-## Closing question
+So where does the work go when services become self-service? Onto the user's desk, into the family's goodwill, and down the exception phone line. The work never left; it only became invisible. Reducing counter work is not the problem. Declaring it reduced without counting the user's share is. Provider efficiency and user burden belong on the same service map. Only then does self-service earn the name "convenient."
 
-Convenience is not just speed or feature count. It also includes understandability, reversibility, access to a human path, and the ability to understand or contest important outcomes.
-
-When a system becomes more convenient, whose work disappeared and whose work increased? Who now carries the exceptions? Asking those questions turns a vague discomfort into a practical design problem.
-
-## Sources and references
+## Sources: GOV.UK Service Standard and the OECD digital government framework
 
 - GOV.UK Service Standard
   https://www.gov.uk/service-manual/service-standard

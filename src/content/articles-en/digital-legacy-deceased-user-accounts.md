@@ -1,7 +1,7 @@
 ---
 title: "Who Owns a Deceased Person's Accounts?"
 socialTitle: "Accounts outlive their owners; the rules should not"
-description: "Accounts holding photos, messages, and contracts outlive their owners. Without a settled order of wishes, family needs, and platform terms, both deletion and preservation stall."
+description: "A deceased person's accounts belong neither simply to family nor to the platform. Washington's RUFADAA orders the deceased's directions, fiduciary access, and platform discretion."
 publishedAt: 2026-12-02
 category: "World Frictions"
 tags:
@@ -22,61 +22,47 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-Accounts now outlive their owners. This piece examines what happens where personal wishes, family needs, and platform terms collide.
+Who owns a deceased person's accounts? The honest answer is: neither the family nor the platform, at least not in the way the word "owns" suggests. An account is a contract, a digital legacy is what sits inside it, and inheritance is the procedure that decides who may reach that content. Mix the three together and the argument stalls. Washington State's Revised Uniform Fiduciary Access to Digital Assets Act (RUFADAA) untangles them by fixing an order: the deceased person's own directions first, the fiduciary's authority second, the custodian's discretion within bounds. This piece follows that order.
 
-## Friction often sits on the other side of convenience
+## An account does not sit on the same shelf as a bank account
 
-Debates about deceased users' accounts and digital legacy are easy to reduce to speed, convenience, safety, or efficiency. The structural tension here is that mechanisms that protect a person's privacy during life can, after death, also block the family's access to records and procedures they legitimately need. A system does not need malicious intent to create a lopsided burden. If one group absorbs the extra checking, correction, explanation, or exception handling, the cost has merely moved.
+A deceased person's accounts cannot be shelved alongside a savings account or a house. Under RUFADAA's definitions, an "account" is an arrangement under a terms-of-service agreement in which a custodian carries, maintains, processes, receives or stores a user's digital asset, or provides goods or services to the user. A "digital asset" is an electronic record in which an individual has a right or interest — and the definition expressly excludes the underlying asset or liability unless that asset or liability is itself an electronic record. Photographs and messages are the content of a digital legacy; the account is the contractual container built by the platform.
 
-## The real question is where the work goes
+Ignore that distinction and inheritance practice collides with itself. The family reasons that the material is an heirloom and should pass to them. The platform replies that its contract was with the deceased. Both are half right. The real dispute over a deceased person's accounts is rarely about ownership in the abstract; it is about who may access the digital legacy, to what extent, and through which inheritance procedure. Separating the container from the content is the necessary first step.
 
-New functions and automated steps are visible. Small compensating tasks are not. Re-entry, verification, escalation, explanation, monitoring, and manual correction often disappear from headline metrics.
+## The deceased's own directions outrank the terms of service
 
-While they are alive, can account holders actually choose what happens to their data when they are gone? That question separates technical capability from operational experience. A system can be valid in principle and still create avoidable friction in practice.
+RUFADAA's core is a hierarchy. Section 4 provides that if a user used an online tool provided by the custodian to direct disclosure or nondisclosure of digital assets to a designated recipient — and the tool allows the direction to be modified or deleted at any time — that direction overrides a contrary direction in a will, trust, power of attorney or other record. If no online tool direction exists, the user may allow or prohibit disclosure in a will, trust, power of attorney or other record. And a user's direction overrides a contrary provision in a terms-of-service agreement that does not require the user to act affirmatively and distinctly from mere assent to the terms.
 
-## Primary sources are better used as design constraints
+The order for inheritance is therefore not "platform terms first". For a deceased person's accounts, the deceased's lifetime directions come first, then directions recorded in estate documents, then the terms of service. Section 5 adds the counterweight: the Act gives a fiduciary or designated recipient no new or expanded rights beyond those the user held. What passes through inheritance is access within the deceased's own rights, not ownership of the account. Putting the deceased's directions at the top also prevents a digital legacy from being decided solely by the needs of those left behind.
 
-This reserve is deliberately evergreen. It relies on primary or research material that can remain useful beyond a single news cycle. The sources address risk, user experience, transparency, accessibility, oversight, or accountability from different angles.
+## The contents of messages and the catalogue of messages are different doors
 
-They should not be read as a binary instruction to adopt or reject a technology. A more useful interpretation is to treat them as design constraints: where should human judgment remain, what needs to be explained, who may be excluded, and what happens when the standard path fails?
+RUFADAA does not treat the inside of a deceased person's accounts as one undifferentiated mass. Section 7 governs the content of electronic communications — the substance of messages sent or received. A custodian discloses that content to the personal representative of the estate only if the deceased user consented or a court directs disclosure, and only against a written request, a certified copy of the death certificate, a certified copy of the representative's letters of appointment (or a small estate affidavit or court order), and, unless an online tool was used, a record evidencing the user's consent. Further account identifiers or court findings may be required.
 
-## Do not design only for the average case
+Section 8 draws the other door. The catalogue of electronic communications — who communicated with whom, when, and at what electronic address — together with digital assets other than communication content, is disclosed to the personal representative unless the user prohibited disclosure or a court directs otherwise, against a written request, death certificate and proof of appointment. The same account thus opens at two depths: the catalogue serves as the doorway into inheritance administration, while the content stays shut without the deceased's consent. In life, a single password proved identity. After death, proof becomes a bundle of certificates. The wall that protects privacy becomes, for the family, a maze — an institutional absurdity, but one with a defensible logic: the height of the wall differs between the catalogue and the content, and that difference is the point.
 
-Most systems look smooth when the user has the expected device, documentation, ability, language, timing, and context. Friction becomes visible at the edges: interrupted processes, accessibility needs, unusual circumstances, missing credentials, or cases that require explanation.
+## While the family gathers certificates, the account keeps running
 
-If edge cases are dismissed as rare, they often reappear as concentrated support work. The system may look efficient while people outside the system perform the hidden reconciliation.
+How disclosure happens is partly left to the custodian. Section 6 allows the custodian, at its sole discretion, to grant full access to the account, grant partial access sufficient for the fiduciary's tasks, or provide a copy of digital assets the user could have accessed on the date the request was received. A reasonable administrative charge may be assessed, and there is no duty to disclose a digital asset the user deleted. Where disclosing only some assets would impose an undue burden, a court can be asked to order a date-limited subset, everything, nothing, or in camera review.
 
-## Automation changes work more often than it removes work
+This is where the friction around a deceased person's accounts becomes vivid. On the inheritance side, the family collects a death certificate and letters of appointment and repeats the exercise platform by platform, form by form. Meanwhile the account, unaware of the death, keeps renewing, billing and notifying as if nothing had happened. The procedure that decides the fate of the digital legacy stands still; the account's ordinary operation does not. Nobody's design documents describe what should happen in that interval, and the delay itself becomes a source of harm that no single actor chose.
 
-Automation can reduce repetitive tasks, but it can also relocate them. Verification, exception handling, monitoring, appeals, corrections, and reassurance may still require people.
+## Preservation is too large a question to leave to storage costs
 
-That is why an implementation plan should define not only what will be automated, but also who owns the failure path. Without that decision, responsibility can return to a person after the relevant context has been hidden inside the system.
+The accumulation is not a marginal problem. Öhman and Watson projected that even if Facebook stopped attracting new users as of 2018, a minimum of 1.4 billion users would pass away before 2100; if the network kept expanding at then-current rates, the figure would exceed 4.9 billion, with a majority of the profiles belonging to non-Western users. A digital legacy is therefore a century-scale preservation question, not a private errand for individual families. The authors warn that an exclusively commercial approach to preserving this material poses ethical and political risks, and call for a scalable, sustainable and dignified curation model incorporating multiple stakeholders.
 
-## Four practical checks
+Öhman and Floridi press the same point from another angle. They introduce the concept of the Digital Afterlife Industry and argue that its commercial incentives to alter the "informational bodies" of the dead can violate the principle of human dignity, suggesting that the ethical conventions governing trade in organic remains could model future regulation. Inheritance procedure governs access to individual accounts; this research asks who decides preservation, deletion and reuse, and by what standard. To keep or erase a deceased person's accounts by storage cost and advertising value alone is to leave a digital legacy off the inventory of the estate and hand it to the platform's warehouse management.
 
-First, can the user understand the next action? Second, is there an escape route for exceptions? Third, can a consequential decision be explained at the right level? Fourth, can a person correct the system when it is wrong?
+## One page written in life changes the inheritance file
 
-Record posthumous contacts, data handling wishes, and closure steps for important accounts alongside the inventory of assets. Small, observable changes are easier to evaluate than a broad transformation whose hidden costs appear only after launch.
+So who owns a deceased person's accounts? RUFADAA's answer is precise. The account remains a contractual container. Access to the digital legacy follows the deceased's own directions first, passes to fiduciaries only within the rights the deceased held, and is executed through disclosure methods over which the custodian retains bounded discretion. Nothing becomes one person's property outright; the order of decision does the work.
 
-## Measure the work that metrics miss
+That is why preparation in life is so effective. For important accounts, record posthumous contacts, data-handling wishes and closure steps alongside the inventory of assets. Where a service offers an online tool for designating a recipient, remember that such a direction can override a will — a detail inheritance practice easily misses. Most friction around a deceased person's accounts grows in the blank where no direction was ever recorded. One page written while the account holder is alive shortens, measurably, the time a family spends assembling certificates for a digital legacy that the deceased could have settled in minutes.
 
-Throughput, time, and cost matter, but they do not fully capture repeated questions, manual reconciliation, abandoned steps, or handoff failures. Those signals are operational evidence too.
+## Sources: Washington's RUFADAA and digital afterlife research
 
-A process can improve on a dashboard while creating more invisible work elsewhere. Good evaluation therefore combines quantitative performance with observations of where people stop, return, escalate, or compensate.
-
-## Look at the structure, not only the tool
-
-Digital legacy is not mainly a technical problem; it is a question of ordering the person's wishes, the survivors' needs, and the platform's responsibilities. Designers, operators, users, and frontline staff can each experience a different version of the same system.
-
-The point of identifying friction is not to blame a particular actor. It is to compare the stated purpose of a system with the burden it actually distributes. If the purpose is sound but the burden is misplaced, the design can still be improved.
-
-## Closing question
-
-Convenience is not just speed or feature count. It also includes understandability, reversibility, access to a human path, and the ability to understand or contest important outcomes.
-
-When a system becomes more convenient, whose work disappeared and whose work increased? Who now carries the exceptions? Asking those questions turns a vague discomfort into a practical design problem.
-
-## Sources and references
+The account above of a deceased person's accounts, digital legacy and inheritance priorities is based on the following primary law and research.
 
 - Revised Uniform Fiduciary Access to Digital Assets Act (Washington State Enactment, ESSB 5029)
   https://lawfilesext.leg.wa.gov/biennium/2015-16/Htm/Bills/Session%20Laws/Senate/5029-S.SL.htm

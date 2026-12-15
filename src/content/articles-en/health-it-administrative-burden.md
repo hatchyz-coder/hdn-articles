@@ -1,7 +1,7 @@
 ---
 title: "Is It Really Digital Transformation if Health IT Creates More Administrative Work?"
 socialTitle: "Health IT should return time to care, not add hidden work"
-description: "EHRs and digital health can improve information flow, but documentation and reporting burden can also pull clinicians away from patient care."
+description: "If an EHR adds data entry and pushes documentation into the night, that is not digital transformation. ONC and WHO point to a better yardstick: time returned to care."
 publishedAt: 2026-12-04
 category: "World Frictions"
 tags:
@@ -22,61 +22,43 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-Digital health should improve care, not merely move administrative work onto clinicians. This piece examines the hidden burden around EHR workflows.
+If health IT creates more data entry, it is not digital transformation yet. It is digitization halfway done: paper replaced by screens. Electronic health records can genuinely help information flow, and nobody needs to deny that. But when documentation and reporting eat into clinical time and administrative burden spills into nights and weekends, the gains of digital health are being financed with clinicians' private hours. The question is not how many features shipped. It is how much time came back to patient care.
 
-## Friction often sits on the other side of convenience
+## "Pajama Time": The Shift That Starts After the Clinic Closes
 
-Debates about digital health and clinician administrative burden are easy to reduce to speed, convenience, safety, or efficiency. The structural tension here is that digital systems designed to improve information flow can add documentation, reporting, and correction work to clinicians. A system does not need malicious intent to create a lopsided burden. If one group absorbs the extra checking, correction, explanation, or exception handling, the cost has merely moved.
+The U.S. Department of Health and Human Services and ONC captured the problem in the field's own words. Their final burden-reduction report notes that clinicians describe spending hours after clinic sessions and on weekends entering data to satisfy billing and quality reporting requirements — a practice the community calls "pajama time." When after-hours data entry earns its own nickname, the system has a problem that no launch announcement can fix. The EHR was supposed to support care; instead, documentation overflows the working day and administrative burden moves into the home.
 
-## The real question is where the work goes
+The report traces this to an ever-increasing and poorly coordinated set of regulatory and administrative requirements. Fulfilling them takes substantial time away from actual care delivery, can interfere with the doctor-patient relationship, and can lead to burnout. A system introduced to reduce paperwork that ends up multiplying data entry is the classic digital-health plot twist — except nobody is laughing, because the cost is measured in clinical attention.
 
-New functions and automated steps are visible. Small compensating tasks are not. Re-entry, verification, escalation, explanation, monitoring, and manual correction often disappear from headline metrics.
+## Recording for Care Is Not the Same as Recording for Reporting
 
-After implementation, has the time clinicians spend away from patient care actually decreased? That question separates technical capability from operational experience. A system can be valid in principle and still create avoidable friction in practice.
+Administrative burden is not one undifferentiated mass, and ONC's strategy is careful to split it. Its three overarching goals are to reduce the effort and time required to record health information in EHRs, to reduce the effort and time required to meet regulatory reporting requirements, and to improve the functionality and ease of use of EHRs. The distinction between the first two goals matters: documentation written for care and documentation assembled for billing or quality reporting may look identical on screen, but they serve different masters.
 
-## Primary sources are better used as design constraints
+During listening sessions, clinicians criticized the documentation guidelines for Evaluation and Management visits as overly complicated and a source of EHR-related burden. Documentation that preserves clinical judgment makes sense to the person typing it. Documentation that exists to satisfy a reporting format turns the EHR from a care tool into a burden-generating machine. Whether digital health is working depends on counting those two kinds of entry separately.
 
-This reserve is deliberately evergreen. It relies on primary or research material that can remain useful beyond a single news cycle. The sources address risk, user experience, transparency, accessibility, oversight, or accountability from different angles.
+The response is instructive. CMS changed the more-than-two-decades-old E/M documentation and coding framework, with the new approach taking effect in January 2021, explicitly so clinicians could spend less time documenting visits and more time treating patients. Note where the fix started: not with a new EHR feature, but with the rule-makers revising what they demanded. Administrative burden is decided as much by what the reporting side asks for as by how the screen is designed. Burden starts to fall when the people issuing requirements recount their own requirements.
 
-They should not be read as a binary instruction to adopt or reject a technology. A more useful interpretation is to treat them as design constraints: where should human judgment remain, what needs to be explained, who may be excluded, and what happens when the standard path fails?
+## When Usability Doubles the Burden
 
-## Do not design only for the average case
+Volume is only half the story. ONC's report states plainly that poor usability features within EHRs further exacerbate the burden, because clinicians find it difficult to navigate long records inside the interface. Digital health succeeds at gathering information into one place, then makes the clinician hunt for it during a visit. Aggregation: accomplished. Retrieval: a scavenger hunt. That is not a rounding error in the design; it is the design failing at the exact moment of care.
 
-Most systems look smooth when the user has the expected device, documentation, ability, language, timing, and context. Friction becomes visible at the edges: interrupted processes, accessibility needs, unusual circumstances, missing credentials, or cases that require explanation.
+The report organizes its work into four key areas: clinical documentation, health IT usability, federal health IT and EHR reporting requirements, and public health reporting. Administrative burden, in other words, is simultaneously a documentation problem, a reporting-policy problem, and a usability problem. The report also flags EHR inbox management as an emerging burden to monitor. Even if typing shrinks, a growing stream of inbox tasks and confirmations can keep the burden alive in a new shape. Digital health that replaces keystrokes with inbox triage has changed the burden's costume, not its size.
 
-If edge cases are dismissed as rare, they often reappear as concentrated support work. The system may look efficient while people outside the system perform the hidden reconciliation.
+## WHO's Reminder: Strategy Means People and Organizations, Not Just Technology
 
-## Automation changes work more often than it removes work
+The WHO Global Strategy on Digital Health 2020-2027 states that for digital health to deliver its potential, national or regional initiatives must be guided by a robust strategy that integrates financial, organizational, human, and technological resources. Technology is one item on that list, not the list itself. Applied to an EHR rollout, the test is simple: if the implementation plan cannot say whose documentation burden will shrink, and by how much, it is a procurement plan wearing a strategy's clothes.
 
-Automation can reduce repetitive tasks, but it can also relocate them. Verification, exception handling, monitoring, appeals, corrections, and reassurance may still require people.
+The stated purpose of the WHO strategy is to promote healthy lives and wellbeing for everyone, everywhere, at all ages. Measured against that purpose, digital health that increases administrative burden and erodes clinical capacity has its means and ends reversed. When EHR entry becomes an end in itself and care happens in whatever time remains, digitization advances while medicine stands still.
 
-That is why an implementation plan should define not only what will be automated, but also who owns the failure path. Without that decision, responsibility can return to a person after the relevant context has been hidden inside the system.
+## Measure Digital Health by the Time It Returns to Care
 
-## Four practical checks
+So what should the yardstick be? ONC's three goals convert directly into one. Has the time required to record health information in the EHR fallen? Has the time required to meet reporting requirements fallen? Has the EHR become easier to use? Comparing time spent on documentation, reporting, re-entry, template correction, and support work before and after implementation reveals whether administrative burden truly decreased or merely relocated outside clinic hours.
 
-First, can the user understand the next action? Second, is there an escape route for exceptions? Third, can a consequential decision be explained at the right level? Fourth, can a person correct the system when it is wrong?
+The report is honest about the scale of the problem: many burdens are multi-factorial, resolving them requires more than government action, and change is needed at all levels of the healthcare delivery system. It points to further automation in areas such as prior authorization and quality reporting as ways to reduce time spent using health IT. Counting features or counting adopting facilities is easy, and that is exactly why those numbers mislead. The real measure is whether data entry shrank, whether the EHR stopped obstructing care, and whether the reclaimed hours returned to the patient. The report closes with the goal of "putting patients over paperwork." That phrase is not a slogan. It is the only success metric digital health actually needs.
 
-Compare time spent on documentation, reporting, re-entry, template correction, and support before and after implementation. Small, observable changes are easier to evaluate than a broad transformation whose hidden costs appear only after launch.
+## Sources: WHO's Global Strategy and ONC's Burden-Reduction Report
 
-## Measure the work that metrics miss
-
-Throughput, time, and cost matter, but they do not fully capture repeated questions, manual reconciliation, abandoned steps, or handoff failures. Those signals are operational evidence too.
-
-A process can improve on a dashboard while creating more invisible work elsewhere. Good evaluation therefore combines quantitative performance with observations of where people stop, return, escalate, or compensate.
-
-## Look at the structure, not only the tool
-
-Digital health success should be evaluated by time returned to care and safe workflow quality, not feature count. Designers, operators, users, and frontline staff can each experience a different version of the same system.
-
-The point of identifying friction is not to blame a particular actor. It is to compare the stated purpose of a system with the burden it actually distributes. If the purpose is sound but the burden is misplaced, the design can still be improved.
-
-## Closing question
-
-Convenience is not just speed or feature count. It also includes understandability, reversibility, access to a human path, and the ability to understand or contest important outcomes.
-
-When a system becomes more convenient, whose work disappeared and whose work increased? Who now carries the exceptions? Asking those questions turns a vague discomfort into a practical design problem.
-
-## Sources and references
+The discussion of digital health, EHR documentation, administrative burden, and clinical time above is based on the following primary sources.
 
 - WHO Global Strategy on Digital Health 2020-2027
   https://www.who.int/publications/i/item/9789240116870
