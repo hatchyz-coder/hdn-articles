@@ -72,6 +72,16 @@ The article should normally include:
 
 Do not force every article to use the same number of headings.
 
+## Originality (hard requirement)
+
+A mechanical originality gate compares every draft against all published articles and blocks publication when the body is too similar to existing work, when too much of the text is shared boilerplate, or when the title's theme is not developed through the whole body. Write so the gate never has a reason to fire:
+
+- Every section heading must come from this topic's specific points. Never reuse a generic section structure from another article.
+- Do not include generic sections that would fit any topic — average-user design, KPI dashboards, exception exits, before/after measurement, burden allocation in the abstract. If such a point matters, prove it with this topic's concrete facts and sources, under a heading that names this topic.
+- The title's question must be developed through the whole body, not only the opening. The latter half must still be about this topic's specifics.
+- Write the English version as an independent adaptation with its own headings and phrasing. Never reuse sentence patterns from other articles.
+- Irony and dry black humor are welcome at a level that causes no discomfort. Aim at systems, rules, incentives, and design contradictions — never at patients, users, or individuals. Every factual claim stays sourced; irony is a viewpoint on verified facts, not a license to invent them.
+
 ## Distribution outputs
 
 From the same factual core, create six derivative files. They are not identical copies.

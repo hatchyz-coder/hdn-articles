@@ -15,6 +15,8 @@ from typing import Any
 
 from publication_fact_gate import evaluate
 
+import check_content_originality as originality
+
 JST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_RESERVE_DIR = ROOT / "fallback" / "lhub"
@@ -166,7 +168,9 @@ def build_markdown(data: dict[str, Any], language: str, day: str) -> str:
     return "\n".join(lines)
 
 
-def validate_reserve(data: dict[str, Any], day: str) -> tuple[str, str]:
+def validate_reserve(
+    data: dict[str, Any], day: str, *, check_originality: bool = False
+) -> tuple[str, str]:
     required = {
         "slug", "title", "description", "summary", "body_markdown",
         "english_title", "english_description", "english_summary", "english_body_markdown",
@@ -185,6 +189,21 @@ def validate_reserve(data: dict[str, Any], day: str) -> tuple[str, str]:
         result = evaluate(article)
         if not result["publication_fact_gate"]:
             raise ValueError(f"{data['slug']}: {label} Fact Gate failed: {result['reason']}")
+
+    if check_originality:
+        # Runtime selection path: a reserve whose body is a near-duplicate of
+        # published articles (template-generated specs) must never publish.
+        originality.assert_original(
+            title=str(data["title"]),
+            body=f"{data['summary']}\n\n{data['body_markdown']}",
+            tags=[str(tag) for tag in data.get("tags", ["LHub", "LINE運用", "業務改善"])],
+            corpus=originality.load_corpus(ARTICLE_DIR),
+            slug=str(data["slug"]),
+            en_title=str(data["english_title"]),
+            en_body=f"{data['english_summary']}\n\n{data['english_body_markdown']}",
+            en_tags=[str(tag) for tag in data.get("english_tags", ["LHub", "LINE Operations", "Workflow"])],
+            en_corpus=originality.load_corpus(ENGLISH_DIR),
+        )
 
     facebook = str(data["social_facebook"]).strip()
     linkedin = str(data["social_linkedin"]).strip()
@@ -234,7 +253,13 @@ def choose_reserve(reserve_dir: Path, state: dict[str, Any], day: str) -> tuple[
             continue
         if (ARTICLE_DIR / f"{slug}.md").exists() or (ENGLISH_DIR / f"{slug}.md").exists():
             continue
-        jp, en = validate_reserve(data, day)
+        try:
+            jp, en = validate_reserve(data, day, check_originality=True)
+        except ValueError as exc:
+            # A reserve that fails any gate (including originality) is
+            # skipped, never published; try the next candidate.
+            print(f"Daily Guarantee: reserve {slug} skipped: {exc}", file=sys.stderr)
+            continue
         return path, data, jp, en
     return None
 

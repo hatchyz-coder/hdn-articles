@@ -21,6 +21,8 @@ from urllib.parse import urlsplit, urlunsplit
 
 import requests
 
+import check_content_originality as originality
+
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLE_DIR = ROOT / "src" / "content" / "articles"
 EN_ARTICLE_DIR = ROOT / "src" / "content" / "articles-en"
@@ -273,7 +275,17 @@ def writer_prompt(brief: dict[str, Any]) -> str:
                     "sources": "same URLs and kinds as the brief",
                 },
             },
-            "rules": ["Return raw JSON only", "No Markdown asterisk emphasis", "Distinguish fact, inference, and opinion", "Do not fabricate personal experience"],
+            "rules": [
+                "Return raw JSON only",
+                "No Markdown asterisk emphasis",
+                "Distinguish fact, inference, and opinion",
+                "Do not fabricate personal experience",
+                "Originality is a hard gate: every section heading must come from this topic's specific points, never from a reusable generic structure",
+                "Do not include generic sections that would fit any topic (average-user design, KPI dashboards, exception exits, before/after measurement, burden allocation in the abstract); if a point matters, prove it with this topic's concrete facts and sources",
+                "The title's question must be developed through the whole body, not only the opening; the latter half must still be about this topic's specifics",
+                "Write the English body as an independent adaptation with its own headings and phrasing; never reuse sentence patterns from other articles",
+                "Irony and dry black humor are welcome at a level that causes no discomfort: aim at systems, rules, and incentives, never at patients, users, or individuals; keep every factual claim sourced",
+            ],
         }, ensure_ascii=False,
     )
 
@@ -395,6 +407,17 @@ def validate_candidate(candidate: dict[str, Any], *, existing: list[dict[str, st
     sources, matched = validate_sources(canonical.get("sources"), retrieved)
     validate_sources(english.get("sources"), retrieved)
     check_duplicate(candidate, existing, sources)
+    originality.assert_original(
+        title=title,
+        body=body,
+        tags=[str(tag).strip() for tag in canonical.get("tags", []) if str(tag).strip()],
+        corpus=originality.load_corpus(ARTICLE_DIR),
+        slug=str(candidate.get("slug", "")).strip() or None,
+        en_title=str(english.get("title", "")).strip(),
+        en_body=en_body,
+        en_tags=[str(tag).strip() for tag in english.get("tags", []) if str(tag).strip()],
+        en_corpus=originality.load_corpus(EN_ARTICLE_DIR),
+    )
 
     for key in DERIVATIVE_KEYS:
         value = candidate.get(key)
@@ -432,6 +455,7 @@ def review_prompt(candidate: dict[str, Any], existing: list[dict[str, str]]) -> 
                 "the headline overclaims what the evidence supports",
                 "the Japanese and English versions materially diverge on facts",
                 "the article is mostly news summary and lacks a structural insight",
+                "the body drifts from the title's question into generic sections that would fit any topic, or its headings/arguments are not specific to this topic",
             ],
             "output": {
                 "pass": "boolean",

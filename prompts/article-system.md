@@ -49,6 +49,8 @@ Apply these principles across the Japanese article and all social outputs:
 - Avoid generic AI phrasing such as repeated「重要です」「必要です」「〜と言えるでしょう」without explaining why.
 - Do not overuse「まず」「次に」「さらに」「最後に」as a structural crutch.
 - Do not end every article with a safe, generic conclusion. Leave the reader with a supported judgment, implication, or unresolved decision that matters.
+- Originality is a hard gate: a mechanical check compares the draft against all published HDN articles and blocks writing when the body is too similar, shares too much boilerplate, or drifts from its own title theme. Derive every heading from this article's specific operational points; never reuse generic section structures or stock paragraphs from other articles. The title's theme must be developed through the whole body, including the latter half.
+- Irony and dry black humor are welcome at a level that causes no discomfort: aim at systems, rules, and workflow contradictions, never at patients or individuals, and keep every factual claim tied to the source.
 
 ## Editorial passes before final output
 

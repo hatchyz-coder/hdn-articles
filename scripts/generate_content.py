@@ -17,6 +17,8 @@ from bs4 import BeautifulSoup
 
 from drive_reference_context import load_reference_context
 
+import check_content_originality as originality
+
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLE_DIR = ROOT / "src" / "content" / "articles"
 EN_ARTICLE_DIR = ROOT / "src" / "content" / "articles-en"
@@ -324,6 +326,19 @@ def main() -> int:
     )
     article = build_article(data, args.url, args.category, args.cta, publish=args.publish)
     english_article = build_english_article(data, args.url, args.category, args.cta, publish=args.publish)
+    # Originality gate: nothing is written when the draft is a near-duplicate
+    # of published articles or drifts away from its own title theme.
+    originality.assert_original(
+        title=str(data["title"]).strip(),
+        body=f"{str(data.get('summary', '')).strip()}\n\n{str(data['body_markdown']).strip()}",
+        tags=[str(tag).strip() for tag in data.get("tags", []) if str(tag).strip()],
+        corpus=originality.load_corpus(ARTICLE_DIR),
+        slug=slug,
+        en_title=str(data["english_title"]).strip(),
+        en_body=f"{str(data.get('english_summary', '')).strip()}\n\n{str(data.get('english_body_markdown', '')).strip()}",
+        en_tags=[str(tag).strip() for tag in data.get("tags", []) if str(tag).strip()],
+        en_corpus=originality.load_corpus(EN_ARTICLE_DIR),
+    )
     outputs = write_outputs(slug, data, article, english_article)
 
     print("Generated files:")
