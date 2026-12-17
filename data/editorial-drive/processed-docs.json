@@ -801,9 +801,23 @@
         "sourceTextCharacters": 3643,
         "inputCharacters": 3643
       }
+    },
+    "7611287927881fdc2b8b4f50d2131d3da0659b3165edd6fde54e40ec5054b743": {
+      "modifiedTime": "2026-11-03T00:58:23.901Z",
+      "status": "generated",
+      "startedAt": "2026-12-17T06:01:27.471932+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-17T06:02:16.481191+00:00",
+      "slug": "lhub-eyelash-salon-operations",
+      "score": 88,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3621,
+        "inputCharacters": 3621
+      }
     }
   },
-  "updatedAt": "2026-12-15T15:25:19.730159+00:00",
+  "updatedAt": "2026-12-17T06:02:16.481202+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
