@@ -1,17 +1,18 @@
 【予約の入口で迷わせない。LHubで「受付前の往復」を減らす設計 / Reduce Friction Before Booking: Designing 】
 
-予約したい人が、空き状況を聞き、必要事項を伝え、確認を待つ。そのたびにスタッフ側でも返信、転記、確認が発生します。大きな作業ではありませんが、毎日積み重なると受付の集中力を奪います。
+土曜11時を希望した人が三度目の提案で熱意を冷ましていく場面から考えます。予約の往復は取れた場合ではなく、断られる瞬間に集中します。希望日時を送る人は来る気が高いのに、その熱意が往復の面倒さで削られていく皮肉があります。
 
-予約の入口で、必要な情報と次の行動が一度に分かる状態を作ると、「何を送ればいいですか」「次は何をすればいいですか」という往復を減らしやすくなります。
+実務の軸は、空き枠を希望より先に見せることです。取れる日時が分かれば利用者はその中から選べ、取れなかったという往復自体が発生しません。空きは全部並べず直近を中心に絞ると、選択肢過多による迷いも避けられます。希望が合わない場合は、同じ返信へ希望に近い代替案を時刻まで具体的に添えます。「埋まっております」だけで終わる返信は次の往復を予約するため、代替案と、合わない場合の次の手まで含める型が効きます。
 
-運用改善で重要なのは、機能数ではなく「どの摩擦を消すか」を決めることです。定型作業は仕組みに寄せ、判断が必要な対応は人に残します。
+入口で聞く項目は受付確定に必要な分へ絞り、必須と任意を明確に分けます。詳しい事情は確定後に聞くほうが負担は軽くなります。入口の成績を往復回数で測ると、取れなかった場合の設計が改善の中心に見えてきます。
+
+第一希望だけでなく近い範囲で大丈夫かを一緒に聞くと、取れなかった場合の往復を先回りできます。スタッフ側の返信と転記も往復ごとに発生するため、入口改善は両側の時間を守ります。自店の断り文へ代替案があるかが、最初の修正点になります。
+
+時刻まで具体化した代替案を含む返信は、断りの形を取りながら次の選択肢を手渡します。往復回数で入口を測ると、取れなかった場合の設計が改善の中心だと分かります。希望の聞き方へ代替可否を含める工夫も、往復を先回りして消します。
 
 English follows below.
 
-Reduce Friction Before Booking: Designing a Clear Reservation Entry with LHub
+A keen customer asks for Saturday at eleven, hears that the slot is full, proposes another time, and cools by the third round trip. Booking friction gathers at the moment of refusal, not at the moment of success. Showing open slots before asking for a preference removes that refusal altogether, because the customer chooses from times that exist. The display still needs restraint, since an unfiltered wall of openings stops people as surely as no openings at all. When a preference truly cannot be met, the refusal should carry concrete alternatives in the same reply, ordered by closeness and stated with exact times. A refusal without alternatives simply schedules the next round trip and spends the customer's enthusiasm. Asking whether nearby times are acceptable prevents several refusal rounds before they ever begin.
 
-Small operational friction adds up. The useful question is not how many features a tool has, but which repeated interruption it can remove. Start with one workflow, keep exceptions human, and improve it from real questions that come back from staff and customers.
-
-#LHub #LINEOperations #WorkflowDesign
-
+記事はこちら
 https://article.hdnjapan.com/articles/lhub-reserve-reservation-intake/

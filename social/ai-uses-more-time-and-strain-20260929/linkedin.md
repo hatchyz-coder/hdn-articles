@@ -1,29 +1,16 @@
 【AIを使っているのに、なぜこんなに疲れるのか / Why Does Using AI Feel So Draining?】
 
-AIに仕事を任せたはずなのに、同じ説明を繰り返し、出力を確認し、誤りを直し、止まった作業を追いかける。気づけば「AIの仕事を管理する仕事」が増えている。そんな違和感を、私自身の開発経験と国内外の利用者の声から考えました。
+AI開発で私が感じる疲れは、モデルの誤答そのものより、誤りの後始末と運用の摩擦が利用者へ戻される設計から来る。伝えた方針の再説明、合意済み作業への再確認、止まった工程の追跡。仕事を前へ進めるより、AIの進め方を監督する時間が積み上がる。国内の開発者体験でも、Claude CodeやCodex CLIで実装が早まる一方、作業状況の把握と成果物レビューが新たな負担になったという声がある。
 
-国内の開発者は、AIで実装が速くなった一方、成果物のレビューや作業状況の管理が新たな負担になったと書いています。海外のChatGPT利用者からは、明確な依頼にも再確認され、小さな変更ごとに待ち時間が増えるという声がありました。コーディングエージェントが誤診を繰り返し、何日も制御に費やしたという投稿もあります。
+2026年の縦断調査では、同じ95人を含む参加者の82％がコードを書く時間の減少を答えながら、開発体験の悪化を経験した割合は14％から27％へ増えた。Stack Overflowの2025年調査でも、AIの正確さを信頼しない回答が46％を占める。生産性の実感と仕事の手触りは、同じ方向へ動くとは限らない。AIが速くする工程の横で、指示・監視・検証・修正という監督業務が人間に戻されている。
 
-開発者の縦断調査では、AIでコードを書く時間が減ったと答える人が多い一方、認知負荷や集中しやすさなど、開発体験が悪化した人も増えていました。AIは仕事を速める場面もあります。しかし、生成速度と依頼から完了までの時間は同じではありません。
+確認ゲートは、不可逆な操作や外部影響のある行為では必要である。しかし低リスクで戻せる作業まで一律に止めれば、利用者は疲れ、重要な確認への注意まで薄まる。良い設計は、危険度に応じて止める場所を選び、自動テストや差分確認を質問の代わりに先へ回す。導入効果は生成速度ではなく、依頼から完了までの総時間、往復回数、停止時間、そして使った人の気疲れまで含めて測るべきである。
 
-安全確認は必要です。けれど、目的が分からない確認や、低リスクの作業まで止めるゲートは、安心より疲労を生むことがあります。不可逆な操作には具体的な承認を求め、戻せる作業は進めて結果を報告する。ゲートは数ではなく、守るべきリスクに合わせるべきだと思います。
-
-AIが引き取った仕事だけでなく、AIを監督するために増えた時間と気苦労も、効率化の計算に入っているでしょうか。
+海外の利用者の声も同じ方向を指す。明確な依頼にも再確認が返って往復が増えるというChatGPT利用者の投稿や、Cursorのエージェントが同じ誤診を繰り返して何日も制御に費やしたという報告がある。Qiitaでは、修正の往復が三、四回続くうちに自分で書いたほうが早かった場面も紹介されている。個人の投稿を統計として扱うべきではないが、生成工程の裏側で人間に戻される仕事の形は繰り返し現れる。METRの2025年実験の平均19％遅れも、同機関が2026年に限界を説明した数字である。
 
 English follows below.
 
-You delegate work to AI, then find yourself repeating instructions, checking the output, correcting mistakes and chasing stalled tasks. Before long, you have a new job: managing the AI’s work.
-
-Developers in Japan describe faster implementation accompanied by heavier review and workflow management. International users describe ChatGPT asking them to confirm clear, routine requests, adding a message and another wait to every small change. Others report coding agents repeating mistaken diagnoses until they spend days trying to control the tool.
-
-A longitudinal developer study found that many respondents spent less time writing code, while more reported worsening experiences in areas such as cognitive load and flow. AI can speed up work. But generation speed is not the same as the time from request to completion.
-
-Safety checks matter. Yet unexplained confirmations and gates on low-risk tasks can create fatigue instead of confidence. Irreversible actions should require clear approval; reversible work should move forward with a concise report. Gates should match the risk they protect against.
-
-When we calculate AI’s efficiency, do we count the time and worry people spend supervising it?
-
-#違和感シリーズ #生成AI #AI開発 #働き方 #生産性  
-#AI #SoftwareDevelopment #DeveloperExperience #Productivity #Work
+Using AI for development can feel strangely tiring, even when the code arrives faster. In my own work, the drain comes less from a wrong answer than from repeated explanations, fresh confirmation requests for work already agreed, and time spent hunting down why a task stopped. Japanese developers report a similar shift: tools such as Claude Code and Codex CLI speed up investigation and fixes, while tracking running jobs, reviewing swollen diffs and reconstructing what changed become the new burden. A 2026 longitudinal study found that eighty-two percent of participants spent less time writing code, yet the share reporting a worse development experience rose from fourteen to twenty-seven percent. Confirmation gates still matter for irreversible actions, but stopping every low-risk task wears people down and weakens attention where it counts. Measure AI from request to completion, including checks, waits and worry.
 
 記事はこちら
 https://article.hdnjapan.com/articles/ai-uses-more-time-and-strain-20260929/

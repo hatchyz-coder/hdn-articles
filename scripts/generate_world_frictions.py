@@ -313,7 +313,13 @@ def derivative_prompt(canonical: dict[str, Any], english: dict[str, Any], source
                 "x": "concise Japanese hook with {{CANONICAL_URL}}",
                 "reposts": "array of at least 3 distinct Japanese recut angles",
             },
-            "rules": ["Return raw JSON only", "No Markdown asterisk emphasis", "Do not introduce new facts"],
+            "rules": [
+                "Return raw JSON only",
+                "No Markdown asterisk emphasis",
+                "Do not introduce new facts",
+                "Never reuse any sentence (20+ characters) across derivatives or from other articles' social copy, in Japanese or English; every derivative sentence must be written for this article's specific scene, discovery, and angle, and the corpus audit fails shared social sentences under --strict",
+                "Do not copy article body sentences verbatim into derivatives; paraphrase in channel-specific wording, and give each channel (note, newsletter, LinkedIn, Facebook, X, reposts) its own sentences with no overlap between channels",
+            ],
         }, ensure_ascii=False,
     )
 

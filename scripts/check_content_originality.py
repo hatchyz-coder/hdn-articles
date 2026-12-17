@@ -20,6 +20,11 @@ mirrors the 2026-12-15 corpus audit (see the audit report for calibration):
 - generic-heading blocklist (template headings identified by the audit)
 - English mirror: Jaccard + sentence reuse against the EN corpus + EN
   heading blocklist
+- social derivatives (corpus audit only): verbatim content sentences of
+  >=20 characters shared between social/<slug>/*.md files are reported
+  with counts and file pairs, and fail the audit under --strict
+  (structural lines such as title lines, link labels, URL-only lines and
+  hashtag-only lines are excluded)
 
 Thresholds are calibrated on the audited corpus, whose distribution is
 bimodal: legitimate articles stay at Jaccard <= 0.09 / boilerplate <= 0.19 /
@@ -53,6 +58,23 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ARTICLE_DIR = ROOT / "src" / "content" / "articles"
 DEFAULT_EN_DIR = ROOT / "src" / "content" / "articles-en"
+DEFAULT_SOCIAL_DIR = ROOT / "social"
+
+# Social derivative copy (social/<slug>/*.md) is distribution text, not
+# article prose, but the no-reuse directive covers it too: the 2026-12-16
+# social audit found template sentences shared across up to 76 slugs
+# because derivatives were treated as link-only text and never checked.
+# The corpus audit therefore also scans social files for verbatim content
+# sentences (>=20 normalized characters) shared between different files.
+# Structural lines are excluded: title lines, link labels, URL-only lines,
+# hashtag-only lines, and the bilingual separator.
+SOCIAL_STRUCTURAL_LINES = {
+    "English follows below.",
+    "Read the full article:",
+    "続きはこちら",
+    "記事はこちら",
+    "詳しくはこちら",
+}
 
 # Fail thresholds (publication blocked). Warn bands surface quality targets
 # without blocking: boilerplate < 0.25, theme coverage >= 0.75. Tightened
@@ -345,6 +367,84 @@ def sentences_of(body: str) -> list[dict[str, Any]]:
                         "notice": _is_notice(norm),
                     })
     return out
+
+
+def social_sentences_of(text: str) -> list[str]:
+    """Extract comparable content sentences from one social derivative file.
+
+    The first non-empty line is the title line and is excluded, as are
+    structural label lines, URL-only lines and hashtag-only lines.
+    Markdown heading markers and list bullets are stripped; the remaining
+    text is split into sentences and normalized like article sentences.
+    """
+    out: list[str] = []
+    title_seen = False
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+        if not title_seen:
+            title_seen = True
+            if line.startswith("【"):
+                continue
+        if line.rstrip("：:") in SOCIAL_STRUCTURAL_LINES or line in SOCIAL_STRUCTURAL_LINES:
+            continue
+        if re.fullmatch(r"https?://\S+", line):
+            continue
+        tokens = line.split()
+        if tokens and all(token.startswith("#") for token in tokens):
+            continue
+        line = line.lstrip("#").strip()
+        line = re.sub(r"^(?:[-*+]|\d+\.)\s+", "", line)
+        text_part = _strip_markdown(line)
+        for part in re.split(r"(?<=[。！？])|(?<=[.!?])\s+", text_part):
+            norm = _sentence_norm(part)
+            if len(norm) < SENTENCE_MIN_CHARS:
+                continue
+            if sum(1 for ch in norm if ch.isalnum()) < SENTENCE_MIN_WORD_CHARS:
+                continue
+            out.append(norm)
+    return out
+
+
+def social_audit(social_dir: Path = DEFAULT_SOCIAL_DIR) -> dict[str, Any]:
+    """Detect verbatim content sentences shared across social files.
+
+    Returns the number of distinct shared sentences, the file pairs that
+    share at least one, and a per-sentence listing (preview + files) so a
+    weekly audit can point at exactly what to rewrite. A sentence repeated
+    inside one file only is not cross-file reuse and is not reported.
+    """
+    sentence_files: dict[str, set[str]] = {}
+    files_checked = 0
+    slugs_checked: set[str] = set()
+    if social_dir.exists():
+        for slug_dir in sorted(p for p in social_dir.iterdir() if p.is_dir()):
+            for path in sorted(slug_dir.glob("*.md")):
+                files_checked += 1
+                slugs_checked.add(slug_dir.name)
+                rel = f"{slug_dir.name}/{path.name}"
+                for norm in set(social_sentences_of(path.read_text(encoding="utf-8"))):
+                    sentence_files.setdefault(norm, set()).add(rel)
+    shared = {norm: files for norm, files in sentence_files.items() if len(files) >= 2}
+    pairs: set[tuple[str, str]] = set()
+    for files in shared.values():
+        ordered = sorted(files)
+        for i in range(len(ordered)):
+            for j in range(i + 1, len(ordered)):
+                pairs.add((ordered[i], ordered[j]))
+    shared_list = [
+        {"sentence": norm[:80], "files": sorted(files)}
+        for norm, files in sorted(shared.items(), key=lambda item: -len(item[1]))
+    ]
+    return {
+        "files_checked": files_checked,
+        "slugs_checked": len(slugs_checked),
+        "shared_sentence_count": len(shared),
+        "shared_pair_count": len(pairs),
+        "shared_pairs": [list(pair) for pair in sorted(pairs)],
+        "shared_sentences": shared_list,
+    }
 
 
 def load_corpus(article_dir: Path) -> list[dict[str, Any]]:
@@ -662,6 +762,7 @@ def _verdict(boilerplate: float, coverage: float, latter: float) -> str:
 def corpus_audit(
     article_dir: Path = DEFAULT_ARTICLE_DIR,
     en_dir: Path = DEFAULT_EN_DIR,
+    social_dir: Path = DEFAULT_SOCIAL_DIR,
 ) -> dict[str, Any]:
     corpus = load_corpus(article_dir)
     en_corpus = load_corpus(en_dir)
@@ -726,6 +827,7 @@ def corpus_audit(
             1 for r in rows if r.get("shared_sentence_count", 0) > 0
         ),
         "topic_duplication_pairs": topic_pairs,
+        "social": social_audit(social_dir),
         "rows": rows,
     }
 
@@ -769,21 +871,26 @@ def main() -> int:
                         help="EN mirror for a single candidate file")
     parser.add_argument("--article-dir", type=Path, default=DEFAULT_ARTICLE_DIR)
     parser.add_argument("--en-dir", type=Path, default=DEFAULT_EN_DIR)
+    parser.add_argument("--social-dir", type=Path, default=DEFAULT_SOCIAL_DIR,
+                        help="social derivative directory scanned by --corpus-audit")
     parser.add_argument("--json", action="store_true", help="print JSON results")
     parser.add_argument("--corpus-audit", action="store_true",
                         help="audit the whole corpus instead of candidate files")
     parser.add_argument("--report", type=Path, default=None,
                         help="write corpus audit JSON report to this path")
     parser.add_argument("--strict", action="store_true",
-                        help="corpus audit exits 1 when severe articles exist")
+                        help="corpus audit exits 1 when severe articles or shared social sentences exist")
     args = parser.parse_args()
 
     if args.corpus_audit:
-        report = corpus_audit(args.article_dir, args.en_dir)
+        report = corpus_audit(args.article_dir, args.en_dir, args.social_dir)
         summary = {k: report[k] for k in ("articles", "verdicts", "gate_failures")}
         summary["sentence_duplication_pairs"] = report["sentence_duplication_pairs"]
         summary["articles_with_shared_sentences"] = report["articles_with_shared_sentences"]
         summary["topic_duplication_pairs"] = len(report["topic_duplication_pairs"])
+        social = report["social"]
+        summary["social_shared_sentences"] = social["shared_sentence_count"]
+        summary["social_shared_pairs"] = social["shared_pair_count"]
         print(json.dumps(summary, ensure_ascii=False, indent=2))
         severe = [r["slug"] for r in report["rows"] if r["verdict"] == "severe"]
         if severe:
@@ -794,13 +901,21 @@ def main() -> int:
                 f"topic duplication {pair['similarity']:.3f}: "
                 f"{pair['a']} x {pair['b']}"
             )
+        if social["shared_sentence_count"]:
+            print(
+                f"social shared sentences: {social['shared_sentence_count']} "
+                f"across {social['shared_pair_count']} file pairs "
+                f"({social['files_checked']} files, {social['slugs_checked']} slugs)"
+            )
+            for entry in social["shared_sentences"][:10]:
+                print(f"  social reuse in {', '.join(entry['files'][:4])}: {entry['sentence']}")
         if args.report:
             args.report.parent.mkdir(parents=True, exist_ok=True)
             args.report.write_text(
                 json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
             )
             print(f"report written: {args.report}")
-        if args.strict and severe:
+        if args.strict and (severe or social["shared_sentence_count"]):
             return 1
         return 0
 

@@ -1,5 +1,5 @@
 【継続案内の停止希望】
-継続的な案内の停止希望を適切に受け付けて反映する。停止希望の受付と設定反映の完了を区別する。#LHub
+通院終了後も届く案内を、止め方が分からず放置してやがてブロックする。止める手段が見えない案内は最も強い拒否を招く。止めやすさが信頼を守ります。
 
 続きはこちら
 https://article.hdnjapan.com/articles/lhub-reserve-clinic-followup-message-optout-202611/
