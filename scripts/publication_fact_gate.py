@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from dataclasses import asdict, dataclass
@@ -160,18 +161,37 @@ def _body_character_count(markdown: str) -> int:
     return len(re.sub(r'\s+', '', _body(markdown)))
 
 
-def _generalize_unverified_feature_line(line: str) -> str:
+# Replacement guidance must never be one fixed sentence: a single boilerplate
+# line inserted into every repaired article becomes cross-article sentence
+# duplication. Select deterministically from a pool, keyed by the original
+# line and its occurrence index, so articles and occurrences differ.
+GENERALIZED_GUIDANCE_JA = (
+    '未確認の機能を前提に運用を組まず、必要な情報と担当、次の行動を先に決め、利用できる範囲は公式情報で確かめてから手順に落とします。',
+    '機能の有無を思い込みで決めず、扱う情報・任せる担当・次の一手を先に整理し、公式の案内で確認できた範囲だけを運用に組み込みます。',
+    '前提にするのは確認済みの範囲だけです。必要な情報、担当者、次に取る行動を先に定め、使える機能は公式情報で裏を取ってから現場の手順へ移します。',
+    '未確認の仕様に運用を寄せると現場が止まります。先に情報・担当・次の行動を決め、実際に使える機能を公式情報で確かめたうえで手順化します。',
+    '運用設計の出発点は機能の想像ではなく、必要な情報と担当、次の行動の整理です。利用可否は公式情報で確認し、確認できた範囲で手順を組み立てます。',
+    '使えるかどうか分からない機能は前提から外し、情報・担当・次の行動を先に固めます。公式情報で確認できた機能だけを、現場の運用に組み込んでください。',
+)
+GENERALIZED_GUIDANCE_EN = (
+    'Do not build the workflow on an unverified capability: settle the required information, the owner, and the next action first, then fold in only what official documentation confirms.',
+    'Keep unverified features out of the premise. Decide the information, the responsible person, and the next step, and implement only the range confirmed in official documentation.',
+    'Start from what is confirmed, not from assumed features: define the needed information, owner, and next action, then verify product functions in official documentation before use.',
+    'A workflow built on guessed capabilities stalls in practice. Fix the information, the owner, and the next action first, and adopt only functions confirmed in official documentation.',
+    'The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.',
+    'Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.',
+)
+
+
+def _generalize_unverified_feature_line(line: str, occurrence: int = 0) -> str:
     """Replace an unsupported product-capability assertion with safe workflow guidance."""
-    if re.search(r'[ぁ-んァ-ン一-龯]', line):
-        return (
-            '特定製品の未確認機能を前提にせず、必要な情報・担当者・次の行動を先に整理し、'
-            '実際に利用できる機能は公式情報で確認してから運用へ落とし込みます。'
-        )
-    return (
-        'Do not assume an unverified product capability. Define the required information, '
-        'owner, and next action first, then confirm product-specific functions in official '
-        'documentation before implementation.'
+    pool = (
+        GENERALIZED_GUIDANCE_JA
+        if re.search(r'[ぁ-んァ-ン一-龯]', line)
+        else GENERALIZED_GUIDANCE_EN
     )
+    digest = hashlib.sha256(f'{occurrence}|{line}'.encode('utf-8')).hexdigest()
+    return pool[int(digest[:8], 16) % len(pool)]
 
 
 def repair_markdown(markdown: str, max_removed_ratio: float = 0.25) -> dict:
@@ -213,7 +233,7 @@ def repair_markdown(markdown: str, max_removed_ratio: float = 0.25) -> dict:
 
         kinds = {finding.get('kind') for finding in probe.get('findings', [])}
         if kinds == {'unverified_product_feature'}:
-            generalized = _generalize_unverified_feature_line(line)
+            generalized = _generalize_unverified_feature_line(line, len(removed))
             generalized_probe = evaluate(
                 f'---\npublishedAt: {published.isoformat()}\n---\n\n{generalized}\n'
             )

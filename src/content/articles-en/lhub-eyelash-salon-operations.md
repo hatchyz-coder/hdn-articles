@@ -57,7 +57,7 @@ Eyelash salons often serve many clients in a short time, making reservation chan
 - **Improved customer satisfaction**: Quick, on‑device responses and no phone waiting.
 
 ## Bottom Line
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Unifying bookings, revisit prompts, and retail sales on LINE works only when the customer information, the staff owner, and the next action are settled first. Keep unverified capabilities out of the premise, and build the routine only on functions confirmed in official documentation.
 
 ## References
 

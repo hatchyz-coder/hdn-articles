@@ -25,14 +25,14 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Selling in an esthetic salon without breaking the atmosphere starts with deciding what information is shared, by whom, and at which moment. Keep unverified capabilities out of the premise: settle the information, the owner, and the next action first, then confirm usable functions in official documentation.
 
 ### 1. Why preserving the after‑care ambience matters
 - Customers are most receptive right after a treatment, but a hard‑sell can feel intrusive and hurt repeat visits (see LINE University’s esthetic case study).
 - Staff are occupied with checkout, bed‑making, and scheduling, leaving little time for detailed product explanations.
 
 ### 2. Delivering soft‑sell messages via LINE
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Soft-sell messages work when the timing and sender are decided in advance. Define the required information, the staff member responsible, and the next action first, and use only messaging functions confirmed in official documentation.
 - Example: after a facial, send “We recommend a moisturizing mist for at‑home care” with a clickable product link.
 - Customers can review the offer at their own pace, reducing the perception of pushy sales.
 
@@ -42,7 +42,7 @@ Do not assume an unverified product capability. Define the required information,
 - Keyword‑triggered auto‑responses handle quick inquiries (e.g., “toner”).
 
 ### 4. Streamlining inventory and shipping with CSV bulk‑upload
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Inventory and shipping steps should be mapped before any tool is chosen: what data moves, who checks it, and what happens next. Confirm CSV and fulfilment functions in official documentation before building them into daily operations.
 - Real‑time inventory view prevents stock‑outs, while automatic LINE shipping notifications eliminate manual follow‑up (same source).
 
 ### 5. Using coupons to shape repeat‑visit cycles

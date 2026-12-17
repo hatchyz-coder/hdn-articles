@@ -96,8 +96,23 @@ LINE Pay の終了を見越し、PayPayなど代替プラットフォームへ�
         repaired = gate.repair_markdown(original)
         self.assertTrue(repaired['accepted'])
         self.assertTrue(repaired['gate']['publication_fact_gate'])
-        self.assertIn('特定製品の未確認機能を前提にせず', repaired['markdown'])
+        self.assertTrue(
+            any(sentence in repaired['markdown'] for sentence in gate.GENERALIZED_GUIDANCE_JA)
+        )
         self.assertNotIn('LHubからPayPay APIへ接続できます。', repaired['markdown'])
+
+    def test_generalized_guidance_varies_by_line_and_occurrence(self):
+        # One fixed replacement sentence would become cross-article sentence
+        # duplication; selection must vary with the line and occurrence.
+        first = gate._generalize_unverified_feature_line('LHubからPayPay APIへ接続できます。', 0)
+        second = gate._generalize_unverified_feature_line('LHubからPayPay APIへ接続できます。', 1)
+        other = gate._generalize_unverified_feature_line('LINEで継続課金が自動決済できます。', 0)
+        self.assertIn(first, gate.GENERALIZED_GUIDANCE_JA)
+        self.assertNotEqual(first, second)
+        self.assertNotEqual(first, other)
+        for sentence in gate.GENERALIZED_GUIDANCE_JA + gate.GENERALIZED_GUIDANCE_EN:
+            probe = gate.evaluate(f'---\npublishedAt: 2026-12-17\n---\n\n{sentence}\n')
+            self.assertTrue(probe['publication_fact_gate'], sentence)
 
 
 if __name__ == '__main__':
