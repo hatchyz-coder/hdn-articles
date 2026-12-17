@@ -147,6 +147,8 @@ The title, H1, opening answer, major headings, article thesis, and FAQ must rema
 
 Social text must adapt the same editorial core rather than mechanically summarize the article. Each channel should preserve the same factual boundary and writer identity while changing only delivery.
 
+- Social copy is covered by the same no-reuse gate as article bodies: never reuse any sentence (20+ characters) from another article's social copy, and never copy article body sentences verbatim into social outputs. Write every social sentence for this article's specific scene, discovery, and angle, paraphrasing the body in channel-specific wording; `social_x`, `social_facebook`, and `social_linkedin` must not share sentences with each other. The corpus audit reports shared social sentences and fails under `--strict`.
+
 ### X
 
 `social_x` is the text used by 羽田野剛士's professional X account to send readers to the full HDN article.

@@ -470,6 +470,87 @@ class ContentOriginalityGateTests(unittest.TestCase):
         self.assertIsInstance(report["sentence_duplication_pairs"], int)
         self.assertGreaterEqual(report["sentence_duplication_pairs"], 0)
         self.assertIsInstance(report["topic_duplication_pairs"], list)
+        # The corpus audit also scans social derivatives for shared
+        # sentences. Counts shrink as social rewrites land, so only the
+        # shape is invariant.
+        self.assertIn("social", report)
+        self.assertIsInstance(report["social"]["shared_sentence_count"], int)
+        self.assertGreaterEqual(report["social"]["shared_sentence_count"], 0)
+        self.assertIsInstance(report["social"]["shared_pairs"], list)
+
+
+class SocialOriginalityAuditTests(unittest.TestCase):
+    """Social derivative reuse checks run on synthetic fixture files.
+
+    The 2026-12-16 social audit found template sentences shared across
+    social/<slug>/*.md files because derivatives were never checked.
+    These tests pin the corpus-audit social scan without depending on
+    any real social file's current state.
+    """
+
+    def _write_social(self, root: pathlib.Path, slug: str, name: str, text: str) -> None:
+        path = root / slug / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
+    def test_shared_social_sentence_is_detected(self):
+        import tempfile
+
+        shared = "窓口の待ち時間を減らす設計は、困っている人の順番も守ります。"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            self._write_social(root, "slug-a", "facebook.md", f"【待ち時間の話】\n\n{shared}\n\n記事はこちら\nhttps://example.com/a/\n")
+            self._write_social(root, "slug-b", "facebook.md", f"【順番の話】\n\n{shared}\n\n記事はこちら\nhttps://example.com/b/\n")
+            report = originality.social_audit(root)
+        self.assertEqual(report["shared_sentence_count"], 1)
+        self.assertEqual(report["shared_pair_count"], 1)
+        self.assertEqual(report["files_checked"], 2)
+        self.assertEqual(report["slugs_checked"], 2)
+        self.assertEqual(
+            report["shared_pairs"], [["slug-a/facebook.md", "slug-b/facebook.md"]]
+        )
+
+    def test_unique_social_sentences_pass(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            self._write_social(
+                root, "slug-a", "x.md",
+                "【返却ポストの話】\n返却ポストの本を運ぶ仕事は、開館前の静かな時間に始まります。\n",
+            )
+            self._write_social(
+                root, "slug-b", "x.md",
+                "【予約棚の話】\n予約棚に並ぶ本の背表紙は、受け取りを待つ人の名前を隠しています。\n",
+            )
+            report = originality.social_audit(root)
+        self.assertEqual(report["shared_sentence_count"], 0)
+        self.assertEqual(report["shared_pair_count"], 0)
+
+    def test_structural_lines_are_excluded(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            for slug in ("slug-a", "slug-b"):
+                self._write_social(
+                    root, slug, "linkedin.md",
+                    f"【題名 / Title】\n\n{slug}だけの固有の本文がここに続きます。\n\n"
+                    "English follows below.\n\n"
+                    "記事はこちら\nhttps://example.com/x/\n\n#世界の違和感 #業務設計\n",
+                )
+            report = originality.social_audit(root)
+        self.assertEqual(report["shared_sentence_count"], 0)
+
+    def test_same_file_repetition_is_not_cross_file_reuse(self):
+        import tempfile
+
+        repeated = "同じファイルの中で繰り返される文は、ファイル間の再利用ではありません。"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            self._write_social(root, "slug-a", "note.md", f"【題名】\n\n{repeated}\n\n{repeated}\n")
+            report = originality.social_audit(root)
+        self.assertEqual(report["shared_sentence_count"], 0)
 
 
 if __name__ == "__main__":
