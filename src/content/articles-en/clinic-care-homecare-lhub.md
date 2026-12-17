@@ -23,7 +23,7 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+For home-care coordination, first define which patient information moves between clinic and home, who confirms it, and only then check which functions the official documentation supports.
 
 ## Supporting Clinic Visits and Home Care: Operational Blueprint for Aesthetic Dermatology
 

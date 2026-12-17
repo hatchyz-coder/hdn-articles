@@ -27,7 +27,7 @@ With frequent labor law amendments, social insurance labor lawyers face informat
 
 # Smart Information Sharing for Social Insurance Labor Lawyers
 
-特定製品の未確認機能を前提にせず、必要な情報・担当者・次の行動を先に整理し、実際に利用できる機能は公式情報で確認してから運用へ落とし込みます。
+For daily work with retained clients, define what information is shared, who confirms it, and the next action, then check the official documentation for the functions involved.
 
 ## 2026 Labor Law Updates
 
@@ -47,7 +47,7 @@ With frequent labor law amendments, social insurance labor lawyers face informat
 
 ## How LHub Addresses These Pain Points
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Each pain point above should be matched against the confirmed specifications before it becomes part of your client-communication workflow.
 
 - **Unified Client Database** – Store all contact details, case histories, and contract terms in one place.
 - **Integrated Messaging** – Consolidate emails, LINE chats, and call logs for instant retrieval.
@@ -73,7 +73,7 @@ Do not assume an unverified product capability. Define the required information,
 
 ## Take the Next Step
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+The next step is to fix your information-sharing rules and confirmation owners, then verify the functions you plan to use in the official materials.
 
 ---
 
@@ -82,7 +82,7 @@ Do not assume an unverified product capability. Define the required information,
 - **Do I need a LINE Official Account to use LHub?**
   Yes, but you can easily create one through LHub’s onboarding wizard.
 - **Can I set up recurring billing for my retainer clients?**
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Recurring billing arrangements depend on the confirmed payment functions, so check the official specifications for your retainer model before setting anything up.
 - **How customizable are the auto‑responses?**
   You can specify text, images, or links for each keyword.
 - **Can I target specific client groups?**

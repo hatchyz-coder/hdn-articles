@@ -21,7 +21,7 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Before fitting LHub into an administrative scrivener practice, map the documents you handle and who checks each step, then verify the functions you need against the official specifications.
 
 # Integrating Administrative Scrivener Operations with LHub
 
@@ -37,7 +37,7 @@ Administrative scriveners handle everything from building permits and inheritanc
 - Association of Administrative Scriveners membership and registration stats【総務省】
 
 ## 2. How LHub addresses these issues
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Each benefit described here should be adopted only after confirming, in the official materials, that it matches the scope of your permit-application work.
 
 | Problem | LHub Solution | Benefit |
 |---|---|---|
@@ -47,7 +47,7 @@ Do not assume an unverified product capability. Define the required information,
 
 **Official info**
 - LHub feature list and pricing【HDN】
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+When checking the feature list, decide first which information each application stage requires and who confirms it; match the tool to that design afterwards.
 
 ## 3. Implementing LHub in a solo practice
 1. **Centralize client data**
@@ -76,7 +76,7 @@ Solo administrative scriveners can reduce their operational burden by centralizi
 ## FAQ
 
 **Q1. Does LHub only work for permit applications?**
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Whether the service fits a given application type depends on your practice, so confirm coverage in the official documentation before deciding.
 
 **Q2. What is the cost of LHub?**
 > Monthly fee is ¥30,000 (tax excluded), with an initial setup fee of ¥200,000 (tax excluded).
@@ -90,7 +90,7 @@ Do not assume an unverified product capability. Define the required information,
 - Administrative Scrivener fee statistics (Reiwa 7)【伊藤塾コラム】(https://column.itojuku.co.jp/gyosei/basic/houshu/)
 - Association of Administrative Scriveners statistics【総務省】(https://www.gyosei.or.jp/about/organization/outline)
 - LHub feature list【HDN】(https://hdnjapan.com/lhub.html)
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+As a reference point, always confirm the current specifications in the official LHub materials before relying on any function in daily operations.
 
 ---
 
