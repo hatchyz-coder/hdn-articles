@@ -22,13 +22,13 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Before opening a LINE front door for consultations, decide who reviews incoming messages and how conflicts are checked, then verify the supporting functions in the official materials.
 
 # How Lawyers Can Streamline Client Consultations with LINE and LHub
 
 ## 1️⃣ Lower the Consultation Barrier
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+Lowering the consultation barrier works only when the review workflow behind it is defined; confirm notification and routing specifications before relying on them.
 - **Automated pre‑consultation**: Leverage LINE’s auto‑reply to collect basic information before the lawyer engages, ensuring a smoother first meeting.
 - **Secure information flow**: Avoid detailed legal advice over LINE; instead, direct clients to the office for the actual discussion.
 
@@ -47,7 +47,7 @@ Do not assume an unverified product capability. Define the required information,
 - **Automated legal updates**: Use segmented messaging to send updates on legal reforms or case law to relevant clients, reinforcing the lawyer’s expertise.
 - **Follow‑ups**: Send reminders for upcoming appointments and offer next‑step advice automatically, keeping clients engaged.
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+For ongoing engagement, define what is sent, who approves it, and when, and check the delivery functions against the official documentation before use.
 
 ## 4️⃣ Manage Fees and Deposits Effectively
 

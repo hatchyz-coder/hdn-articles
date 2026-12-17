@@ -21,11 +21,11 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+For patent practice, define which records each case requires and who may access them, then confirm storage and sharing functions in the official specifications.
 
 ## The Critical Role of Information Management in Patent Law
 
-特定製品の未確認機能を前提にせず、必要な情報・担当者・次の行動を先に整理し、実際に利用できる機能は公式情報で確認してから運用へ落とし込みます。
+Set the record-keeping rules for each case first, and confirm the relevant functions in the official documentation before implementation.
 
 ## Centralising Workflows with LINE Official Account
 

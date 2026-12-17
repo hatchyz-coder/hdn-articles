@@ -22,7 +22,7 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not assume an unverified product capability. Define the required information, owner, and next action first, then confirm product-specific functions in official documentation before implementation.
+During busy season, assign owners for meetings and document checks first, then confirm the scheduling and notification functions in the official documentation before relying on them.
 
 # How Tax Accountants Can Navigate Busy Seasons with LINE and LHub
 

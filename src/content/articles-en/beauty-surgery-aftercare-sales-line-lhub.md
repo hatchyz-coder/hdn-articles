@@ -92,4 +92,4 @@ Cosmetic surgery clinics can transform after‑op product sales into a reliable 
 
 - [LHub 施術も物販も一元管理｜美容クリニックの業務効率化はLHubで](https://article.hdnjapan.com/articles/lhub-beauty-clinic-unified-ops/)
 - [メディカルコスメ市場、機能性と信頼性の高さで規模拡大（週刊粧業）](https://www.syogyo.jp/news/2026/02/post_043279)
-特定製品の未確認機能を前提にせず、必要な情報・担当者・次の行動を先に整理し、実際に利用できる機能は公式情報で確認してから運用へ落とし込みます。
+Alongside the references above, confirm the current specifications of any function you plan to use in the official LHub materials.
