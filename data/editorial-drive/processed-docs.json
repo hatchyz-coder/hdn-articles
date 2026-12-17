@@ -815,9 +815,23 @@
         "sourceTextCharacters": 3621,
         "inputCharacters": 3621
       }
+    },
+    "3a01e61b86c89faef2d23cc8c9e987b3aca2f81486ca6c4fa463678d158438ef": {
+      "modifiedTime": "2026-11-03T00:58:28.305Z",
+      "status": "generated",
+      "startedAt": "2026-12-17T15:22:41.168190+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-17T15:23:07.081704+00:00",
+      "slug": "nail-salon-sales-with-lhub",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3626,
+        "inputCharacters": 3626
+      }
     }
   },
-  "updatedAt": "2026-12-17T06:02:16.481202+00:00",
+  "updatedAt": "2026-12-17T15:23:07.081710+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
