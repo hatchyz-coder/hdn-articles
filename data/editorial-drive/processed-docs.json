@@ -829,9 +829,39 @@
         "sourceTextCharacters": 3626,
         "inputCharacters": 3626
       }
+    },
+    "92c37f02942f37bc293eb0d258534a1cccc85c6d610855e177665fa70fc2434f": {
+      "modifiedTime": "2026-11-03T00:58:27.586Z",
+      "status": "fact_gate_failed",
+      "startedAt": "2026-12-18T15:19:16.373967+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-18T15:19:45.563982+00:00",
+      "slug": "hair-makeup-freelancers-line-lhub-unified-contact-estimate-invoice",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3556,
+        "inputCharacters": 3556
+      },
+      "reason": "unverified_product_feature",
+      "manualReview": true
+    },
+    "09414ee4c63ce7f1474e593961832a79ec71f0f2c917dbc64fb5237bea5b054c": {
+      "modifiedTime": "2026-11-03T00:58:28.645Z",
+      "status": "generated",
+      "startedAt": "2026-12-18T15:19:54.449096+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-18T15:20:03.234193+00:00",
+      "slug": "relaxation-salon-sell-keeping-calm-using-lhub",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3549,
+        "inputCharacters": 3549
+      }
     }
   },
-  "updatedAt": "2026-12-17T15:23:07.081710+00:00",
+  "updatedAt": "2026-12-18T15:20:03.234201+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
