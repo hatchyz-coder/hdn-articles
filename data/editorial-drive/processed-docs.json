@@ -859,9 +859,23 @@
         "sourceTextCharacters": 3549,
         "inputCharacters": 3549
       }
+    },
+    "9e4445724b1c9bd6ecd5028c8e05c5a85632c1f609b5a57ef4cfee2ba7ae3303": {
+      "modifiedTime": "2026-11-03T00:59:11.289Z",
+      "status": "generated",
+      "startedAt": "2026-12-21T05:49:42.236553+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-21T05:49:55.622207+00:00",
+      "slug": "beauty-clinic-self-pay-lhub-automation",
+      "score": 85,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 4145,
+        "inputCharacters": 4145
+      }
     }
   },
-  "updatedAt": "2026-12-18T15:20:03.234201+00:00",
+  "updatedAt": "2026-12-21T05:49:55.622214+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
