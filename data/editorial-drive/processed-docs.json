@@ -873,9 +873,23 @@
         "sourceTextCharacters": 4145,
         "inputCharacters": 4145
       }
+    },
+    "b6866aed438654567d4fb8bdadd32b7ec5f26af03f543d0ecb0f75739a7e2e12": {
+      "modifiedTime": "2026-11-03T00:59:12.347Z",
+      "status": "generated",
+      "startedAt": "2026-12-21T18:11:58.771606+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-21T18:12:12.577999+00:00",
+      "slug": "mens-clinic-continuous-prescription-lhub",
+      "score": 88,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3959,
+        "inputCharacters": 3959
+      }
     }
   },
-  "updatedAt": "2026-12-21T05:49:55.622214+00:00",
+  "updatedAt": "2026-12-21T18:12:12.578007+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
