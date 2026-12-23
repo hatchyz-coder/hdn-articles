@@ -887,9 +887,23 @@
         "sourceTextCharacters": 3959,
         "inputCharacters": 3959
       }
+    },
+    "22a9aeba54e94b01f516bf7594407a32959a585927c8cf6b28f5d1a067833ee6": {
+      "modifiedTime": "2026-11-03T00:59:12.861Z",
+      "status": "generated",
+      "startedAt": "2026-12-23T06:40:16.257385+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-23T06:40:31.162358+00:00",
+      "slug": "long-term-visit-support-dental-dx-lhub",
+      "score": 90,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3543,
+        "inputCharacters": 3543
+      }
     }
   },
-  "updatedAt": "2026-12-21T18:12:12.578007+00:00",
+  "updatedAt": "2026-12-23T06:40:31.162366+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
