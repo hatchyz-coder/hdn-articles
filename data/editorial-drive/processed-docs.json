@@ -901,9 +901,23 @@
         "sourceTextCharacters": 3543,
         "inputCharacters": 3543
       }
+    },
+    "5f6d4d98a0d44c2d4eb01c4bf6412705026e77a48f3b8c992436335b5770923d": {
+      "modifiedTime": "2026-11-03T00:59:08.730Z",
+      "status": "generated",
+      "startedAt": "2026-12-23T15:59:03.894214+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-23T15:59:27.528201+00:00",
+      "slug": "eye-clinic-self-pay-lhub-smart",
+      "score": 87,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3393,
+        "inputCharacters": 3393
+      }
     }
   },
-  "updatedAt": "2026-12-23T06:40:31.162366+00:00",
+  "updatedAt": "2026-12-23T15:59:27.528209+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
