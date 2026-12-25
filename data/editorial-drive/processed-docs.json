@@ -915,9 +915,23 @@
         "sourceTextCharacters": 3393,
         "inputCharacters": 3393
       }
+    },
+    "ed762b7146af335df9b43cc809d4018780558cb0eb56ddc9a62fe69f0d820d60": {
+      "modifiedTime": "2026-11-03T00:59:17.707Z",
+      "status": "generated",
+      "startedAt": "2026-12-25T01:17:51.285109+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-25T01:18:09.141072+00:00",
+      "slug": "delicate-obstetrics-care-lhub-online-support",
+      "score": 87,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3827,
+        "inputCharacters": 3827
+      }
     }
   },
-  "updatedAt": "2026-12-23T15:59:27.528209+00:00",
+  "updatedAt": "2026-12-25T01:18:09.141082+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
