@@ -929,9 +929,23 @@
         "sourceTextCharacters": 3827,
         "inputCharacters": 3827
       }
+    },
+    "2d2a36be1cc29b1dff9d3187a7a2970d02cd2b154ab3decc3e9aa4e9e59851d7": {
+      "modifiedTime": "2026-11-03T00:59:17.817Z",
+      "status": "generated",
+      "startedAt": "2026-12-26T15:15:26.243794+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-26T15:15:42.137857+00:00",
+      "slug": "orthopedics-self-pay-lhub",
+      "score": 84,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3523,
+        "inputCharacters": 3523
+      }
     }
   },
-  "updatedAt": "2026-12-25T01:18:09.141082+00:00",
+  "updatedAt": "2026-12-26T15:15:42.137869+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
