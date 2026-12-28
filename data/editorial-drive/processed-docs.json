@@ -943,9 +943,23 @@
         "sourceTextCharacters": 3523,
         "inputCharacters": 3523
       }
+    },
+    "5933f55f304a9f04839b32f3a5b071dc3a1a1db78da59e8281a73dd665f1012d": {
+      "modifiedTime": "2026-11-03T00:59:16.876Z",
+      "status": "generated",
+      "startedAt": "2026-12-28T06:51:18.597236+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-28T06:51:41.060628+00:00",
+      "slug": "mental-health-clinics-trust-with-lhub",
+      "score": 83,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3712,
+        "inputCharacters": 3712
+      }
     }
   },
-  "updatedAt": "2026-12-26T15:15:42.137869+00:00",
+  "updatedAt": "2026-12-28T06:51:41.060636+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
