@@ -2,7 +2,7 @@
 title: "Integrating Administrative Scrivener Operations with LHub"
 description: "A practical guide for independent administrative scriveners on how to use LINE-based LHub to unify client management, bookings, payments, and information distribution."
 publishedAt: 2026-12-03
-updatedAt: 2026-12-03
+updatedAt: 2026-12-30
 category: "Professional Services Operations"
 tags:
   - "Administrative Scrivener"
@@ -21,84 +21,32 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Before fitting LHub into an administrative scrivener practice, map the documents you handle and who checks each step, then verify the functions you need against the official specifications.
+# Administrative scrivener work stalls not on documents, but on invisible progress
 
-# Integrating Administrative Scrivener Operations with LHub
+Construction permits, inheritance, residence status, company incorporation. Every one of these cases comes with a client who wants to know one thing: how far has it got today? Yet in practice, answering that question starts with digging through your own notes, email, and memory. Some days, searching for the progress takes longer than producing the documents.
 
-## 1. The breadth of work and common pain points
-Administrative scriveners handle everything from building permits and inheritance procedures to immigration applications and company registrations. When a solo practitioner manages these tasks alone, the flow from intake to completion can become fragmented:
+The problem is not volume. It is that, case by case, "what is happening now, who are we waiting on, and what happens next" does not live in one place.
 
-- **Fragmented client data**: each case has different queries and documents, making overall progress hard to track.
-- **Complex case flow**: intermediate updates, additional document requests, and confirmation tasks pile up.
-- **Weak client retention**: sporadic cases mean follow‑up and upsell opportunities are missed.
+## Hold cases as states, not piles
 
-**Sources**
-- Administrative Scrivener fee statistics (Reiwa 7)【伊藤塾コラム】
-- Association of Administrative Scriveners membership and registration stats【総務省】
+The pattern is simple. Give each case a state — intake, waiting for documents, drafting, submitted, awaiting decision, complete — and keep client communication attached to that case. With a LINE Official Account and LHub, chat history, tag-based state management, and segmented messaging fit this pattern directly.
 
-## 2. How LHub addresses these issues
-Each benefit described here should be adopted only after confirming, in the official materials, that it matches the scope of your permit-application work.
+- Pull only the "waiting for documents" cases by tag and send missing-document reminders in one batch
+- Tell submitted cases in advance that results take roughly X weeks, and reduce the inquiries themselves
+- Message completed cases at renewal points, such as the annual financial-change filing for a construction permit
 
-| Problem | LHub Solution | Benefit |
-|---|---|---|
-| Disconnected data | Centralized client info on the LHub dashboard | Immediate visibility of case status and reduced errors |
-| Complex workflow | Tag‑based status tracking and automated progress updates | Efficient hand‑off and fewer missed tasks |
-| Weak retention | Segment‑based updates on new regulations | Builds trust and encourages repeat engagement |
+"Contact the client before they have to ask." That is the dividing line between one-off work and a continuing relationship. Precisely because so much of this work looks one-off, contact at the milestones becomes the entrance to the next consultation.
 
-**Official info**
-- LHub feature list and pricing【HDN】
-When checking the feature list, decide first which information each application stage requires and who confirms it; match the tool to that design afterwards.
+## Settle the price question first
 
-## 3. Implementing LHub in a solo practice
-1. **Centralize client data**
-   - Capture inquiries via the LINE official account and push to the LHub dashboard.
-   - Log questions, answers, and documents; tag each case.
-2. **Automate case flow**
-   - Use a menu‑based workflow from intake to document submission.
-   - Auto‑send progress reports to clients via tags.
-3. **Unify payments**
-   - Configure fee structures in LHub; send payment URLs automatically when a case is ready.
-   - Real‑time payment tracking keeps cash flow transparent.
-4. **Distribute updates**
-   - Send segment‑specific notices for regulatory changes.
-   - Automate reminders for follow‑up or additional services.
+### How much does LHub cost?
 
-## 4. Key success factors
-- **Tagging & labels**: instantly see client status (in‑progress, completed, waiting for documents).
-- **Rich menu segmentation**: present the right options to each client.
-- **Automated scenarios**: keep clients engaged after a case closes.
+Standard pricing is an initial fee of ¥200,000, a base fee of ¥30,000/month, operations support at ¥65,000/month, distribution-channel analysis at ¥5,000/month, and affiliate functions at ¥10,000/month (all excluding tax). Combine only what you need. Note that LHub was originally designed as a LINE platform for self-pay medical clinics; for professional offices we propose reusing the same pattern — bookings, client management, and messaging.
 
-## 5. Takeaway
-Solo administrative scriveners can reduce their operational burden by centralizing data, automating workflows, and sending timely updates—all through LINE and LHub. These efficiencies not only streamline daily tasks but also help build lasting client relationships, ultimately increasing case volume.
+### Can I use it without a LINE Official Account?
 
----
+LHub works in combination with a LINE Official Account, so opening one is a prerequisite. The account itself can be opened from LINE's official site.
 
-## FAQ
+## Summary
 
-**Q1. Does LHub only work for permit applications?**
-Whether the service fits a given application type depends on your practice, so confirm coverage in the official documentation before deciding.
-
-**Q2. What is the cost of LHub?**
-> Monthly fee is ¥30,000 (tax excluded), with an initial setup fee of ¥200,000 (tax excluded).
-
-**Q3. Do I need a LINE official account?**
-> Yes, LHub requires a LINE official account to operate.
-
----
-
-## References
-- Administrative Scrivener fee statistics (Reiwa 7)【伊藤塾コラム】(https://column.itojuku.co.jp/gyosei/basic/houshu/)
-- Association of Administrative Scriveners statistics【総務省】(https://www.gyosei.or.jp/about/organization/outline)
-- LHub feature list【HDN】(https://hdnjapan.com/lhub.html)
-As a reference point, always confirm the current specifications in the official LHub materials before relying on any function in daily operations.
-
----
-
-**Contact**: For a free consultation on implementing LHub, use the form linked in the article.
-
-## References
-
-- [行政書士の業務別報酬統計（令和7年度）](https://column.itojuku.co.jp/gyosei/basic/houshu/)
-- [行政書士会連合会 会員・登録者統計](https://www.gyosei.or.jp/about/organization/outline)
-- [LHub詳細](https://hdnjapan.com/lhub.html)
-- [行政書士制度概要](https://www.soumu.go.jp/main_sosiki/jichi_gyousei/gyouseishoshi/)
+Improving an administrative scrivener practice starts not with faster document production but with visible progress. Hold cases by state, and reach out ahead of each milestone. Once that pattern is running, the office stops chasing inquiries and starts being the office clients describe as "safe to leave it with them."

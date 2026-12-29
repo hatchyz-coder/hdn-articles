@@ -2,7 +2,7 @@
 title: "How Tax Accountants Can Navigate Busy Seasons with LINE and LHub"
 description: "Learn how tax firms can consolidate inquiries, bookings, and payments using LINE Official Account and LHub to improve client relationships and reduce workload during peak periods."
 publishedAt: 2026-11-28
-updatedAt: 2026-11-28
+updatedAt: 2026-12-30
 category: "Business Efficiency"
 tags:
   - "tax accountant"
@@ -22,70 +22,24 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-During busy season, assign owners for meetings and document checks first, then confirm the scheduling and notification functions in the official documentation before relying on them.
+# What breaks a tax accountant's busy season is not the filing work. It is the "have you sent the documents yet?" round trips
 
-# How Tax Accountants Can Navigate Busy Seasons with LINE and LHub
+Year-end adjustments, tax returns, closings. What really eats time in a busy-season tax office is not producing the returns themselves. It is chasing clients whose documents are incomplete, and confirming whether everything has arrived. "I sent it last week." "The bundle of receipts is still missing." That exchange quietly decides everyone's overtime.
 
-## 1. The Reality of the Busy Season
+## Turn document collection into state management
 
-- **Year‑end adjustment / statutory reports**: Concentrated around January.
-- **Individual tax returns**: Peak in February‑March.
-- **Corporate accounts**: Peaks in May for March‑ending firms.
+Reminder calls never decrease because who owes what, by when, and what is still missing lives only inside each staff member's head. What is needed is not grit but visible state.
 
-The volume of communication across phone, email, and in‑person meetings becomes fragmented, leading to lost follow‑ups and increased time spent searching for information.
+- Hold each client in a state — not started, partially received, complete — with missing documents listable at a glance
+- Move reminders from individual calls to batched messages timed to deadline milestones (individual follow-up only for exceptions)
+- Keep the handover history attached to the client record, and end the "I sent it / it never arrived" argument
 
-## 2. Centralizing Information with LINE Official Account
-LINE Official Account provides a platform for businesses to communicate with customers. For tax advisors, the benefits include:
+With a LINE Official Account and LHub, client management, tag-based state management, and messaging fit this pattern. What works in busy season is not a new feature. It is being able to answer "who still owes what?" in thirty seconds.
 
-| Feature | Benefit |
-|---------|---------|
-| Adding friends | Creates a single touchpoint for clients |
-| Message delivery | Sends timely updates on deadlines and tax changes |
-| Chat | Handles real‑time client questions |
+## Pricing
 
-## 3. One‑Stop Solution with LHub
+Standard LHub pricing is an initial fee of ¥200,000, a base fee of ¥30,000/month, and operations support at ¥65,000/month (excluding tax). LHub was designed as a LINE platform for self-pay medical clinics; for tax offices we propose reusing its client-management and communication pattern. It is not a substitute for accounting software or filing systems.
 
-### 3‑1. Booking Management
-- Calendar sync ensures interview slots are visible.
-- Eliminates the need for phone/email scheduling.
+## Summary
 
-### 3‑2. Order & Payment
-- Invoice and payment status updates appear instantly on LINE.
-- Reduces payment‑delay risks.
-
-### 3‑3. Customer Management
-- Consolidates past questions, contracts, and client data.
-- Segment‑based delivery allows tailored communications.
-
-## 4. Practical Implementation During Peak
-1. **Pre‑season preparation**: Set client‑specific document deadlines and send reminders via LINE.
-2. **Booking automation**: Manage appointments in LHub and display available times.
-3. **Integrated payment flow**: Issue invoices and track payments within LINE.
-4. **Segmented broadcasts**: Send tax‑change updates to corporate vs. individual clients.
-
-## 5. Expected Benefits
-- **Information centralization**: Drastically cuts search time.
-- **Operational efficiency**: Automates booking, payment, and data management, freeing staff for core tax work.
-- **Client trust**: Real‑time updates and smooth queries increase satisfaction.
-- **Peak‑season relief**: Maintains consistent workloads, reducing overtime.
-
-## 6. Adoption Roadmap
-1. Open a LINE Official Account.
-2. Register for LHub and link the account.
-3. Import client lists and set up segments.
-4. Configure booking and payment settings.
-5. Conduct internal training.
-
-**Key Tips**
-- One LINE account manages both official and LHub operations.
-- Segment‑based broadcasts avoid confusion.
-- LHub’s intuitive UI works for non‑technical staff.
-
-## 7. Conclusion
-Integrating LINE Official Account with LHub equips tax advisors to navigate the November‑to‑May peak smoothly. By consolidating inquiries, bookings, and payments, firms can eliminate information gaps, elevate client relationships, and reduce administrative strain—all while maintaining high service quality.
-
-## References
-
-- [LHub 公式サイト](https://l-hub.jp/home)
-- [LINE公式アカウントヘルプセンター](https://help.line.me/line/?contentId=20000143&lang=ja)
-- [税理士の繁忙期について（国税庁・総務省）](https://stlarge.com/blog/jimusho-hanbouki/)
+Busy-season improvement starts not with faster filing but with eliminating the document-collection round trips. When state is visible, reminders become the mechanism's job, not a person's. An office where staff spend time on judgment rather than hunting documents stays quiet even in busy season.
