@@ -957,9 +957,23 @@
         "sourceTextCharacters": 3712,
         "inputCharacters": 3712
       }
+    },
+    "592703f3b6f24afa939c798c211eea8ff1a3a84aed8b4d9ee9bb8a14c905ed1b": {
+      "modifiedTime": "2026-11-03T00:59:27.054Z",
+      "status": "generated",
+      "startedAt": "2026-12-29T07:18:39.339330+00:00",
+      "retry_count": 0,
+      "finishedAt": "2026-12-29T07:18:46.970328+00:00",
+      "slug": "lhub-approach-to-continual-customer-engagement-in-fashion-retail",
+      "score": 92,
+      "sourceProcessing": {
+        "mode": "full_text",
+        "sourceTextCharacters": 3273,
+        "inputCharacters": 3273
+      }
     }
   },
-  "updatedAt": "2026-12-28T06:51:41.060636+00:00",
+  "updatedAt": "2026-12-29T07:18:46.970338+00:00",
   "fallbackReserves": {
     "lhub-reserve-post-purchase-followup": {
       "usedAt": "2026-09-27T23:41:49.769045Z",
