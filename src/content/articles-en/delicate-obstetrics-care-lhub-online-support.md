@@ -1,8 +1,8 @@
 ---
-title: "How to Deliver Delicate Obstetric Care via LINE: Leveraging LHub for Online Support and Automation"
-description: "Simplify delicate obstetric and gynecologic care via LINE. Learn how to implement LHub for online booking, questionnaires, and follow‑ups."
+title: "Receiving in Writing What Cannot Be Said at Reception: LINE Contact for Obstetrics and Gynecology"
+description: "Some gynecology concerns cannot be spoken aloud at reception or on the phone. Designing written contact with LINE and LHub, including pill continuation and confirmed pricing."
 publishedAt: 2026-12-25
-updatedAt: 2026-12-25
+updatedAt: 2027-01-01
 category: "Healthcare Digital Transformation"
 tags:
   - "LINE"
@@ -24,75 +24,36 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-LINE-based LHub is a powerful tool for obstetric and gynecologic clinics to handle delicate care through online booking, questionnaires, prescription, payment, and automated follow‑ups. This article explains the legal framework, practical implementation steps, and benefits for both patients and healthcare providers.
+A patient is called by name in the waiting room, asked at reception what the visit is about, and their voice drops. The next chair is close, and a phone call might be overheard at work or at home. It is not that they have nothing to consult about. There is no place where it can be said out loud. Contact design for obstetrics and gynecology has to start from that difficulty of speaking.
 
-## Introduction
+There is also care, such as continuing pill prescriptions, where visits fade precisely because things are stable. Nothing is wrong, so the visit is postponed, and the patient runs out before returning. This article looks at written contact through two scenes: the concern that cannot be voiced, and the continuation that quietly stops.
 
-The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.
+## Privacy is a matter of voice before it is a matter of storage
 
-## What is LHub?
+Talk of personal information tends to become talk of storage and management systems. But the first privacy wall a patient meets is much closer: having to say the content of a consultation out loud, at reception or on the phone. An entrance that accepts writing is, before it is a tool of efficiency, a place where the volume of a consultation can be lowered.
 
-Keep unverified features out of the premise. Decide the information, the responsible person, and the next step, and implement only the range confirmed in official documentation.
+Here is the finding. In this field, the choice of contact channel is itself the choice of whether a consultation can happen at all. A design with only the phone quietly drops, before any consultation begins, the patients who needed to ask quietly.
 
-| Feature | Benefit for OB/GYN |
-|---|---|
-The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.
-| Questionnaire flow | Pre‑appointment data is collected automatically.
-| Prescription & delivery | Integration with partner pharmacies for home delivery.
-| Automated payments | Credit card, PayPay, bank transfer, and other options.
-| Segmentation & step‑delivery | Messages tailored to the patient’s treatment stage.
+## A procedure for receiving contact in writing
 
-The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.
+1. In the first guidance, state that consultations can also be sent in writing on LINE, and when replies are given
+2. Send booking and questionnaires in a form patients can answer before arriving, reducing what must be confirmed aloud in the waiting room
+3. For patients on continuing prescriptions, send the next-visit guidance as the remaining supply runs low, with the options for how to attend
+4. Limit who replies, and set the criteria for passing clinical judgments to the doctor
+5. For symptoms that may be urgent, direct patients to a direct contact method separate from LINE
 
-## Legal framework
+Where online care is offered, clinical arrangements under the relevant guidelines are a prerequisite, and a contact system does not replace care itself. Do not base guidance on unconfirmed arrangements, such as integrations with other companies' services. LHub is a platform for handling booking, questionnaires, payment guidance and follow-up in one flow on a LINE Official Account, and the scope used should be confirmed in the contract and official guidance.
 
-The **Ministry of Health, Labour and Welfare (MHLW)** has issued guidelines for online medical practice. Key points include:
+## Support continuation in the quiet period before it runs out
 
-1. **Physician requirement** – The doctor must have performed an in‑person visit or hold a specific online‑diagnosis license.
-2. **Identity verification** – Patients must upload a government ID (e.g., My‑Number card).
-3. **Prescription handling** – Electronic prescriptions are permitted under the Pharmacy Act, provided the doctor’s signature and date are recorded.
-4. **Record retention** – Clinical records must be kept for six years.
+When pill continuation stops, there is no dramatic event. A busy week passes, the shrinking supply is noticed and postponed, and the patient runs out before arranging a visit. The time to support is not after it runs out but when it starts to run low. If the next-visit guidance arrives then, and the choice between online and in-person attendance can be understood at a glance, one reason for postponement disappears.
 
-These guidelines are updated annually and are available on the MHLW website.
+## FAQ
 
-## Implementation steps
+Q: Is it acceptable under medical rules to receive gynecology consultations on LINE?
+A: This article covers the contact procedure, such as booking, questionnaires and guidance. Whether a form of care is appropriate is for each clinic to judge under the relevant laws and guidelines. Where online care is offered, arrange the clinical setup under those guidelines first, and combine the contact system with it.
 
-1. **Create a LINE OA** – Set up a dedicated medical official account and add a QR code.
-2. **Connect LHub** – Configure booking, questionnaire, and payment templates.
-3. **Set up identity verification** – Use the built‑in flow to upload IDs.
-4. **Partner with pharmacies** – Connect APIs to automate prescription fulfillment.
-5. **Enable step‑delivery** – Design messages for pre‑consultation, post‑consultation, and medication reminders.
-6. **Test and launch** – Run a pilot with a small group of patients before full rollout.
+Q: How much does LHub cost?
+A: Under the published pricing, the initial fee is ¥200,000, the base fee ¥30,000 per month, operations support ¥65,000 per month, distribution-route analysis ¥5,000 per month, and the affiliate option ¥10,000 per month, all excluding tax. Confirm the combination for your scope before contracting (source: hdnjapan.com/pricing.html).
 
-## Patient benefits
-
-- **24/7 access** – Bookings and follow‑ups are available any time.
-- **Privacy protection** – End‑to‑end encryption and controlled access.
-- **Time savings** – No waiting rooms, quicker consultations.
-- **Continuous care** – Automated reminders keep patients on track with medication.
-- **Convenient payment** – One‑click checkout via LINE.
-
-## Staff benefits
-
-- **Reduced administrative load** – Automation of booking and questionnaire.
-- **Centralized records** – All data resides in a single, searchable dashboard.
-- **Faster prescription fulfillment** – Direct link to pharmacies.
-- **Consistent follow‑up** – Step‑delivery ensures no missed reminders.
-
-## Points to consider
-
-1. **Compliance** – Always reference the latest MHLW guidelines.
-2. **Security** – Use LHub’s access‑control and audit logs.
-3. **Patient education** – Provide simple instructions for LINE use.
-4. **Transparent pricing** – Clearly state fees for online services.
-
-## Conclusion
-
-Keep unverified features out of the premise. Decide the information, the responsible person, and the next step, and implement only the range confirmed in official documentation.
-
-## References
-
-- [MHLW Online Diagnosis Guidelines](https://www.mhlw.go.jp/stf/index_0024_00004.html)
-- [スマルナ LINE公式アカウント（オンラインピル処方）](https://nextinnovation-inc.co.jp/news/4ePFrdMig6AM7JqbG0S9j4)
-- [メデリピル LINE公式アカウント](https://page.line.me/159jlica)
-- [LINEユーザー数（2026年）](https://www.itmedia.co.jp/articles/2026-line-users.html)
+Whether there is a place that receives, in writing, what cannot be said out loud is not a difference in convenience. It is a difference in whether the consultation arrives at all.

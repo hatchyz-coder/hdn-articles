@@ -1,8 +1,8 @@
 ---
-title: "Streamlining Self‑Pay Beauty Clinics with LHub – Turning Patients into Assets via LINE"
-description: "Learn how LHub centralises booking, questionnaire, payment and follow‑up for beauty clinics, reducing staff burden and turning patients into long‑term assets."
+title: "The Night After Treatment Is When Anxiety Peaks: Receiving Aftercare Messages on LINE"
+description: "Beauty clinic patients grow anxious at home, after hours, looking in the mirror. How to receive aftercare contact on LINE with LHub, in the right order, plus confirmed pricing."
 publishedAt: 2026-12-21
-updatedAt: 2026-12-21
+updatedAt: 2027-01-01
 category: "Clinic Management"
 tags:
   - "beauty clinic"
@@ -24,74 +24,36 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Beauty clinics struggle with fragmented post‑treatment follow‑up and product sales. LHub consolidates booking, questionnaire, payment and follow‑up via LINE, automating workflows, boosting retention, and turning patients into assets.
+On the night of a treatment, someone stands at the bathroom mirror and finds the swelling looks bigger than it did at noon. They were told this could happen. But the face in the mirror speaks louder than the explanation did. The clinic is closed, and no call can be made until tomorrow. Anxiety grows outside clinic hours.
 
-# Streamlining Self‑Pay Beauty Clinics with LHub – Turning Patients into Assets via LINE
+Aftercare in beauty clinics is difficult because the peak of anxiety does not coincide with the time spent inside the clinic. It comes at home at night, before work the next morning, or on a weekend afternoon when a dose was missed. The hours when patients want to make contact and the hours when reception can answer the phone rarely match. This article takes that mismatch as its starting point.
 
-## Context
+## What was explained and what was retained are different things
 
-Many beauty clinics handle reservations, questionnaires, payments, and follow‑up in silos, often relying on phone calls and manual spreadsheets. This fragmentation leads to missed follow‑up opportunities, delayed payments, and lost product‑sales, ultimately hurting patient loyalty and revenue.
+Aftercare instructions are usually handed over in one block right after treatment, while the patient is still tense or numb. By the time they get home, the outline has blurred. The problem is not the patient's memory; it is the timing of the design. Do not finish the explanation in one delivery. Leave it in a form that can be re-read at night, cut into lengths someone can read standing at a sink.
 
-## What is LHub?
+Here is the finding. The main battlefield of aftercare is not the consulting room but the patient's own mirror at home. Aftercare should be scheduled around the hours after the patient gets home, before it is thickened inside the clinic.
 
-- **A cloud‑based platform** that connects a clinic’s LINE Official Account with reservation, questionnaire, payment, patient management, and messaging.
-- **Reservation & Questionnaire**: Auto‑send and collect via LINE; works 24/7.
-- **Payment Integration**: Supports credit card, PayPay, and Web bank‑transfer.
-- **Scenario Delivery**: Automate step‑by‑step follow‑ups—post‑treatment care, rebooking reminders, and product suggestions.
-- **Inventory via CSV**: Bulk upload of internal prescription items (e.g., supplements) and inventory tracking.
+## An order for receiving night-time contact
 
-> Source: LHub official page – https://hdnjapan.com/lhub.html
+1. On the day of treatment, send on LINE what may occur during recovery and which symptoms should prompt contact
+2. Place the entrance for anxious messages on the same screen, and state that replies come during the next clinic hours
+3. For symptoms that may be urgent, direct patients to a different channel such as a phone call, and do not let the two be confused
+4. In later messages, separate checking the course of recovery from confirming the next treatment or medication
+5. Decide in advance who replies and which messages are passed to the doctor
 
-## Benefits for Beauty Clinics
+LHub is a platform for handling booking, questionnaires, payment guidance and follow-up in one flow on a LINE Official Account. Confirm the scope you will use in your contract and official guidance, and do not build operations or patient guidance on unconfirmed features. The same applies to back-office topics: keep descriptions within what your clinic has actually confirmed.
 
-| Feature | Practical Impact |
-|---|---|
-| 24/7 reservation | Eliminates phone‑based booking, freeing staff time |
-| Automated payment | Real‑time status updates reduce follow‑up calls |
-| Step‑delivery | Keeps patients engaged and encourages re‑visits |
-| Coupon delivery | Increases product sales and re‑booking rates |
-| CSV inventory | Simplifies stock management, reduces stock‑outs |
-Do not build the workflow on an unverified capability: settle the required information, the owner, and the next action first, then fold in only what official documentation confirms.
+## Design on the assumption that calls will not connect
 
-## Implementation Steps (3‑Phase)
+Reaching patients about the next treatment or medication by phone is hard when they work during the day. The call log grows on the clinic side, and the patient is left with missed-call records. The value of a written message is not efficiency first; it is arriving inside the other person's living hours. If the message makes clear whether a reply is needed, the patient can answer briefly when time opens up.
 
-1. **Set up the foundation** – Link LINE Official Account, create a rich menu, and configure tags for patient status.
-2. **Automate workflows** – Trigger questionnaires on booking, auto‑send step‑delivery messages after treatment, and generate personalized coupons.
-3. **Monitor & iterate** – Use dashboards for bookings, payments, and re‑booking metrics; adjust scenarios and offers based on data.
+## FAQ
 
-## Integrating Online Telehealth
+Q: How much does LHub cost?
+A: Published fees are: initial fee ¥200,000; base fee ¥30,000 per month; operations support ¥65,000 per month; distribution-route analysis ¥5,000 per month; affiliate option ¥10,000 per month, all excluding tax. Confirm the combination for your scope before contracting (source: hdnjapan.com/pricing.html).
 
-- Follow the **MHLW “Guidelines for Appropriate Implementation of Online Telehealth”** – initial online consultation must be with a known physician and includes identity verification.
-- Use LHub to send pre‑consultation questionnaires and to manage prescription deliveries via partner pharmacies.
-- Ensure compliance with the *online telehealth* regulations outlined in the 2025 policy update.
+Q: Can anxious aftercare messages be answered automatically?
+A: Separate routine acknowledgements, such as reception confirmations and hours, from consultations about symptoms. Messages needing a judgment about symptoms should go through a flow where a person checks them; do not let an automatic reply make it look as if they were handled.
 
-> Source: MHLW PDF – https://www.mhlw.go.jp/content/001686034.pdf
-
-## Market Context
-
-A workflow built on guessed capabilities stalls in practice. Fix the information, the owner, and the next action first, and adopt only functions confirmed in official documentation.
-
-## Takeaway
-
-- **LHub unifies** the entire patient journey on LINE, cutting staff workload and improving patient engagement.
-- **Automated follow‑up** and personalized coupons turn one‑time visitors into repeat assets.
-The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.
-
-Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.
-
----
-
-### FAQs
-1. **What is the cost of LHub?**
-   - Starting at ¥30,000/month (tax‑excluded) with an initial setup fee of ¥200,000 (tax‑excluded). You can start with only the functions you need.
-2. **Can I use LHub if I don’t yet have a LINE Official Account?**
-   - Yes, you can create one and then integrate it with LHub.
-3. **What regulatory steps must I follow for online telehealth?**
-   - Adhere to the *Guidelines for Appropriate Implementation of Online Telehealth*; see MHLW PDF for details.
-
-## References
-
-- [LHub 公式ページ](https://hdnjapan.com/lhub.html)
-- [美容医療市場規模（Nikkei）](https://www.nikkei.com/prime/minutes/article/DGXZQOCD116I50R11C26A2000000)
-- [厚生労働省 オンライン診療指針（PDF）](https://www.mhlw.go.jp/content/001686034.pdf)
-- [美容医療Lab オンライン診療ガイド](https://biyou-clinic-lab.com/online-consultation-beauty-clinic-guide/)
+On the night someone worries in front of a mirror, whether there is an explanation to re-read and an entrance to write to matters. Trust in aesthetic medicine is built on the treatment table, and also on that night.
