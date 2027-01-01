@@ -1,8 +1,8 @@
 ---
-title: "Building Trust in Psychiatry and Psychotherapy: Leveraging LHub for Private Care and Online Treatment"
-description: "How LHub can unify booking, questionnaires, payments and follow‑ups, and support compliant online psychotherapy in mental health practices."
+title: "When Making a Phone Call Is the Hardest Step: LINE Contact for Mental Health Clinics"
+description: "For patients who cannot face a phone call, text-based booking can decide whether care starts at all. A practical guide to ordering LINE contact with LHub, plus confirmed pricing."
 publishedAt: 2026-12-28
-updatedAt: 2026-12-28
+updatedAt: 2027-01-01
 category: "Clinic Management"
 tags:
   - "mental-health"
@@ -22,85 +22,45 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Do not build the workflow on an unverified capability: settle the required information, the owner, and the next action first, then fold in only what official documentation confirms.
+At night, someone holds a phone, opens the clinic's number, and closes it again. They want an appointment. On that particular day, speaking to a stranger by voice is simply too much. From the front desk, this person never contacted the clinic. From their side, they tried, and could not.
 
-## Challenges in Mental Health Practice
+In psychiatry and psychosomatic medicine, appointments do not only fail because slots are full. The act of making contact collides with the symptoms themselves. This article looks at booking and follow-up from both sides: the patient who cannot call, and the small front-desk team answering phones and the counter at once.
 
-- **Patient uncertainty**: Long‑term treatments often raise doubts about medication and therapeutic progress.
-- **Staff shortages**: Separate systems for booking, questionnaire collection, payment and follow‑up can fragment workflows and lead to missed follow‑ups.
-- **Complex online‑therapy rollout**: Online psychotherapy must comply with the Ministry of Health’s 2026 *Online‑Care Guidelines* and *Guidelines for Appropriate Implementation of Internet‑Based Psychotherapy*.
+## Where the phone stops working
 
----
+First appointments are usually designed around a daytime phone call. Yet people often start considering care at night, after work, or in the early hours after a sleepless night, when reception is closed. By morning, what remains is not only the original worry but also self-blame for not calling yesterday. The distance to opening that number again grows.
 
-## LHub: One‑Stop Platform for LINE‑Based Engagement
+Follow-up has a similar pattern. A question about medication occurs on the train home, feels too small for a phone call, and is quietly downgraded by the patient. Small questions are carried to the next visit, or the visits themselves fade out.
 
-Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.
+Here is the finding. In mental health care, the contact channel is not just an administrative tool. It is part of the barrier to care itself. Lowering that step is not an extra kindness; it is one of the conditions that decides whether treatment begins.
 
-| Feature | What It Solves | How It Works |
-|---|---|---|
-| **Tags & Labels** | Visualise patient status (new, follow‑up, medication, crisis). | Real‑time updates visible to all staff. |
-| **Step‑Based Messaging** | Automate reminders for medication refill, therapy notes, and next appointments. | Customisable scenarios triggered by patient actions. |
-| **Reservation & Questionnaire** | Reduce manual data entry. | Patients receive a link to the booking calendar and pre‑visit questionnaire directly in LINE. |
-| **Payments & Billing** | Seamlessly handle self‑pay services and prescriptions. | Integrated payment gateway with credit and bank transfer options. |
-Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.
+## Ordering text-based contact
 
-(Reference: LHub official page)【1】
+When you open a channel that patients can use in writing, the order matters more than the number of features.
 
----
+1. Let first appointments be booked on LINE, and where a step still requires a phone call, say so on the same screen with the reception hours
+2. Send the questionnaire after booking, and note that patients may answer what they can before arriving
+3. Keep the day-before message short: what to bring, where to come, and how to report a delay
+4. After the visit, separate the next-booking confirmation from the place to send questions
+5. Decide who replies and during which hours, and never promise instant replies
 
-## Implementing Online Psychotherapy
+LHub is a platform for handling booking, questionnaires, payment guidance and follow-up in one flow on a LINE Official Account. Decide which parts your clinic will use based on your contract and the official guidance, and do not promise patients any feature you have not confirmed. In this field especially, that discipline is trust itself.
 
-1. **Assess Current Workflow** – Map every patient touch‑point.
-2. **Design Tags** – Create labels for symptom category, treatment phase, medication status, and crisis risk.
-3. **Build Scenarios** – 
-   - *Pre‑visit*: send questionnaire.
-   - *Post‑visit*: send therapy summary and next appointment.
-   - *Medication*: send refill reminder.
-4. **Integrate Video Link** – Configure Zoom or Teams link to be auto‑sent with the booking confirmation.
-5. **Monitor & Optimise** – Track booking rate, questionnaire completion, payment success, and revisit rate; tweak tags and scenarios accordingly.
+## Keep urgent contact out of the ordinary queue
 
----
+One separation is essential. Messages involving urgent risk must not land in the same box as ordinary booking messages. The automatic acknowledgement should point to separate emergency contacts, and state that LINE replies are given during stated hours. The easier an entrance is to use, the more cries for help will arrive through it. Putting those voices in the ordinary work queue endangers both patients and staff.
 
-## Aligning with Ministry Guidelines
-
-Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.
-- **Emergency Protocol** – In crisis situations, the platform can trigger an immediate transition to an in‑person visit.
-Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.
-
-(Reference: Ministry of Health Guidelines – 2026 Online‑Care Guidelines)【3】
-
----
-
-## Practical Outcomes (Illustrative)
-
-| Case | Steps | Result |
-|---|---|---|
-
----
-
-## Takeaway
-
-Start from what is confirmed, not from assumed features: define the needed information, owner, and next action, then verify product functions in official documentation before use.
-
----
+Wording matters too. A reply that only says "noted" leaves the sender alone with the wait. Add one line about what happens next: whether date options will be sent, or whether the doctor must confirm first. The contest is not reply speed. It is handing over a sense of what comes next.
 
 ## FAQ
 
-1. **Is LHub specifically for online therapy?**
-Leave unconfirmed capabilities out of the plan: settle the required information, who owns it, and the next action, and bring in only functions verified in official documentation.
-2. **Where is patient data stored?**
-   - In Japanese servers with encryption and strict access controls.
-3. **What is required to start online therapy?**
-   - A video‑call service (Zoom, Teams, etc.), a clear treatment plan, and adherence to the Ministry’s guidelines.
-4. **What are the costs?**
-   - Base fee ¥30,000/month (tax‑excluded) plus an initial setup fee of ¥200,000 (tax‑excluded). Contact us for details.
-5. **How long does it take to implement?**
-   - Core features can be live within a few days to a week; adding online‑therapy links takes a few more days.
+Q: How much does LHub cost?
+A: Published pricing is an initial fee of ¥200,000, a base fee of ¥30,000 per month, operations support at ¥65,000 per month, distribution-route analysis at ¥5,000 per month, and an affiliate option at ¥10,000 per month, all excluding tax. The combination depends on the scope you use, so confirm it before contracting (source: hdnjapan.com/pricing.html).
 
-## References
+Q: Is LHub only for online treatment?
+A: No. This article covers everyday booking, questionnaires, guidance and follow-up for in-person care as well. Online treatment, where offered, requires its own clinical arrangements under the relevant guidelines; a contact system is not a substitute for them.
 
-- [LHub 公式ページ（日本語）](https://hdnjapan.com/lhub.html)
-- [LHub Official Page (English)](https://hdnjapan.com/en/lhub.html)
-- [厚生労働省　オンライン診療指針（令和8年版）](https://www.mhlw.go.jp/content/11121000/001682665.pdf)
-- [LHub: Using LINE Reservations, Questionnaires, Payments, and Follow‑up](https://article.hdnjapan.com/en/articles/line-reservation-payment-dropoff/)
-- [Integrating LHub for Continuous Prescription and Online Care in Men’s Clinics](https://article.hdnjapan.com/en/articles/mens-clinic-continuous-prescription-lhub/)
+Q: Should clinics abolish the phone?
+A: No. Some patients prefer to talk. The goal is not to remove the phone, but to end the situation where the phone is the only door. A written entrance beside it, following the same order of guidance, is the point.
+
+On the night someone opens the number and closes it, whether a second entrance exists is the most concrete meaning digital tools have in this field.

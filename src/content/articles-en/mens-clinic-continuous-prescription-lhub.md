@@ -1,8 +1,8 @@
 ---
-title: "Integrating LHub for Continuous Prescription and Online Care in Men’s Clinics"
-description: "Learn how LHub automates questionnaires, payments, and follow‑ups for AGA and ED treatments, and how to integrate online care for higher retention."
+title: "Realising the Prescription Has Run Out: Keeping Men's Clinic Treatment Going with LINE"
+description: "Men's clinic treatment often stops not from dissatisfaction but from an empty medicine sheet and a hard-to-make phone call. A LINE procedure with LHub, and confirmed pricing."
 publishedAt: 2026-12-22
-updatedAt: 2026-12-22
+updatedAt: 2027-01-01
 category: "Clinic Management"
 tags:
   - "LHub"
@@ -23,59 +23,32 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.
+In the morning, someone opens the bathroom drawer and finds the medicine sheet empty. Yesterday's dose was the last. Work is starting, and there is neither time to call the clinic nor a private place at the office to make that call. "This weekend, then" stretches into two weeks, then three, and treatment stops not because it got worse, but because one small refill step was troublesome.
 
-## 1. The Challenge of Continuous Prescription in Men’s Clinics
+For AGA and ED treatment, continuing is itself a premise of the therapy. Yet the enemy of continuation is often not dissatisfaction with results but small frictions inside daily life. The clinic sees a patient who stopped without notice; the patient remembers meaning to go, many times. This article works backwards from the moment someone notices an empty sheet.
 
-- **Long‑term therapy**: AGA and ED treatments span several months.
-- **Risk of missed visits**: Separate reservation, questionnaire, and payment systems can lead to patient drop‑off.
-- **Staff burden**: Manual follow‑up is time‑consuming.
+## Two reasons visits stop: forgetting, and awkwardness
 
-These issues often reduce patient retention and clinic revenue.
+Men's clinics have a particular circumstance. Not a few patients resist saying the reason for their visit out loud on the phone. A call that is hard to make at work or within earshot of family is, by itself, a step in the path. Forgetting and awkwardness overlap, and the moment to restart slides endlessly backwards.
 
-## 2. Automating with LINE + LHub
+Here is the finding. Treatment does not stop because of weak will. It stops because of a gap between the moment patients notice and the means they can use at that moment. They notice at home in the morning; whether there is an entrance they can write to on the spot decides how quickly treatment resumes.
 
-### 2‑1. Core LHub Features
+## A message before it runs out, an entrance after it does
 
-- **Automatic questionnaire**: Sent from LINE during booking, results appear in the admin console【1】.
-- **Payment notifications**: Auto‑send payment links and track settlement status【1】.
-- **Tags & labels**: Classify patients (e.g., AGA, ED, follow‑up) for targeted messaging【1】.
-- **Step‑based messaging**: Automate reminders and follow‑ups aligned with treatment milestones【1】.
+1. Time the next-visit guidance on LINE to when the remaining supply runs low
+2. State separately whether the visit will be online or in person, and the deadline for arranging it
+3. For patients past that point, avoid blaming language and send only a short note on how to restart
+4. Offer both phone and written contact for consultations, and let the patient choose by content
+5. Decide who replies and when, and state that clinical judgments are made by the doctor
 
-### 2‑2. Coupon Strategy for Retention
+LHub is a platform for handling booking, questionnaires, payment guidance and follow-up in one flow on a LINE Official Account. Confirm the scope you will use in your contract and official guidance. Do not promise outcomes or continuation results in numbers, and do not present invented cases as if they were real voices. Keeping the offer to a clear procedure is what protects trust in the end.
 
-- **LINE coupons**: Offer discounts for re‑appointments.
-- **Auto‑issue**: Triggered by specific tags and step‑based messages【1】.
-- **Timing**: Send coupons at key points (e.g., after 1 month) to encourage re‑visit.
+## FAQ
 
-## 3. Implementing Online Care
+Q: Is LHub free?
+A: No. Published pricing is an initial fee of ¥200,000, a base fee of ¥30,000 per month, operations support at ¥65,000 per month, distribution-route analysis at ¥5,000 per month, and an affiliate option at ¥10,000 per month, all excluding tax. Confirm the combination for your scope before contracting (source: hdnjapan.com/pricing.html).
 
-1. **Check MHLW guidelines**: Online care must be combined with in‑person care and may require physician training【2】.
-2. **LHub for booking & questionnaire**: Simplifies the patient journey for virtual visits【3】.
-3. **Video link delivery**: External platforms (Zoom, etc.) can be linked from LHub.
-4. **Prescription follow‑up**: Use step‑based reminders for repeat prescriptions after virtual visits.
+Q: How long does an online consultation take?
+A: The length of the consultation itself depends on its content and on each clinic's practice, so no single figure applies. This article covers the contact procedure around the visit, such as guidance, questionnaires and payment information. Check each clinic's own guidance for the flow of each visit type.
 
-## 4. Quick Implementation Flow (2‑week pilot)
-
-| Step | Action | Benefit |
-|---|---|---|
-| 1 | Set up LHub (booking, questionnaire, payment) | 2‑week rollout |
-| 2 | Design tags (AGA/ED/Follow‑up) | Targeted communication |
-| 3 | Configure step‑based messages | Automated patient follow‑up |
-| 4 | Set up coupons | Boosts re‑visit rate |
-| 5 | Deploy online video link | Expands care options |
-
-## 5. Takeaway
-
-- Continuous prescription is a revenue core; automation reduces risk.
-- LHub + LINE streamlines the entire patient journey, from booking to follow‑up.
-- Coupons and step‑based messaging further enhance retention.
-Start from what is confirmed, not from assumed features: define the needed information, owner, and next action, then verify product functions in official documentation before use.
-
-**Start today—implement LHub to automate continuous prescription and online care, and grow both patient satisfaction and clinic revenue.**
-
-## References
-
-- [LHub 公式ページ](https://hdnjapan.com/lhub.html)
-- [LHub LP（導入支援）](https://hdnjapan.com/lhub-lp.html)
-- [厚生労働省 オンライン診療指針（令和８年版）](https://www.mhlw.go.jp/stf/index_0024_00004.html)
+Whether there is one message a patient can send on the morning the medicine runs out often matters more than any large mechanism for keeping treatment going.

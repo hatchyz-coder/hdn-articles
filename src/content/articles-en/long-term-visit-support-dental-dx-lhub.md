@@ -1,8 +1,8 @@
 ---
-title: "Dental DX for Long-Term Visits – Stabilizing Self‑Pay Care with LINE and LHub"
-description: "A practical guide to using LINE and LHub for managing patient data, appointment scheduling, and follow‑up in long‑term dental self‑pay care."
+title: "The Day a Patient Leaves Without Booking Is Where Long Treatment Breaks: Dental Visits on LINE"
+description: "Long dental treatment rarely stops for dramatic reasons; it stops when the next visit is left unbooked. A LINE procedure with LHub for keeping the thread, plus confirmed pricing."
 publishedAt: 2026-12-23
-updatedAt: 2026-12-23
+updatedAt: 2027-01-01
 category: "Clinic Operations"
 tags:
   - "Dental DX"
@@ -24,72 +24,36 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-Long‑term dental self‑pay care demands continuous patient engagement. LHub, a LINE‑based platform, streamlines appointment scheduling, pre‑appointment questionnaires, billing, and automated follow‑ups, reducing staff workload while ensuring data continuity for better clinical decisions.
+A patient finishes treatment, comes to reception, is told "please book by phone next time," agrees, and leaves. Nothing is wrong that day. The problem happens inside the following busy week. The call is never made, the mouth starts to feel normal again, and a treatment plan spanning months stops without anyone having stopped it.
 
-# Dental DX for Long‑Term Visits – Stabilizing Self‑Pay Care with LINE and LHub
+Implants and orthodontics mean self-pay dental care over months or longer. Alongside the quality of treatment, how a patient returns after a gap decides the outcome. This article starts from that reception scene and sets out how to handle the break with LINE and LHub.
 
-## 1. Introduction
+## Long treatment does not break for dramatic reasons
 
-Self‑pay dental procedures such as implants and orthodontics require patients to attend multiple appointments. Managing this longitudinal relationship—tracking appointments, questionnaires, treatment progress, and home‑care instructions—creates significant administrative burden. LHub, built around LINE’s official account, consolidates all of these processes into a single, easy‑to‑use platform.
+Asked why visits stopped, the answers are rarely only big events such as moving house or illness. The next visit was left unbooked. The booking call was postponed. The patient lost track of how many visits remained. Each reason is small, and none involves ill will. The enemy of long treatment is not a dramatic exit but an accumulation of ordinary postponements.
 
-## 2. Storing Data in LINE via LHub
+Here is the finding. Over a course of months, what keeps treatment going is less the patient's motivation than whether the next step is visible. A patient who can see how many visits remain and what the next one will do does not lose the place to return to, even after a gap.
 
-LHub lets clinics send pre‑appointment questionnaires through LINE and automatically capture responses. Treatment notes, prescription records, and billing data are likewise saved in the same system, with tag‑based visualisation. Clinics can instantly see each patient’s journey and make evidence‑based clinical decisions.
+## A procedure that avoids the break
 
-- **Operational benefit**: One‑stop data hub that eliminates paper or separate spreadsheets.
-- **Reference**: LHub product page.
+1. As a rule, book the next visit on the day; if that is impossible, hand over one single way to make the booking
+2. Leave the patient's place in the treatment plan, which visit this was and what the next one covers, in a form that can be re-read on LINE
+3. Decide in advance on which day patients who pass the planned interval receive a message checking their course
+4. Match questionnaires and instructions to the next visit instead of repeating the same long text every time
+5. Decide who replies, and which questions are passed to the dentist for a clinical judgment
 
-## 3. Natural Home‑Care Product Suggestions
+LHub is a platform for handling booking, questionnaires, payment guidance and follow-up in one flow on a LINE Official Account. Confirm the scope you will use in your contract and official guidance, and do not base patient guidance on unconfirmed features. On handling patient information as well, avoid asserting mechanisms without a source, and explain in line with the operations your clinic has confirmed.
 
-Post‑treatment, patients often need oral‑care products. LHub’s scenario‑driven messaging sends tailored product recommendations at the right time (e.g., 3 days after implant placement). Segmented delivery ensures that orthodontic patients receive different content from general‑practice patients.
+## A message to a patient after a gap should be short and specific
 
-- **Operational benefit**: Increased sales of in‑clinic products without being pushy.
-- **Reference**: LHub product page.
+Avoid generic campaign copy for patients you want to bring back. A message that touches that patient's own place in the plan, naming the next procedure and what needs checking after the gap, arrives as a continuation of care rather than advertising. The recipients and frequency should follow the treatment plan. Broadcasting to everyone is not fast; it is careless.
 
-## 4. Bulk CSV Management & Notification Badges
+## FAQ
 
-Do not build the workflow on an unverified capability: settle the required information, the owner, and the next action first, then fold in only what official documentation confirms.
+Q: How much does LHub cost?
+A: The published pricing lists an initial fee of ¥200,000, a base fee of ¥30,000 per month, operations support at ¥65,000 per month, distribution-route analysis at ¥5,000 per month, and an affiliate option at ¥10,000 per month, all excluding tax. Confirm the combination for your scope before contracting (source: hdnjapan.com/pricing.html).
 
-- **Operational benefit**: Standardised data handling and reduced missed follow‑ups.
-- **Reference**: LHub product page.
+Q: How much work is involved in preparing online consultations?
+A: There is no single answer; preparation varies with the form of care and the clinic's arrangements. This article covers the contact procedure around visits in progress, such as booking, questionnaires and guidance. Whether and how to offer online consultations should be considered separately under each clinic's own policy.
 
-## 5. Easy Online‑Consultation Setup
-
-A workflow built on guessed capabilities stalls in practice. Fix the information, the owner, and the next action first, and adopt only functions confirmed in official documentation.
-
-- **Operational benefit**: Quick rollout of virtual care.
-- **Reference**: LHub product page.
-
-## 6. Operational Model for Long‑Term Care
-
-| Step | Description |
-|------|-------------|
-| 1️⃣ Appointment | LINE calendar & rich‑menu for easy booking |
-| 2️⃣ Questionnaire | Pre‑appointment survey sent via LINE |
-| 3️⃣ Treatment | Clinician reviews data in LHub during visit |
-| 4️⃣ Follow‑up | Automated messages with care tips and next‑visit reminders |
-| 5️⃣ Payment | Credit‑card or online bank transfer for upfront fees |
-| 6️⃣ Analytics | Tag‑based dashboards to track repeat‑visit and no‑show rates |
-
-Automation and visibility in this flow reduce staff workload and enhance patient experience.
-
-## 7. Implementation Steps & Practical Tips
-
-| Step | Task | Tips |
-|------|------|-----|
-| 1. Assess current workflows | Identify gaps in reservation, questionnaire, and payment | List required LHub features |
-| 2. Tag design | Create tags for treatment type, phase, and payment status | Use consistent naming for reporting |
-| 3. Scenario setup | Define message cadence (e.g., 1 month before, 1 week before, day‑before) | Align with evidence‑based reminders |
-| 4. Payment setup | Enable credit‑card and web‑transfer options | Reduce on‑site billing time |
-| 5. Pilot | Run with a small patient group, monitor KPIs (no‑show, payment completion) | Adjust scripts via A/B testing |
-| 6. Full rollout | Expand to all patients, continuously optimise | Use dashboards to drive PDCA loop |
-
-## 8. Conclusion
-
-Start from what is confirmed, not from assumed features: define the needed information, owner, and next action, then verify product functions in official documentation before use.
-
-## References
-
-- [LHub公式ページ](https://hdnjapan.com/lhub.html)
-- [厚生労働省「歯科における医療DXについて」(PDF)](https://www.mhlw.go.jp/content/10808000/001748290.pdf)
-- [LINE国内月間利用者数1億突破プレスリリース](https://www.lycorp.co.jp/ja/news/release/020058/)
+Turning the day that ends with "please book by phone" into a day when the next visit is already set changes the picture of a months-long treatment considerably.

@@ -1,8 +1,8 @@
 ---
-title: "Using LHub to Grow Orthopedic Self‑Pay Clinics"
-description: "Discover how LHub integrates LINE with appointment, questionnaire, payment, and follow‑up for orthopedic self‑pay clinics, boosting patient retention and operational efficiency."
+title: "The Decision Happens at the Kitchen Table: Follow-Up After Orthopedic Self-Pay Consultations"
+description: "Orthopedic patients decide on costly self-pay care at home, with family, not in the clinic. How to place LINE follow-up for that moment, and aftercare visits, with LHub pricing."
 publishedAt: 2026-12-27
-updatedAt: 2026-12-27
+updatedAt: 2027-01-01
 category: "Healthcare DX & Operations"
 tags:
   - "orthopedics"
@@ -23,60 +23,37 @@ series: "lhub-use-cases"
 contentType: "practical-guide"
 ---
 
-In high‑value orthopedic self‑pay practices, patient education and follow‑up are critical. LHub centralizes LINE‑based appointments, questionnaires, payments, and automated messaging, reducing staff workload and enhancing retention. This article outlines practical setup steps and the expected benefits.
+A patient leaves the consultation holding an estimate. They nodded in the clinic, then count the digits again on the train, cannot raise it at dinner, and the paper ends up in a drawer instead of on the fridge. When no call comes, it does not always mean interest has died. The place where the decision happens has simply moved from the consulting room to the kitchen table.
 
-# Using LHub to Grow Orthopedic Self‑Pay Clinics
+Orthopedic self-pay care, such as injections and regenerative treatments, involves long explanations and large amounts. Not deciding on the spot is normal. Yet most guidance ends the moment the explanation in the clinic ends. This article uses two scenes: the days spent deciding at home, and rehabilitation visits that quietly stop.
 
-## Background
+## The decision is not made inside the clinic
 
-High‑value procedures such as regenerative medicine and specialized injections require thorough patient education and ongoing follow‑up. Traditional paper questionnaires and manual appointment management often lead to staff overload and patient attrition.
+At home, the questions change their order. In the clinic the patient asked about the treatment itself. At the table they ask how many days off work it means, whether it clashes with family plans, and what a payment plan would cost per month. If the material handed over speaks only in treatment language, it cannot answer the evening's questions.
 
-## What is LHub?
+Here is the finding. Patients stall not because they understood too little, but because the questions at home are different from the questions in the clinic. Follow-up contact exists not to repeat the treatment explanation, but to receive the life-side questions.
 
-LHub is a medical‑focused platform that uses a LINE official account as its core. It unifies
-- **Appointment & Questionnaire Flow**: Automated calendar invites and pre‑visit questionnaires
-- **Payment Gateway**: Credit card, PayPay, and bank transfer options
-- **Patient Management**: Tagging and labeling for easy status tracking
-- **Automated Messaging**: Step‑by‑step distribution of treatment plans and follow‑up
-- **Telehealth**: Integrated online consultation workflow
+## Placing contact during the deciding days
 
-See the official feature list on the LHub website.
+1. On the day of the consultation, do not push for a decision; send a summary of the explanation and the terms of the estimate
+2. A few days later, point to an entrance where life-side questions about work and visit intervals can be sent
+3. Split replies between questions needing medical judgment and questions about cost or scheduling that staff can answer
+4. If there is no reply, stop after a number of messages decided in advance; the harder you chase, the harder you are to consult
 
-## Practical Implementation Steps
+LHub is a platform for handling booking, questionnaires, payment guidance and follow-up in one flow on a LINE Official Account. Confirm the scope you will use in your contract and official guidance, and do not present unconfirmed features or integrations with other systems to patients as if they were available.
 
-1. **Tag & Rich‑Menu Design**
-   - Create tags for new/returning patients, payment status, and treatment progress.
-   - Use rich menus to show relevant options based on patient segment.
-2. **Build the Appointment‑Questionnaire Flow**
-   - Auto‑send a questionnaire when a booking is confirmed.
-   - Push reminders before the visit to reduce no‑shows.
-3. **Set Up Payments**
-   - Link self‑pay fees to a payment button; auto‑apply a tag once paid.
-   - Real‑time status updates appear in the dashboard.
-4. **Automate Follow‑Up**
-   - Schedule step‑based messages for post‑treatment check‑ins and re‑booking prompts.
-   - Offer related prescriptions or supplements via a rich‑menu.
-5. **Integrate Telehealth**
-   - Configure the telehealth module within LHub to handle video consultations.
-   - Leverage partner pharmacies for medication delivery without in‑clinic stocking.
+## Rehabilitation visits fade when the pain fades
 
-## Expected Outcomes
+After a procedure, patients who attended diligently while pain was strong begin postponing as they feel better, and then stop coming. For the patient it feels like recovery; in the treatment plan, the course that should have been checked goes unseen.
 
-- **Reduced Staff Workload**: Automation handles routine tasks, freeing clinicians for direct care.
-- **Higher Retention**: Continuous communication builds trust and encourages repeat visits.
-- **Patient Asset Creation**: Consolidated data enables personalized care and upsell opportunities.
-The design starts with information, ownership, and the next action — not with imagined features. Confirm what the product actually offers in official documentation, then build the procedure.
+What helps here is not promotional copy promising results, but a short message stating the purpose of the next visit: what change will be checked, and that problems with home exercises can be sent in advance. Decide in advance on which day a patient whose visits have lapsed receives a message, so the front desk does not improvise each time.
 
-## Conclusion
+## FAQ
 
-For orthopedic practices, the key to thriving self‑pay services lies in seamless information flow and patient engagement. LHub’s LINE‑based ecosystem turns patient interactions into a coordinated, efficient process, ultimately turning patients into long‑term assets.
+Q: How much does it cost to introduce LHub?
+A: The published fees are an initial fee of ¥200,000, a base fee of ¥30,000 per month, operations support at ¥65,000 per month, distribution-route analysis at ¥5,000 per month, and an affiliate option at ¥10,000 per month, all excluding tax. Confirm the combination for your scope before contracting (source: hdnjapan.com/pricing.html).
 
----
+Q: Will follow-up messages feel like sales pressure?
+A: That depends less on wording than on frequency and content. Keep messages to a place for questions and the scope you can answer, and set the maximum number of messages in advance.
 
-For a free consultation on how to implement LHub in your clinic, contact us today.
-
-## References
-
-- [LHub 公式ページ](https://hdnjapan.com/lhub.html)
-- [LHub 実務ポイント記事](https://article.hdnjapan.com/articles/line-reservation-payment-dropoff/)
-- [整形外科の自由診療改善事例（モンテカンポ）](https://montecampo.co.jp/12383.html/)
+The estimate going into a drawer is not itself a failure. If it never comes out again because there was nowhere to ask a question, that is a problem the system side can fix.
