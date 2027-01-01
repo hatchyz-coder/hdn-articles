@@ -22,9 +22,9 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-Count the required fields on an application form sometime: name, address, phone number, date of birth, occupation, household composition. How many of them does the service actually need in order to work? Data collected because it might be useful later becomes a management obligation the moment it is collected. So should everything collectable be collected? Article 5(1)(c) of the GDPR, the EU General Data Protection Regulation, states the data-minimization principle in one sentence: personal data shall be adequate, relevant, and limited to what is necessary in relation to the purposes for which they are processed. Read as a privacy virtue, the principle sounds polite. Read as a governance ledger, it has teeth.
+At the reception desk of a clinic, I was handed a first-visit form and my pen stopped. Address and phone number made sense, and I had already shown my insurance card. But "employer" and "household composition" were marked as required fields too, and nothing on the paper said why a visit for a cold needed my employer's name. There was a queue behind me, so instead of asking, I filled them in, like most people do. On the way home, it was those fields that stayed with me — because their purpose had been written nowhere.
 
-Picture someone on a small phone screen, paused at a required field asking about household composition. Nothing on the screen says what the answer will be used for. The effort of typing takes a moment; the obligation to manage what was collected starts that same day. Every additional field adds one more thing to explain, to protect, and eventually to delete.
+The same scene repeats in membership sign-ups and app registrations. For the person handing the data over, it takes a moment. For the side collecting it, the obligation to manage it starts that same day. Every additional field adds one more thing to explain, to protect, and eventually to delete. Data collected because it might be useful later becomes a management obligation the moment it is collected. So should everything collectable be collected? Article 5(1)(c) of the GDPR, the EU General Data Protection Regulation, states the data-minimization principle in one sentence: personal data shall be adequate, relevant, and limited to what is necessary in relation to the purposes for which they are processed. Read as a privacy virtue, the principle sounds polite. Read as a governance ledger, it has teeth.
 
 ## "Just in Case" Is Not the Name of a Purpose
 
@@ -48,7 +48,7 @@ Required form fields, analytics tools collecting at their factory settings, logs
 
 Data minimization is not only about volume. The OECD Data Quality Principle states that personal data should be relevant to the purposes for which they are to be used and, to the extent necessary for those purposes, accurate, complete, and kept up to date. Data nobody uses does not get updated. It ages in place, turns into analytical noise, and eventually supplies both correction work and material for wrong decisions. Collecting less is a governance practice for data quality as much as for privacy.
 
-The NIST Privacy Framework, version 1.0 released in 2020, describes this as organizational work across five functions. Identify-P develops the understanding needed to manage privacy risk, including inventory and mapping of data processing. Govern-P builds the governance structure for risk-management priorities. Control-P enables organizations and individuals to manage data with sufficient granularity, including data management such as retention and disposal and disassociated processing such as de-identification. Communicate-P supports a reliable understanding and dialogue about how data are processed and the associated privacy risks. Protect-P implements safeguards. Data that has not been inventoried cannot be minimized or deleted. The starting point of data minimization is not the courage to refuse collection. It is the ability to say what you hold. Data that cannot be accounted for has lost its justification on privacy grounds and on quality grounds alike.
+The NIST Privacy Framework, version 1.0 released in 2020, is most useful here not as a catalogue of functions but as a single yardstick: can an organization actually inventory what it holds? Data that has not been inventoried cannot be minimized or deleted. The starting point of data minimization is not the courage to refuse collection. It is the ability to say what you hold. Data that cannot be accounted for has lost its justification on privacy grounds and on quality grounds alike.
 
 ## Three Questions Decide Whether to Collect
 
@@ -56,11 +56,13 @@ In practice, data minimization comes down to three questions per field. Is this 
 
 Periodic review closes the loop. Data whose purpose has ended, and data that has gone stale, become deletion candidates under storage limitation and accountability. The one-line test applies throughout: purpose, retention period, access, deletion conditions. A field that cannot pass it should either stop being collected or have its purpose decided properly. Should everything collectable be collected? What should be collected in full is the explanation for each field. Collection without that explanation is just pre-purchasing governance burden at tomorrow's prices.
 
+The same yardstick works for the person handing data over. A field marked required whose use is explained nowhere is a field where the collecting side has not drawn its line. Those few seconds when a pen or a finger pauses at a reception desk or a screen are not just a feeling; they are a signal that the explanation of purpose is missing. Collectors should be able to state the reason for each field in one line. The rest of us can learn to notice the fields where that line is nowhere to be found. The line only works when it is drawn on both sides.
+
 ## Decide How It Will Be Deleted Before Collecting It
 
 Data are an asset and, at the same time, a continuing management obligation. More data can expand what analysis is possible, and it expands in equal measure the duties to explain, protect, and delete. Data minimization puts both sides on the same drawing: name the purpose, limit collection to what is necessary, set defaults to collect only that, and decide the deletion path before the first record arrives. Protecting privacy and lightening governance are not in conflict. Data that is not held cannot leak, cannot go stale, and never needs explaining. Only data never collected is exempt from future accountability from the very start.
 
-Just because data can be collected does not mean it should be. The organizations that compete on data will be the ones that can draw the line field by field, competing not on the volume of what they hold but on the discipline of what they use.
+Just because data can be collected does not mean it should be. The organizations that compete on data will be the ones that can draw the line field by field, competing not on the volume of what they hold but on the discipline of what they use. The next time a form is handed across a reception desk, a pen that does not stop at the employer field will be evidence that the purpose arrived first. If it stops, the line has not been drawn yet.
 
 ## Sources: GDPR Articles 5 and 25 and the NIST and OECD Privacy Principles
 
@@ -68,7 +70,7 @@ The discussion of data minimization, privacy, and data governance above is based
 
 - EU General Data Protection Regulation, Regulation (EU) 2016/679 (Articles 5 and 25)
   https://eur-lex.europa.eu/eli/reg/2016/679/oj
-- NIST Privacy Framework, version 1.0 (Identify-P, Govern-P, Control-P, Communicate-P, Protect-P)
+- NIST Privacy Framework, version 1.0
   https://www.nist.gov/privacy-framework
 - OECD Privacy and Data Protection (Collection Limitation, Data Quality, and Purpose Specification Principles)
   https://www.oecd.org/en/topics/sub-issues/privacy-and-data-protection.html
