@@ -1,7 +1,7 @@
 ---
 title: "When the Manager Disappears, Does Management Become Lighter?"
 socialTitle: "The hidden burden of algorithmic management"
-description: "When the manager disappears, does management get lighter? OECD survey evidence and EU platform-work rules show where the weight moves, and when people can override it."
+description: "Delivery routes, warehouse pace and shifts are now set by software. The manager vanished, but management did not. What disappeared was the reason, and anyone to complain to."
 publishedAt: 2026-10-26
 category: "World Frictions"
 tags:
@@ -22,51 +22,71 @@ series: "world-frictions"
 contentType: "opinion"
 ---
 
-The short answer is no: when the manager disappears, management does not become lighter. The work of management does not vanish; it moves into software, and as the basis for instructions and evaluations becomes harder to see, the weight of explanation and exception handling collects elsewhere. Managers themselves report faster decisions and more information, while unclear accountability for wrong decisions is their most reported concern. This piece uses an OECD employer survey and the EU Platform Work Directive to examine where the weight of management moves under algorithmic management.
+Just after six in the morning, a delivery driver's phone shows the day's route and stop count. Fourteen more stops than yesterday. No end in sight, he thinks, and as he goes to close the screen he notices last week's rating: down 0.3. Nothing anywhere says what went wrong. The delay on the rainy day? The way he photographed a parcel left at a door? A recipient in a bad mood? All he can do is guess, pick a suspect, and be careful about that one thing from today onward.
 
-Imagine a worker checking a phone before leaving home and finding that the day's shift changed overnight. No reason is shown, and there is no one to ask. The supervisor, when asked, can only answer that the system decided it — the supervisor was never told the grounds either. The manager is standing right there, but the reason for the management decision is absent. That absence is the everyday face of invisible management.
+There is no one to complain to, either. Ask the supervisor and the answer is honest: "I don't know what's inside it either." The supervisor is not lying. He really does not know — because what assigned the work, measured the pace, and awarded the score was software.
 
-## An invisible manager is not an abolished manager — instruct, monitor, evaluate
+The same thing happens to people who work shifts. At nine in the evening, a notification moves tomorrow's shift two hours later. Who picks up the child? Who cooks dinner? The family's plans are rebuilt on the spot. What moved the shift was not a person but demand-forecasting software, and once again there is nobody to object to. These changes do not stay inside the workplace. They land on the kitchen calendar.
 
-The OECD defines algorithmic management as the use of software, which may include artificial intelligence, to fully or partially automate tasks traditionally carried out by human managers. Its survey examines tools in three categories: instructing workers, monitoring workers, and evaluating workers. Instruction covers allocating schedules and work activities, assigning clients, and providing task instructions. Monitoring covers completion of work, work time and speed, the content or tone of conversations, location tracking, and worker fatigue or health. Evaluation covers setting targets, rewarding good performance, sanctioning poor performance, and maintaining performance leaderboards.
+## Algorithmic management, in plain words
 
-One OECD observation matters here: algorithmic management tools are not necessarily AI-powered. The manager can become invisible without any AI arriving. Assignments are decided behind a screen, speed is measured, rankings are displayed. That management has not become lighter because a person stepped away; it remains, running continuously. A human manager goes home at the end of the day. Algorithmic management does not clock out. What has become invisible is not management itself, but the process by which its decisions are reached.
+The name sounds grand; the content is simple. A human boss used to do three jobs: handing out the work, watching how it was done, and judging how well it went. Algorithmic management is software doing those three jobs instead. That is all it is.
 
-## The lighter side in the OECD survey — better and faster decisions
+The delivery route and its stop count. The warehouse terminal flashing "next, three units from that shelf." The call-centre shift assembled automatically. The delivery app where declining an order quietly changes tomorrow's offers. Different faces of the same mechanism. And it matters that this is not necessarily a story about AI. Management has been automating itself since the time card and the piece-rate table. AI only made it faster, finer-grained, and awake around the clock. A human boss goes home in the evening. This one does not.
 
-Fairly stated, algorithmic management does lighten parts of a manager's load. The OECD survey covered over 6,000 mid-level managers in six countries: France, Germany, Italy, Japan, Spain, and the United States. The share of firms that had adopted at least one tool to instruct, monitor, or evaluate workers was 90% in the United States, an average of 79% in the European countries surveyed, and 40% in Japan. Among managers using the tools, 60% perceived an improvement in the quality of their decision-making, driven by more information available for decisions, faster decision-making, and greater autonomy in making decisions.
+## What happens to the managed — work turns into a guessing game
 
-The content of managerial work is changing as well. Managers report increased importance of analytical and digital skills, and also of social skills such as active listening, conflict resolution, empathy, and communication. Algorithmic management, in other words, does not simply subtract tasks from the manager's job; it rearranges them. More information, faster decisions, wider autonomy — so far, management does look lighter. The question is what has become heavier on the other side of that lightness.
+An evaluation whose criteria stay hidden does not make people better at the job. It makes them better at guessing.
 
-## The heavier side in the same survey — accountability is the top concern
+If nobody knows how the score is computed, the worker's only option is to reverse-engineer it. The driver stops optimising for "not being late" and starts optimising for "driving that does not lower the score." The warehouse worker matches the pace the numbers can see, and trims the safety checks and breaks the numbers cannot. If call length is what counts in a call centre, complicated callers become people you want to hang up on sooner. Nobody is slacking. The work itself quietly reshapes itself around an invisible ruler.
 
-In the same OECD survey, nearly two-thirds of managers who use algorithmic management tools reported at least one concern about their use. The most reported issue was unclear accountability in the case of a wrong decision, raised by 28% of managers, followed by inability to follow the logic of algorithmic decisions or recommendations at 27%, and inadequate protection of workers' physical and mental health, also at 27%. The very managers who benefit from the tools name the accountability gap as their leading worry. The survey holds a further discovery. The people doing the managing are themselves troubled by decisions whose reasons they cannot see. Invisible management leaves behind not only workers, but managers as well.
+Some people start holding off on bathroom breaks, because a break stops their numbers. Automatic recording of overtime should make life easier, yet some hide the extra hours instead, afraid of looking slow. Visibility, used badly, adds strain on the life side of the job.
 
-That is the central irony of algorithmic management. When a human manager decides, there is someone to ask for the reason. When software produces the assignment or the evaluation, the reason is dispersed across specifications and data. "The system decided" is grammatically an explanation, but as an address for responsibility it is blank. When the manager becomes invisible, management does not get lighter; the person to whom an objection can be addressed becomes invisible, and the burden lands on the worker. When the basis for an evaluation or instruction is no longer visible, on what grounds is the workplace supposed to object? Automating first and answering that question later moves the weight of management to the place least able to push back.
+An unexplained rating does not clock out when you do. People catch themselves opening the app at home in the evening, checking the score again. Anxiety about something you cannot identify lasts longer precisely because there is nothing to fix.
 
-## Exceptions collect at the last human outpost — three burdens, counted separately
+Worse, the pushback stops travelling upward. With a human boss you could say "that assignment makes no sense," and the discomfort became material for improvement. You cannot talk back to a score. Discontent never reaches the design, so it surfaces as quitting, silence, or gaming the metric. From the managing side the workplace looks calm. It is not calm; the voices have been switched off.
 
-The weight of algorithmic management should be counted separately for managers, workers, and system operators. Managers inherit the job of explaining decisions they did not personally make: a dashboard may show more numbers without giving them more material to explain why a particular assignment happened. Workers carry a double burden — adapting to criteria they cannot see, and contesting evaluations whose grounds they cannot inspect. Operators retain audits, data-quality maintenance, and manual correction when the standard path fails. What automation removes is routine processing. Exception handling gathers at the last human outpost.
+## What happens to the managers — complaints desk for decisions they never made
 
-The OECD figures support that caution. Tools used to sanction poor performance were adopted by 14% of firms across all countries surveyed, compared with 23% for tools that reward good performance. Monitoring that draws on personal data such as health information, and evaluation that can affect access to work or pay, also showed lower adoption. The more consequential the management, the more cautious firms become — which suggests, in reverse, that consequential management is exactly what should not be automated without a designed path for explanation and exceptions. Exceptions are called unforeseen, but an unforeseen event that happens every day is a specification. And if it is a specification, designing who receives it is part of management's job.
+So did the managers get off lightly? In an OECD survey of more than 6,000 middle managers across six countries, 60% of managers using these tools said the quality of their decision-making had improved. More information, faster decisions, less time spent tallying and allocating. That part is real.
 
-## The conditions the EU Platform Work Directive sets — people who can override
+Yet in the same survey, about two-thirds of those managers reported at least one concern, and the most common was not knowing who is responsible when a decision turns out wrong (28%). Being unable to follow the logic of the decisions came next (27%), alongside inadequate protection of workers' health (27%).
 
-The EU Platform Work Directive (Directive (EU) 2024/2831) puts concrete conditions on this problem. Its scope is platform work, so it is not law for every workplace, but its way of setting conditions on algorithmic management is instructive. Member States must transpose it into national law by 2 December 2026.
+In other words, front-line managers have been reassigned as the complaints desk for decisions they never made. A subordinate asks "why is this my shift?" and the manager has nothing to answer with. Apologise, or hide behind "the system says so" — those are the only two moves. The most interesting finding in the survey is that the managers who benefit from the tools are the ones most worried about where responsibility sits.
 
-Article 9 requires platforms to inform workers and their representatives about automated monitoring and decision-making systems. Article 10 requires human oversight: evaluating the impact of automated decisions at least every two years with worker representatives involved, ensuring staff with the competence and authority to override automated decisions, and requiring that decisions to restrict, suspend, or terminate an account or contractual relationship be taken by a human being. Article 11 provides a right to an explanation of decisions taken or supported by automated systems, and a route to human review. Article 7 restricts certain processing of personal data, including data on a worker's emotional or psychological state.
+## What disappeared was not management — it was the reason, and the address
 
-Read together, these conditions say that what lightens management is not the range of automation but the range of human override. The basis is visible, an explanation can be obtained, and a person can reverse the outcome. The problem was never that the manager became invisible; it is that the person with authority to override became invisible too. You cannot complain to a manager with no name tag, but if the name of someone who can override is on record, management becomes countable as human work again.
+Put together, what actually vanished under invisible management is not management itself. It is two things: the reason a decision came out the way it did, and an address where you can say "that's wrong."
 
-## Management gets lighter when it becomes answerable, not when it becomes invisible
+Those two parts were what made management management. With a reason, the next attempt can be better. With an address, mistakes can travel back and get fixed. Strip both away and the only relationships left are obey or leave. A driver reduced to imagining why his score fell has, in effect, been denied the chance to learn from it. When an organisation looks as if its management has become lighter, what has usually happened is that these two parts fell off.
 
-So, when the manager disappears, does management become lighter? The OECD survey shows improved decision quality and speed living in the same workplaces as concern about accountability. The EU Directive shows that automated management becomes acceptable from the worker's side only when transparency, human oversight, explanation, and review are built in. Management becomes lighter not when its decision process disappears from view, but when its basis is visible, its exceptions have an exit, and a person can override it.
+## A design checklist for the side that installs it
 
-The practical first step is small. Take one evaluation or instruction process and write down, on paper, its input information, its decision output, and the human contact for exceptions. Whatever cannot be written down is precisely the management that algorithmic management has made invisible. An organisation where the manager cannot be seen is not an organisation where management is light. It is one where the address for complaints has been deleted. The weight of management does not vanish when it becomes invisible; it moves to the people who cannot ask for its reasons. Management with an address is management whose weight can be shared.
+So what should the installing side settle in advance? Nothing exotic. The dividing line is whether it can be written down on paper before the automation starts.
 
-## Sources: the OECD algorithmic management survey and the EU Platform Work Directive
+First, publish how the points are given, in a form the person being scored can see. The full logic does not need exposing; a list of what counts toward the evaluation and what does not already shrinks the guessing game considerably. Second, when a score moves, send the reason with it. A bare "your score went down" notification is a machine for manufacturing anxiety. One stated reason gives the worker somewhere to improve.
 
-The account above of algorithmic management is based on the following sources. Adoption rates and managers' concerns are reported values from the OECD survey; the conditions on human oversight, explanation, and review follow the EU Platform Work Directive.
+Third, fix a route for objections, with a deadline: whom to tell, who answers, and within how many days. An objection with no address grows into either grumbling or a resignation letter. Fourth, keep a human override. A front-line manager should be able to say "today, we change this assignment," with a reason attached, and that override should be recorded. The record of overrides is the most honest improvement request an algorithm ever receives. Finally, keep the logs: when a decision was made, from which data, and how — in a form that can be replayed later. A decision that cannot be replayed when something goes wrong can be neither verified nor apologised for.
+
+None of this is idealism. The EU's platform work directive (Directive (EU) 2024/2831) already requires information about the systems in use, human oversight, a right to an explanation, and review by a person, with member states transposing it into national law by December 2026. Its scope is platform work, but it reads well as the answer sheet from the side that deployed all this first and at scale. Bolting these parts on after a regulator knocks costs more than designing them in.
+
+## What helps if you are the one being managed
+
+There are things worth knowing on the receiving side, too. Asking what your evaluation is based on is a legitimate question, not a complaint. "Please tell me the evaluation criteria" is a request for confirmation — and a workplace that cannot answer it is the odd one out.
+
+When a decision feels wrong, keep a record rather than a feeling: the date and time, the number you were shown, a photo of the screen. If a review ever happens, records carry more weight than the size of anyone's anger.
+
+And if your schedule keeps changing at the last minute, "how many days in advance will changes be announced?" is a fair question too. School pickups and family dinners do not exist to be rearranged around a workplace's convenience. Asking for the conditions that let you protect your own plans is not selfishness; it is a legitimate request from the life side of the job. And when you catch your own work bending around a metric, remember that is a design problem, not a verdict on your ability. There is no need to blame yourself for an invisible ruler.
+
+## Management gets lighter only while the address survives
+
+Back to the title's question. When the manager disappears, does management become lighter? The answer depends on whether the address survives. If the reason is visible, if there is someone who will hear "that's wrong," and if a person can override the outcome, automation genuinely lightens management. If not, management has not become lighter at all. It has merely lost the place where complaints used to go.
+
+Perhaps the boss does not have to be human. But the someone you can ask "why" — that part must not be deleted.
+
+## Sources: the OECD survey and the EU Platform Work Directive
+
+The survey figures and the account of the directive above are based on the following sources.
 
 - OECD: Algorithmic management in the workplace
   https://www.oecd.org/en/publications/algorithmic-management-in-the-workplace_287c13c4-en.html
