@@ -25,7 +25,7 @@ contentType: "practical-guide"
 
 ## Where does a booking go when the payment screen closes?
 
-Picture a patient on the evening train, phone in hand, inside your clinic's LINE account. She picks a date and time from the reservation calendar and answers every questionnaire item. Then the payment screen asks for her card details just as her station arrives, and she closes the phone. In her mind the booking is nearly done and she will finish it later. On the clinic's side, she is simply a reservation that never completed. Unless staff can see who stopped, and at which step, there is no one to follow up with.
+On the evening train home, a patient opens your clinic's LINE account. She picks a date and time from the reservation calendar and answers every questionnaire item. Then the payment screen asks for her card details just as her station arrives, and she closes the phone. In her mind the booking is nearly done and she will finish it later. On the clinic's side, she is simply a reservation that never completed. Unless staff can see who stopped, and at which step, there is no one to follow up with.
 
 Here is the discovery worth naming. Dropping out of a reservation or payment flow does not always mean the patient lost interest. Often, ordinary life simply interrupted a long procedure. The loss happens afterwards, when the clinic treats someone who stopped halfway exactly like someone who never started. Connecting reservations, questionnaires, and payments on LINE with LHub turns that invisible halfway point into something the team can actually act on.
 

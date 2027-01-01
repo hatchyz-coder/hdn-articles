@@ -1,6 +1,6 @@
 ---
 title: "Transforming Eyelash Salon Operations with LHub – One-Stop Booking, Retention, and Sales on LINE"
-description: "Discover how LHub streamlines booking, client management, and product sales for eyelash salons on LINE, cutting admin time and boosting repeat visits and sales."
+description: "How an eyelash salon can bring booking, revisit reminders, and care-product sales onto LINE, starting from the treatment room, where nobody has a free hand to answer the phone."
 publishedAt: 2026-12-17
 updatedAt: 2026-12-31
 category: "clinic"
