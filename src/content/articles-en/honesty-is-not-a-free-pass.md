@@ -11,7 +11,7 @@ tags:
   - "コミュニケーション"
   - "フィードバック"
 author: "羽田野 剛士"
-draft: true
+draft: false
 featured: false
 sourceUrl: "https://www.radicalcandor.com/blog/acting-like-jerk"
 cta: editorial
