@@ -1,7 +1,8 @@
 ---
-title: "Advertising and Display Compliance for Clinics: How to Use Consumer Affairs Guidance"
-description: "A practical guide to reviewing clinic advertising using consumer-protection principles alongside Japan’s separate medical-advertising rules."
+title: "The Director's Finger Hovers Over the Post Button — Clinic Advertising Review Starts With Choosing the Right Reference"
+description: "From the moment a director reviews a social post: using medical advertising rules as the main reference and consumer guidance as support."
 publishedAt: 2026-07-17
+updatedAt: 2027-01-01
 category: "Advertising Compliance"
 tags:
   - "Medical Advertising"
@@ -21,26 +22,45 @@ series: "clinic-regulation"
 contentType: "regulation"
 ---
 
-Japan's Consumer Affairs Agency publishes guidance on labeling, representations, and consumer-facing information. Those materials are useful for checking general principles such as clarity and avoidance of misleading claims.
+## “Is it actually fine to post this?”
 
-Medical advertising is also subject to separate rules under healthcare law, so Consumer Affairs guidance should be treated as a supplemental reference rather than a substitute for medical-advertising requirements.
+Late in the day, the director reviews a social media draft the staff prepared. The photo is clean, the text is short. Yet the finger hovers over the post button. Does this read as promising an effect? The fee appears nowhere — is that acceptable? That hesitation is not a failure of the director's instincts. It is what happens when the clinic has never decided where the reference material lives.
 
-## Check whether claims can be substantiated
+The earlier version of this article was built on the Consumer Affairs Agency's guideline index. Frankly, that was a weak choice of backbone. The agency's guidelines centre on food labelling, functional claims, and display in general, while the core rules for clinic advertising sit in the medical advertising guidelines under the Medical Care Act. Consumer-affairs material is useful as support — for the general principle that displays must not mislead — but it is not the main axis. This version swaps that order. It also stays within what could be confirmed from primary sources on the details of the medical advertising guidelines, and takes the review process itself as its subject. Judge individual expressions against the latest guideline text and expert confirmation.
 
-Statements about outcomes, superiority, pricing, or patient benefits should be supported by appropriate evidence and presented with the conditions needed to avoid misunderstanding.
+## The finding: advertising trouble comes from a missing reference, not missing talent
 
-## Make prices and conditions clear
+Return to the scene. The director hesitates not because the writing is poor, but because the clinic has never decided where to look for the basis of an expression. Turned around, a working review system needs only three decisions: which material is the main reference, who gives the final check, and where corrections are recorded. Before any copywriting technique, it is these three.
 
-Clinics offering private services should make it easy for patients to understand the price, what is included, and whether additional costs may arise.
+## Build the review along the timeline of one post
 
-## Use photos and testimonials carefully
+### When the draft arrives
 
-Before-and-after images and patient testimonials can create a strong impression of expected results. Consent, privacy, individual variation, and the applicable medical-advertising rules all need to be considered.
+- For expressions suggesting effects or improvement, check whether objective grounds and conditions — who it applies to, the scope, individual differences — can accompany them. If they cannot, soften the expression or remove it.
+- Look for absolute wording such as “cheapest” or “complete cure,” and for comparative claims of superiority over other clinics.
+- For before-and-after photos or patient testimonials, confirm that individual variation comes through, and that consent and privacy checks are done.
 
-## Review every channel
+### Fees and conditions
 
-Website pages, social posts, printed materials, in-clinic displays, and staff explanations should not contradict one another.
+- Check that fees, whether insurance applies, and possible additional costs are shown in a way the reader cannot misunderstand. In self-pay care especially, the point of review is whether fees, treatment content, and risks or side effects sit alongside the advertising itself. A layout that enlarges attractive results and exiles the conditions to another page misleads the reader's judgement.
 
-## Practical takeaway
+### One step before publishing
 
-A useful compliance review asks two questions: is the statement legally permitted, and could an ordinary patient reasonably misunderstand it? Both perspectives matter.
+- Check whether the same expression appears in other media — brochures, in-clinic displays. Fixing the website while the waiting-room display keeps the old wording is a common leftover.
+- Record what was changed and why. Next time the same hesitation appears, the record becomes the clinic's precedent.
+
+### Standing arrangements
+
+- Decide post templates and the approval flow, and name the person responsible for the final check.
+- Review periodically and keep an update history. A review that survives staff changes is, in the end, the best prevention.
+
+## Make the priority of sources something anyone can say
+
+Back to order, one last time. When a clinic expression is in doubt, check the medical advertising rules and guidelines first. Use consumer-affairs display material as support, for the general principle of not misleading. When everyone in the clinic can say that sentence, the hovering over the post button gets shorter. Hesitation itself is not the problem. Having no decided reference to open when you hesitate is.
+
+## Sources
+
+- Consumer Affairs Agency, guideline index: https://www.caa.go.jp/business/guidelines/
+- For medical advertising, also check the latest published materials, including the medical advertising guidelines under the Medical Care Act.
+
+This article is material for deciding, once, how your clinic reviews posts and in what order it consults its references. For the suitability of individual expressions, follow the latest guideline text and, where needed, expert confirmation.
