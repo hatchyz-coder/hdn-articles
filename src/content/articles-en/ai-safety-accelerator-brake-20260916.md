@@ -1,8 +1,9 @@
 ---
-title: "AI Should Slow Down. But Nobody Wants to Be the Only One Who Does"
-socialTitle: "AI may be dangerous. That is exactly why nobody wants to ease off the accelerator"
-description: "AI leaders are debating safety and slower capability growth while competitive pressure keeps development moving. We examine the contradiction behind the race."
+title: "On Deadline Night, I Skipped a Check and Pressed Send"
+socialTitle: "An AI brake means deciding where to stop, not quitting"
+description: "Skipping a check on an AI draft at deadline brings the AI safety race to your own desk: a brake is deciding in advance where you always stop."
 publishedAt: 2026-09-16
+updatedAt: 2027-01-01
 category: "World Frictions"
 tags:
   - "AI"
@@ -23,111 +24,45 @@ series: "world-frictions"
 contentType: "news-analysis"
 ---
 
-Something increasingly strange is happening around AI.
+On a deadline night, the AI had already finished the draft on screen. Checking the numbers behind it remained. He looked at the clock, looked at the next morning's schedule, and his hand paused. Checking everything would be safer. But while he checked, competitors would publish and clients would be answered by someone else. Anyone who has skipped one step of checking and pressed send is not found only inside AI companies.
 
-The people warning that development may be moving too fast are not outsiders who barely understand the technology. They include people building frontier AI systems themselves.
+I use AI in my own work: writing articles, researching, building systems. Once you have felt work that took hours yesterday finish in minutes, your foot does not leave the accelerator easily. "This might be risky" and "I cannot stop" share the same desk.
 
-And yet the race is not stopping. If anything, it is accelerating.
+## The same thing happens in large companies' meeting rooms
 
-We are discussing the need for brakes while everyone keeps a foot on the accelerator.
+On September 16, 2026, Reuters reported that Meta's Mark Zuckerberg said AI labs have enough incentive and responsibility to build safely, and was negative about the need for the whole industry to slow development. Around the same time, the Associated Press reported that concern about safety was growing among leaders of major AI companies, while putting it into practice as common rules was proving difficult. Calls for caution and refusals to slow down are coming from inside the same industry.
 
-That contradiction deserves attention.
+This is not a story exposing anyone's hypocrisy. It is the ordinary structure of a company in which the force that wants to move carefully and the force that wants to ship quickly live together. Cause an accident and you lose trust. Fall behind and you lose the market. Both invoices are real.
 
-## What is happening now
+In food, medicine and finance, society did not leave this tension to "the companies will handle it," but built audits, standards and third-party evaluation. The reporting suggests AI has reached the same question.
 
-Reuters reported on September 16, 2026 that Meta CEO Mark Zuckerberg argued competition and liability give AI companies sufficient incentive to act individually on safety, rejecting the idea that the entire industry must coordinate a slowdown.
+## The discovery: not whether to stop, but where
 
-His position differs from recent calls by Anthropic CEO Dario Amodei and others, including OpenAI CEO Sam Altman and xAI leader Elon Musk, for slower capability growth and stronger safeguards.
+Bring the view back to your own desk. A brake on AI use does not mean abandoning AI. It means deciding in advance the places where a human check must happen: before sending, before paying, before publishing.
 
-Associated Press reported the same day that leading AI voices had found unusual common ground on safety, while translating that concern into coordinated action remains difficult because of commercial, geopolitical and regulatory pressures.
+Judgment fades on a deadline night not because willpower is weak, but because the stopping places were left to that moment's mood. There is no time to check everything. But if the rule is set in advance (anything that moves money, anything affecting a person's evaluation, anything that cannot be undone: those three stop, however tired you are), you stop re-deciding every night.
 
-The point here is not to decide which executive is right.
+The opposite also fails. Add approval steps to trivial drafting, and the checks that matter get skimmed. A brake works by placement, not by strength. This is commentary on AI companies, and also daily practice for everyone who uses AI.
 
-The important fact is that people at the center of the industry are openly debating whether AI capabilities are advancing faster than safety mechanisms can keep up.
+## As AI moves from answering to acting
 
-## If it is dangerous, why not simply slow down?
+Reuters reported the same day that Huawei projected autonomous AI agents would account for most of the world's AI token traffic by 2035. That is the company's forecast, not a settled future. The direction still matters. As AI moves toward researching, judging, using tools and operating systems, a mistake stops being a typo in a sentence.
 
-In many industries, recognizing a serious potential hazard leads naturally to a pause for safety checks.
+That is why the scope you delegate, where final responsibility sits, where human approval remains, and whether records can be traced must be decided before the argument about speed. This is not about removing the accelerator. It is about fixing the brake's position before pressing it.
 
-Cars, medicines and factories all work that way.
+## Back to the deadline night
 
-AI has a different structural problem.
+The send button at the start stops being frightening once the stopping places are decided in advance. If the three checks pass, press it. If one is touched, stop, even at night. That is all.
 
-If one company slows down, its competitors may continue. If one country becomes more cautious, another country may continue developing faster.
+The structure of "I cannot be the only one who stops" exists in AI companies' meeting rooms and at desks before deadlines alike. What is truly frightening is not AI's speed itself, but speed increasing while nobody decides where to stop.
 
-Slowing down for safety can therefore become a competitive disadvantage.
+A brake is not getting off. It is deciding, with a clear head and in advance, where you will stop.
 
-This is not simply a question of whether individual executives are good or bad people. It is an incentive problem.
+## Sources
 
-Even if several participants believe that a slower pace would be safer, each participant has reason to keep moving if someone else might continue.
-
-The result can be a race in which everyone keeps running.
-
-## Can safety depend on corporate goodwill alone?
-
-AI companies are not ignoring safety. They conduct evaluations, restrict access, test models and increasingly use external reviewers.
-
-The harder question is whether those mechanisms are sufficient.
-
-Companies have strong incentives to make systems safe. A major failure can destroy trust, expose them to liability and drive customers away.
-
-But those same companies also have strong incentives to release products quickly and remain competitive.
-
-Inside the same organization, two forces therefore coexist: the pressure to proceed carefully and the pressure to move faster.
-
-This tension is not unique to AI. Food, medicine and finance face similar conflicts, which is one reason societies created standards, audits, regulation and independent oversight rather than relying exclusively on corporate promises.
-
-AI is increasingly confronting the same question.
-
-## AI is no longer just a convenient chatbot
-
-Another reason the issue matters is the shift from systems that merely answer questions toward agents that can take actions.
-
-Reuters reported on September 16 that Huawei expects autonomous AI agents to account for more than 90% of global AI token traffic by 2035. That is Huawei's forecast, not an established future fact, but it illustrates the direction in which major technology companies expect the market to move.
-
-AI systems are increasingly able to research, reason, call tools, write code and operate software.
-
-As capability expands, so does usefulness.
-
-But the potential impact of mistakes also expands.
-
-## I am pressing the accelerator too
-
-It would be easy to criticize AI companies from a distance. But that would miss part of the problem.
-
-I use AI extensively in my own work: research, writing, software development and business automation.
-
-Tasks that once required hours can sometimes be completed in minutes.
-
-Once an organization experiences that speed, returning to the old way of working becomes difficult.
-
-And if competitors are using AI to increase productivity, how many companies can realistically say, “We are concerned about safety, so we will simply stop using it”?
-
-The same incentive structure appears at the user level.
-
-It is not only AI laboratories that find it difficult to lift their foot from the accelerator. The rest of us do too.
-
-## The question is not merely whether to stop AI
-
-Framing the debate as either stopping AI completely or allowing unlimited development creates an unnecessarily extreme choice.
-
-More practical questions are available.
-
-What decisions should AI be allowed to make? Who retains final responsibility? Where must human approval remain mandatory? Can failures be traced after they occur? Can independent parties evaluate safety claims?
-
-The performance race is unlikely to disappear easily.
-
-That is precisely why brakes and guardrails may need to be designed before the accelerator becomes even more powerful.
-
-If the current AI race consists of people warning about danger while collectively increasing speed, perhaps the most important risk is not only the technology itself.
-
-It may also be the human structure that makes everyone feel they cannot afford to be the first to slow down.
-
-## Sources and references
-
-- Reuters, “Meta's Zuckerberg says AI labs have enough incentive to build safely”, September 16, 2026
+- Reuters, "Meta's Zuckerberg says AI labs have enough incentive to build safely", September 16, 2026
   https://www.reuters.com/business/metas-zuckerberg-says-ai-labs-have-enough-incentive-build-safely-2026-09-16/
-- Associated Press, “AI rivals found rare agreement on safety. Putting it into practice is harder”, September 16, 2026
+- Associated Press, "AI rivals found rare agreement on safety. Putting it into practice is harder", September 16, 2026
   https://apnews.com/article/b61f28b6212338e88c0baec31f661701
-- Reuters, “China's Huawei forecasts billions of agents will dominate AI traffic by 2035”, September 16, 2026
+- Reuters, "China's Huawei forecasts billions of agents will dominate AI traffic by 2035", September 16, 2026
   https://www.reuters.com/legal/litigation/chinas-huawei-forecasts-billions-agents-will-dominate-ai-traffic-by-2035-2026-09-16/

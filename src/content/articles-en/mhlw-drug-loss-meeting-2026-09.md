@@ -1,8 +1,9 @@
 ---
-title: "Japan's MHLW Discusses Measures to Address Drug Loss: What Is Moving Now"
-socialTitle: "Japan's MHLW discusses measures to address drug loss"
-description: "A practical overview of Japan's September 4, 2026 MHLW meeting on drug loss, unapproved drugs, off-label use, development requests and public-knowledge applications."
+title: "“This Drug Is Used Overseas.” How Should a Doctor Answer the Phone Screen?"
+socialTitle: "Drug loss, seen from a few minutes in a consultation room"
+description: "A patient shows an overseas drug article on a phone: approval, indication, supply and safety, and what Japan's drug-loss meeting means in the consultation room."
 publishedAt: 2026-09-05
+updatedAt: 2027-01-01
 category: "Healthcare Policy & Regulation"
 tags:
   - "MHLW"
@@ -24,75 +25,47 @@ series: "official-sources"
 contentType: "news-analysis"
 ---
 
-On September 4, 2026, Japan's Ministry of Health, Labour and Welfare (MHLW) held the 69th Meeting on Unapproved and Off-label Drugs with High Medical Needs.
+In a consultation room, a patient held up a phone. On the screen was an overseas article. "Apparently this drug is used abroad. Can it be used in Japan too?" The doctor's hand paused. The wish was understandable. But the things that had to be checked on the spot were numerous. Is it approved in Japan? If approved, does this patient's condition fall within its indications? Is the supply route legitimate? How much is known about its safety? And how should all of that be explained?
 
-The agenda covered measures to address "drug loss," assessments of medical necessity, progress on products for which development has been requested, possible public-knowledge applications, and development schedules submitted by pharmaceutical companies.
+Those few difficult minutes are the most tangible form of the large phrase "drug loss."
 
-The key point is not that a new rule has already been finalized.
+## Drug loss is "not here yet," happening outside the consultation room
 
-**Importance: L2 IMPORTANT | Status: Under discussion / implementation in progress**
+Drug loss refers to medicines that are approved and used overseas but remain unapproved in Japan, or whose domestic development has not even begun. For a patient, it is not a policy topic. It is the fact that an option which should exist has not reached their consultation room.
 
-What matters is that the government is actively assessing which medicines have high medical needs in Japan and how domestic development or approval pathways should move forward.
+Japan's Ministry of Health, Labour and Welfare (MHLW) has a process for unapproved and off-label drugs with high medical needs: requests are received from academic societies, patient groups and others, evaluated by expert working groups and a review meeting, and, where needed, development requests are made to companies. It is a plain, long process of removing the reasons for non-arrival one by one.
 
-## What does "drug loss" mean?
+## The September 4, 2026 meeting was a progress report on that process
 
-Some medicines are approved and available overseas but remain unapproved in Japan or have not entered domestic development.
+On September 4, 2026, the MHLW held the 69th Meeting on Unapproved and Off-label Drugs with High Medical Needs. It covered measures against drug loss, assessments of the medical necessity of requested products, progress on products for which development had been requested, eligibility for public-knowledge-based applications, and development schedules submitted by companies.
 
-This can create situations in which patients in Japan have difficulty accessing treatments that are available in other countries.
+It was not a meeting that decided a new system. It was a meeting that lined up the progress: which drugs had been judged medically necessary, and how far each had come. Plain as that is, the "not here yet" in the consultation room is only resolved beyond the accumulation of such meetings.
 
-MHLW evaluates requests concerning unapproved and off-label drugs with high medical needs through expert working groups and review meetings. Depending on the assessment, the government may request pharmaceutical companies to pursue development in Japan.
+The materials also included documents on the eligibility of temozolomide and irinotecan hydrochloride hydrate for public-knowledge-based applications, a route that allows an approval application without newly conducting all or part of the normally required clinical trials where the use is recognised as medically and pharmaceutically well known. Inclusion in meeting materials is not the same as formal approval of an individual indication. Confuse the two, and the explanation to the patient becomes an error as it stands.
 
-## What was discussed on September 4?
+## The discovery: explanation is a decomposition, not a refusal
 
-The materials published by MHLW cover several areas:
+This article's discovery concerns how the doctor's explanation is built. Between "it is used overseas" and "it can be used in Japan" there are at least five steps: whether it is approved, the scope of its indications, the legitimacy of the supply route, the firmness of the safety information, and the practical reality of cost and procedure.
 
-- the current status of drug-loss products under review;
-- approaches for addressing drug loss;
-- response policies for individual products;
-- medical-necessity assessments in areas including pediatrics, cardiovascular medicine, and antimicrobial/anti-inflammatory treatment;
-- progress on products for which development has already been requested;
-- eligibility for public-knowledge applications;
-- development schedules and progress submitted by companies; and
-- medicines for which development companies are being sought.
+A patient's disappointment is often aimed less at the absence of the drug itself than at that absence being dismissed in a single phrase. Decompose the answer into the five steps, and "it cannot be used" becomes an explanation of what is happening and how far it has progressed. Is medical necessity being evaluated? Has a development request been issued? Is a public-knowledge application on the table? Naming the stage tells the patient where, in the public process, their hope currently sits.
 
-Rather than viewing each medicine in isolation, it is useful to see the broader administrative pathway: assessment of medical need, development requests, progress monitoring, and steps that may eventually lead toward approval.
+In self-pay and online care, patients will keep bringing overseas drug information into the room. Each time, what is needed is not only knowledge of a new drug, but this pattern of decomposition.
 
-## Public-knowledge applications are also on the agenda
+## An order of checks that works in the room
 
-The meeting materials include documents concerning whether temozolomide and irinotecan hydrochloride hydrate may qualify for public-knowledge applications.
+When a patient asks for an unapproved or off-label drug, fixing the order keeps the explanation from collapsing. First, confirm the approval status in Japan. Next, if it is approved, check whether the indication covers this patient. Confirm whether the supply route is legitimate and what the safety information and package insert actually say. Finally, if the stage of review or development can be followed in public information, convey that stage in exact words. Not mixing up "under review," "development requested" and "approved" is, in itself, trust.
 
-Japan's public-knowledge application framework can, under specified conditions, allow an application to rely on established medical and pharmaceutical knowledge without newly conducting all or part of the clinical trials otherwise required for an application.
+## Back to the patient holding up the phone
 
-However, inclusion in meeting materials does not itself mean that a particular indication has been formally approved. Healthcare providers must continue to verify the latest approval status, package inserts, and relevant official notices.
+What the patient at the start wanted to know was not the meeting's agenda. It was why the option for their treatment was not here yet, and how close it was getting.
 
-## Does this matter to ordinary clinics?
+Drug loss looks like a phrase from a ministry meeting room. In fact it is a phrase from a few minutes in a consultation room. The value of reading the meeting record is being able, in those minutes, to explain the stages without getting them wrong.
 
-The meeting is highly specialized, and many of the individual products may be far removed from routine primary care.
+"It is used overseas" is only the beginning. Whether you can show each step beyond it decides the quality of an explanation about a drug that has not arrived.
 
-Even so, understanding which areas the government identifies as having high unmet medical need helps healthcare providers follow the direction of Japan's future treatment environment.
+## Source
 
-This is particularly relevant when patients encounter information about medicines used overseas, including in private-pay or online-care settings.
+- MHLW, 69th Meeting on Unapproved and Off-label Drugs with High Medical Needs, held September 4, 2026
+  https://www.mhlw.go.jp/stf/shingi2/0000198856_00047.html
 
-"Used overseas" and "approved in Japan" are not the same thing.
-
-When unapproved medicines or off-label use are involved, approval status, indications, sourcing, safety information, and patient explanations need to be considered separately and carefully.
-
-## Why HDN will follow policy before final decisions
-
-Government policy does not suddenly appear on the day a final decision is announced.
-
-Issues are raised in councils and expert meetings, materials are published, options are discussed, and some of those discussions later develop into notices, regulatory changes, or implementation measures.
-
-HDN will therefore cover important policy developments before final decisions when they may affect healthcare providers.
-
-We will clearly distinguish whether a matter is under discussion, proposed, formally decided, or already in force.
-
-Japan's efforts to address drug loss are a subject worth following through that entire process.
-
-## What to watch next
-
-Key developments include assessments of individual products, requests for development, progress against company development schedules, public-knowledge applications, and eventual approval actions.
-
-HDN will continue to use primary government sources to explain not only what has already changed, but also what is beginning to move within Japan's healthcare policy process.
-
-*This article is based on MHLW meeting materials available as of September 5, 2026. For decisions concerning individual medicines, confirm the latest package inserts and official information from MHLW and PMDA.*
+This article is based on the meeting materials published by the MHLW as of September 5, 2026. For the usability and approval status of individual medicines, check the latest package inserts and information from the PMDA and MHLW.
